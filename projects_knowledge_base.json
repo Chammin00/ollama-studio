@@ -4,8 +4,8 @@
     "category": "AI / Agents",
     "stack": "Ollama, Python, Modelfiles, Songe",
     "status": "Active",
-    "frontier": "NVIDIA **Vera Rubin NVL72**, **SC26 Rubin HPC**, **`Nemotron-Labs-Image-30B-A3B`**, **CUTLASS 4.9.0**, **NIM 2.1.6**, TensorRT-LLM 1.4/1.5+ (`trtllm-build` & C++ transceiver removed -> **NIXL transceiver** + **NVIDIA AI Dynamo**, `prims_ts_sparse_mla`, `/v1/messages` + gRPC, KV Cache V2 default), **CUDA 13.0\u201313.5 (`CUDA Tile`)**, **vLLM Container `26.10`** (`vllm-rs`), **vLLM `v0.34.0`** (Model Runner V2 only, `cuMem*` post-warmup KV sizing +9.5%\u201355%, block size `64`), **ModelOpt `v0.48\u2013v0.49`** (`vllm_serve_fakequant`), **`Invoke-SongeTrainer.ps1` (`2026-11-26 10:58`)** w/ **`sous-labs/songe`**, **`NariQ`**, **`Inkling 2 Mini`**, **OpenRouter HF Routing**, Unsloth Dynamic V3.1",
-    "action": "Run `Invoke-SongeTrainer.ps1 -RunInit` for idle-compute LoRA fine-tuning on RTX 4080; deploy `serve_vllm.ps1` with vLLM `v0.34.0` / Container `26.10` (`--linear-backend flashinfer_cutedsl`); benchmark `NariQ` 3-bit / `Inkling 2 Mini`; integrate AST parser and ChromaDB knowledge base"
+    "frontier": "NVIDIA **GTC DC** (**Nemotron 4** preview & **Nemotron 3.5 Decision** 8B mid-Dec), **Vera Rubin NVL72**, **CUTLASS 4.9.0**, **NIM 2.1.6**, TensorRT-LLM 1.4/1.5+ (NIXL + AI Dynamo, Rubin SM107 preview), **CUDA 13.5 GA (`CUDA Tile`)**, **`QuixiAI/nvdriver v0.1.0`**, **vLLM Container `26.10`** & **`v0.34.0`**, **ModelOpt `v0.48\u2013v0.49`**, **`Invoke-SongeTrainer.ps1`** (`sous-labs/songe`), **`Root0ne/gguf-radar v0.1.5`** (vs Malspark `ollie` GGUF RAT), **`NariQ`**, **`Inkling 2 Mini`**, Unsloth Dynamic V3.1",
+    "action": "Run `Invoke-SongeTrainer.ps1 -RunInit` on RTX 4080; scan every community GGUF with `gguf-radar scan` before loading; deploy `serve_vllm.ps1` with CUDA 13.5 GA / vLLM `v0.34.0`; prepare routing evals for Dec Nemotron 3.5 Decision 8B"
   },
   "personal assistant": {
     "name": "personal assistant",
@@ -36,8 +36,8 @@
     "category": "AI / Knowledge Hub",
     "stack": "Python, Ollama, HTML/JS, FastMCP",
     "status": "Active",
-    "frontier": "Automated Antigravity skill ingestion (refreshed **`2026-11-27 04:01`** on **`ollama/ollama` v0.40.18** lineage, **`423` skills / `102` projects**, `OLLAMA_NO_CLOUD=1`), dynamic Modelfile generation (`Modelfile`), local HTTP web studio (`index.html`), Windows scheduled daily sync, **Ollama Tandem Protocol (`Invoke-OllamaTandem.ps1`, `tandem_bridge.py`, `OLLAMA_TANDEM_PROTOCOL.txt`)**, dedicated Ollama MCP server (`MCP/ollama-mcp`) with **FastMCP `v4.2.7a1`** (`SkillsDirectoryProvider` SEP-2640, `notify_tools_changed()`, streaming `listen`) + **VS Code `1.147+`** native MCP skills, `openclaw v2026.11.10` / `obra/superpowers v7.0.2` / `agy-fast v0.3.2` / `ECC v2.2.3` / `claw-code v0.1.15` / `hermes-agent v0.23.4` / `safe-anything v1.1.0` / `songe` patterns",
-    "action": "Verify `MCP/ollama-mcp` server tools and SEP-2640 `skill://` resource serving; ensure `sync_skills_to_ollama.py` ingests all 94+ projects (`game mods` 43 gates, `Choogle` 2.0, `AAC` Cowboys Studio, `Google Flow-music` SA1/SA2) and Nov 28 blueprints; validate `index.html` Web Studio"
+    "frontier": "Automated Antigravity skill ingestion (refreshed **`2026-11-28 04:01`** on **`ollama/ollama` v0.40.19** lineage, **`425` skills / `102` projects**, `OLLAMA_NO_CLOUD=1`), dynamic Modelfile (`Modelfile`), **Ollama Tandem Protocol**, `MCP/ollama-mcp` (**FastMCP `v4.2.7a1`** SEP-2640, `notify_tools_changed()`, `listen`) + **VS Code `1.147+`**, **`Root0ne/gguf-radar v0.1.5`** (vs Malspark `ollie` GGUF RAT), `openclaw v2026.11.13`, `hermes-agent v0.23.5`, `opencode v1.19.6`, `cc-switch v4.0.46`, `PiBot`, `deepseek-harness`, `clara v1.0.0`, `fast-anything v0.9.0`, `safe-anything v1.1.0`",
+    "action": "Verify `MCP/ollama-mcp` SEP-2640/SEP-1686 tools; enforce `gguf-radar scan` on external GGUFs; run `sync_skills_to_ollama.py` to ingest `folddeck`, `command helper`, `homes compariable`, and Dec 2 blueprints"
   },
   "ai models tools from threads": {
     "name": "ai models tools from threads",
@@ -60,32 +60,32 @@
     "category": "Cybersecurity",
     "stack": "C#, .NET 10 MVC, SQLite",
     "status": "Active",
-    "frontier": "**Deployed `SecurityHardeningMiddleware.cs` (`11/18/2026`)** + `SECURITY.md`; Cisco PSIRT openVuln API, `CiscoPSIRT/openvuln-mcp`, CSAF 2.0/3.0; **Nov 27 CISA KEV**: **OSGeo GeoServer `120705`/`129243`** & **Drupal `136716`**; **Linux Kernel \"NFS2ROOT\" `CVE-2026-99362` (`RHSA-2026:103817`/`103838`)**, `ip_do_fragment()`, `CVE-2026-31431`; **VMware vCenter `VMSA-2026-0011` (`123903`)** + `VMSA-2026-0009` (`123890`); **Nov 25 KEV (Due Nov 28)**: **Mitel `133323`/`133303`**, **Danfoss AK-SM 800A**, **HPE Juniper `103406`**, **Vates Xen `133469`**; **Cisco SEG `CVE-2026-76461` SQLi** & **Expressway `76466`**; **Entra Connect Health API**; **Podman `RHSA-2026:102296`/`98447`/`99093`**, **CRI-O `76061`/`17113`**, **Java4Shell (`114938`)**, **SSHole (`123158`)**",
-    "action": "Enforce Nov 27 KEV (`GeoServer 120705/129243`, `Drupal 136716`), `RHSA-2026:103817` (`99362` NFS2ROOT), `VMSA-2026-0011` (`123903`), Nov 23\u201325 KEV + BOD 26-04 remediation, & `safe-anything v1.1.0` rules in scanner; lock Cisco baseline until Jan 20, 2027; compile Native AOT"
+    "frontier": "**Deployed `SecurityHardeningMiddleware.cs` (`11/18/2026`)** + `SECURITY.md`; Cisco PSIRT openVuln API, `CiscoPSIRT/openvuln-mcp`, CSAF 2.0/3.0; **CISA Dec 1 AOF Alert** (`ARTEX`, `Cairn`, `PentAGI`, `HexStrike`, `Cyber Strike AI`); **Nov 30 KEV (Due Dec 3)**: **Rejetto HFS `CVE-2026-61500`**; **Nov 27 KEV**: **GeoServer `120705`/`129243`** & **Drupal `136716`**; **Cacti `4HTTP2SHELL`**; **Malspark `ollie` GGUF RAT** (`gguf-radar v0.1.5`); **Linux Kernel `CVE-2026-139436`**, **`138870`**, **\"NFS2ROOT\" `CVE-2026-99362` (`RHSA-2026:103817`)**; **vCenter `VMSA-2026-0011` (`123903`)**; **Cisco PSIRT Nov 20 NGINX (`1.9.5\u20131.31.8`)** & UCS Central (`76506`); **Podman `94603`/`19730`**, **CRI-O `76061`**, **Java4Shell (`114938`)**, **SSHole (`123158`)**",
+    "action": "Enforce Dec 1 AOF MFA/segmentation checks, Nov 30 KEV (`Rejetto 61500` due Dec 3), `4HTTP2SHELL`, Nov 27 KEV (`GeoServer 120705/129243`, `Drupal 136716`), `RHSA-2026:103817` (`99362` NFS2ROOT), `VMSA-2026-0011`, & `safe-anything v1.1.0` rules; lock Cisco baseline until Jan 20, 2027; compile Native AOT"
   },
   "MY Security": {
     "name": "MY Security",
     "category": "Cybersecurity",
     "stack": "C#, .NET 10, PowerShell",
     "status": "Active",
-    "frontier": "**Deployed inline security headers & same-origin mutation guard in `Program.cs` (`11/18/2026`)** + `SECURITY.md`; NetBird Zero-Trust posture checks, WireGuard kernel overlay, BitLocker/Defender/Endpoint ClamAV posture hooks, **`erkamyaman/safe-anything v1.1.0`** (`agent-tools/safe-anything/bin/safe-anything.exe`), CISA KEV telemetry (**GeoServer `120705`/`129243`**, **Drupal `136716`**, **NFS2ROOT `99362`**, **vCenter `123903`/`123890`**, **Mitel `133323`/`133303`**, **HPE Juniper `103406`**, **Expressway `76466`**, **LiteLLM `40217`**, **Java4Shell `114938`**, **SSHole `123158`**)",
-    "action": "Add endpoint posture validator (BitLocker, Defender, Secure Endpoint ClamAV, OS/JDK/LiteLLM build) + `safe-anything . --offline --json` sweep before peer access; alert on unpatched Nov 23\u201327 KEVs & `RHSA-2026:103817`"
+    "frontier": "**Deployed inline security headers & same-origin mutation guard in `Program.cs` (`11/18/2026`)** + `SECURITY.md`; NetBird Zero-Trust posture checks, WireGuard kernel overlay, **`erkamyaman/safe-anything v1.1.0`**, **`Root0ne/gguf-radar v0.1.5`**, **`gary23w/f-ck_data_brokers`** (`agent-tools/f-ck_data_brokers/`), **CISA Dec 1 AOF Alert** + KEV telemetry (**Rejetto `61500`**, **GeoServer `120705`/`129243`**, **Drupal `136716`**, **NFS2ROOT `99362`**, **vCenter `123903`**, **LiteLLM `40217`**, **Java4Shell `114938`**, **SSHole `123158`**)",
+    "action": "Add endpoint posture validator (BitLocker, Defender, Secure Endpoint ClamAV, OS/JDK/LiteLLM build) + `safe-anything . --offline --json` & `gguf-radar` sweeps before peer access; alert on Dec 1 AOF / Nov 30 `61500` & `RHSA-2026:103817`"
   },
   "ai defense": {
     "name": "ai defense",
     "category": "Cybersecurity / AI Safety",
     "stack": "Python 3.12, HTML5, High-Gloss Lacquer",
     "status": "Active",
-    "frontier": "Aegis-AI Defense Matrix: 7-vector containment (defending **LiteLLM `CVE-2026-40217`** bytecode sandbox escape, **MONAI Label `CVE-2026-133968`**, **Drupal `CVE-2026-132165`/`136716`**, **GeoServer `CVE-2026-120705`/`129243`**, **Optimizely JS `CVE-2026-132224`**, **Podman `CVE-2026-94603`**, **CRI-O `CVE-2026-76061`/`17113`**, **Unit 42 agentic `CVE-2026-31431` (\"Copy Fail\")**, **Entra Connect Health API**, & **AI inference canary/AWS secret leakage**), **`safe-anything v1.1.0`** (107-rule `.mcp.json`/hook/Unicode scanner), gVisor microVMs (`runsc`), eBPF Tetragon + memory histogram/ML pressure telemetry, Codename MDASH alignment, default-deny DNS egress proxy",
-    "action": "Deploy live simulation testbed on port 5050; integrate `safe-anything.exe --offline` pre-flight check + `CVE-2026-40217`, `CVE-2026-31431`, & inference secret-canary scrubbing scenarios; bind alerts to Sysmon and `MY Security`"
+    "frontier": "Aegis-AI Defense Matrix: 7-vector containment (defending **CISA Dec 1 AOFs** [`ARTEX`, `Cairn`, `PentAGI`, `HexStrike`, `Cyber Strike AI`], **Malspark `ollie` GGUF RAT** via **`gguf-radar v0.1.5`**, **Rejetto `61500`**, **Cacti `4HTTP2SHELL`**, **LiteLLM `CVE-2026-40217`**, **MONAI Label `133968`**, **Drupal `132165`/`136716`**, **GeoServer `120705`/`129243`**, **Optimizely `132224`**, **Unit 42 `31431`**), **`safe-anything v1.1.0`** (107-rule `.mcp.json`/hook/Unicode scanner), gVisor (`runsc`), eBPF Tetragon, default-deny DNS proxy",
+    "action": "Deploy live simulation testbed on port 5050; integrate `safe-anything.exe --offline` + `gguf-radar scan` pre-flight checks alongside AOF rate-limit/MFA containment & `CVE-2026-40217` / `31431` drills; bind alerts to Sysmon and `MY Security`"
   },
   "windows event viewer": {
     "name": "windows event viewer",
     "category": "Cybersecurity",
     "stack": "PowerShell, Sysmon 15+, RustText, Batch",
     "status": "Active",
-    "frontier": "Sysmon Event IDs (1, 3, 7, 10, 22, 25), MITRE ATT&CK, automated McAfee scanner orchestration (`Invoke-McAfeeScanner.ps1` updated **`2026-11-28 02:31`**, verified active through **`2026-11-28 02:32 AM`** with `McAfeeScan_Daily_20261128_010002.log` & `McAfeeScan_Hourly_20261128_023159.log`), **`Open-EventLogInRustText.ps1`** integrating SHA-256 verified **`RustText v2.5.0`** (`Illson/RustText`) for large-file live log tailing & JSONL inspection",
-    "action": "Maintain hourly and daily McAfee scanner scans; test `Open-EventLogInRustText.ps1 -Launch` on latest scan logs; alert on LSASS dump attempts and parse logs into `deploy/health_status.json`"
+    "frontier": "Sysmon Event IDs (1, 3, 7, 10, 22, 25), MITRE ATT&CK, automated McAfee scanner orchestration (`Invoke-McAfeeScanner.ps1`, verified active through **`2026-12-02 02:32:41`** with `McAfeeScan_Daily_20261202_010002.log` & `McAfeeScan_Hourly_20261202_023159.log`), **`Open-EventLogInRustText.ps1`** integrating SHA-256 verified **`RustText v2.5.0`** (`Illson/RustText`) for large-file live log tailing & JSONL inspection",
+    "action": "Maintain hourly and daily McAfee scanner scans; test `Open-EventLogInRustText.ps1 -Launch` on `2026-12-02` logs; alert on LSASS dump attempts and parse logs into `deploy/health_status.json`"
   },
   "bot finder": {
     "name": "bot finder",
@@ -116,55 +116,55 @@
     "category": "Cybersecurity / Reversing",
     "stack": "Python, Ghidra 12.2 (JDK 25+), Node.js 24, PowerShell",
     "status": "Active",
-    "frontier": "Dedicated Reverse Engineering Applications Hub, **`tools/Invoke-RustAnythingAudit.ps1`** running SHA-256 verified **`erkamyaman/rust-anything` (`v2.1.0` staged / `v3.3.0` latest)** + `EL4CTEO/fast-anything v0.8.10`, **Ghidra 12.2** (requiring **JDK 25+**; patch **CVE-2026-114938**), **`GhidrAssistMCP`**, **`morluto/rea` (`rea-agents-6.10.1`, 480.7k\u2605)**, PyGhidra, `JitPcodeEmulator`, Xbox Series X\\",
-    "action": "S static recompilation & runtime wave (**`Marvisak/VIctory`** 13.7k\u2605, **`xcl-dev/xcl`** 8.7k\u2605, **`4lwayz/portwatch-vi`** 6.4k\u2605, **`ubiquitarianism/leonida`** 2.6k\u2605, **`Xbox2Windows` `gpu-check-v0.1.0`**, **`xbox-emulator`**, **`ScarlettPort v0.5.4`**)"
+    "frontier": "Dedicated Reverse Engineering Applications Hub, **`tools/Invoke-RustAnythingAudit.ps1`** running SHA-256 verified **`erkamyaman/rust-anything`** + **`EL4CTEO/fast-anything v0.9.0`**, **Ghidra 12.2** (requiring **JDK 25+**; patch **CVE-2026-114938**), **`GhidrAssistMCP`**, **`morluto/rea` (`rea-agents-7.0.0`, 485.6k\u2605)**, **`DimitriFourny/fast-decomp`**, **`erkamyaman/rea-games v1.2.0`**, PyGhidra, `JitPcodeEmulator`, Xbox Series X\\",
+    "action": "S wave (**`trustno1-coder/VIctory-NVIDIA` `v2026.11.30.03`** `11.3k`\u2605, **`foxhound` `v0.8.2`**, **`ScarlettPort` `v0.6.0`**, **`cool_fox` `v2026.12.01.01`**, **`vilauncher` `v2.1.1`**, **`victory-amd`**, `xcl`, `portwatch-vi`, `leonida`)"
   },
   "RHCSA Exam200": {
     "name": "RHCSA Exam200",
     "category": "Linux / SysAdmin",
     "stack": "Markdown, Shell, RHEL 9.5/9.6/10.3",
     "status": "Active",
-    "frontier": "**RHEL 10.3** (`6.12.117` LTS, RHEL Lightspeed AI) & Image Mode (`bootc`) + NIST PQC (`ML-KEM`); upstream **Linux `7.3.6`** (`fchroot()`, `failfs`, `XSA-531`/`532`, `AF_ALG` sysctl) & **`7.4-rc4`** (Rust Binder, composable Landlock); **`RHSA-2026:103817` / `103838` (\"NFS2ROOT\" `CVE-2026-99362` + `99236` / `63916` / `98741`)**, **`CVE-2026-98432`**, **`luksmeta` `111555`**, **NoisyTCP (`99288`)**, **`ip_do_fragment()`**, **`cifs-utils` `104715`**, **`sssd` `127101`**; Podman 5.8.x Quadlets (**`RHSA-2026:102296` / `100547` / `98447` / `99093`** fixing `94603`, `19730`, `56859`, `56862`), SSHole (`123158`), systemd v256+ `run0`, `systemd-creds`, cgroups v2, SELinux (`:Z`)",
-    "action": "Build `grade_rhcsa_lab.sh` validating Quadlets, pasta/Netavark networks, Landlock rules, `RHSA-2026:103817` (`CVE-2026-99362` NFS2ROOT) / `98432` kernel, `luksmeta` `111555`, & Podman `CVE-2026-94603`/`19730`/`56859`/`56862` patch levels, persistent LVM UUIDs, and SGID permissions"
+    "frontier": "**RHEL 10.3** (`6.12.120` LTS, RHEL Lightspeed AI) & Image Mode (`bootc`) + NIST PQC (`ML-KEM`); upstream **Linux `7.3.7` (2026 LTS)** (`fchroot()`, `failfs`, `XSA-531`/`532`, `AF_ALG` sysctl) & **`7.4-rc5`** (Rust Binder, composable Landlock); **`RHSA-2026:103817` / `103838` (\"NFS2ROOT\" `CVE-2026-99362`)**, **`CVE-2026-98432`**, **`CVE-2026-139436`**, **`CVE-2026-138870`**, **`luksmeta` `111555`**, **NoisyTCP (`99288`)**, **`cifs-utils` `104715`**, **`sssd` `127101`**; Podman 5.8.x Quadlets (`94603`, `19730`, `56859`, `56862`), SSHole (`123158`), systemd v256+ `run0`, SELinux (`:Z`)",
+    "action": "Build `grade_rhcsa_lab.sh` validating Quadlets, pasta/Netavark networks, Landlock rules, `RHSA-2026:103817` (`99362` NFS2ROOT) / `98432` / `139436` kernel, `luksmeta` `111555`, & Podman `94603`/`19730` patch levels, persistent LVM UUIDs, and SGID permissions"
   },
   "openshift": {
     "name": "openshift",
     "category": "Linux / Platform Engineering",
-    "stack": "OpenShift 4.19\u20134.22, Kubernetes 1.32\u20131.34+, oc, Podman 5.8, Helm, Argo CD",
+    "stack": "OpenShift 4.19\u20134.22, Kubernetes 1.32\u20131.35, oc, Podman 5.8, Helm, Argo CD",
     "status": "Active",
-    "frontier": "Red Hat OpenShift Administration II (DO280) & EX280 curriculum; **OpenShift 4.21 / 4.22 (K8s 1.34+ & CRI-O 1.34+)**: **DRA GA** for CEL GPU VRAM/NVLink/NUMA scheduling, **Kueue** & **JobSet Operator**, **`RHSA-2026:103817` (`CVE-2026-99362` NFS2ROOT)**, **`RHSA-2026:95408` (`CVE-2026-98432`)**, **`RHSA-2026:102590` / `102709`**, **`ip_do_fragment()` / `CVE-2026-31431`**, **`luksmeta` `111555`**, **CRI-O `76061` / `17113`**, **`cifs-utils` `104715`**, **Podman `94603`/`19730`/`56859`/`56862`**, **`sssd` `127101`**, **GeoServer `120705`/`129243`**, Sandboxed Containers hardening, `brace-expansion`, Go HTTP/2 (`33814`) & CSI `85781`; **OCP 4.20 EUS**: `X25519MLKEM768` PQC TLS, OVN-K8s BGP/EVPN",
-    "action": "Add OpenShift 4.21/4.22 DRA GPU ResourceClaimTemplate labs alongside 4.20 EVPN/BGP & PQC TLS; verify `RHSA-2026:103817`/`95408` RHCOS, `luksmeta` `111555`, CRI-O `76061`/`17113`, GeoServer `120705`/`129243`, & NGINX2Root ingress patches; execute `diagnose-route.ps1` & `deploy-hello-world.ps1`"
+    "frontier": "Red Hat OpenShift Administration II (DO280) & EX280 curriculum; **OpenShift 4.21 / 4.22 (K8s 1.34\u20131.35 & CRI-O 1.34+)**: **DRA GA**, **`ClusterImagePolicy`**, **Kueue** & **JobSet Operator**, **`RHSA-2026:103817` (`99362` NFS2ROOT)**, **`RHSA-2026:95408` (`98432`)**, **`RHSA-2026:102590`**, **`CVE-2026-139436`** / **`138870`**, **`luksmeta` `111555`**, **CRI-O `76061` / `17113`**, **`cifs-utils` `104715`**, **Podman `94603`/`19730`**, **`sssd` `127101`**, **GeoServer `120705`/`129243`**, Sandboxed Containers, `brace-expansion`, Go HTTP/2 (`33814`) & CSI `85781`; **OCP 4.20 EUS**: `X25519MLKEM768` PQC TLS, EVPN/BGP",
+    "action": "Add OpenShift 4.21/4.22 DRA GPU & `ClusterImagePolicy` labs alongside 4.20 EVPN/BGP & PQC TLS; verify `RHSA-2026:103817`/`95408` RHCOS, `138870`, `luksmeta` `111555`, CRI-O `76061`/`17113`, GeoServer `120705`/`129243`, & NGINX2Root patches; execute `diagnose-route.ps1`"
   },
   "docker": {
     "name": "docker",
     "category": "DevOps / Containers",
     "stack": "PowerShell, Docker Desktop / Podman 5.8+, WSL2, Linux",
     "status": "Active",
-    "frontier": "Enterprise Container Virtualization on Windows 11 with WSL2 (Acer Predator i9-13900HX), `.wslconfig` Mirrored Mode networking, `virtiofs=true`, `autoMemoryReclaim=gradual`, `sparseVhd=true`, rootless Podman 5.8.x (**`RHSA-2026:102296`/`100547`/`98447`/`99093`** fixing **`CVE-2026-94603`**, **`CVE-2026-19730`**, **`CVE-2025-11395`**, & Go `56853`/`56859`/`56860`/`56862`/`78667`/`97031`/`111943`) vs `Kiri-0.2.2` / `DOCKER_HOST` bridging, **`Patchboard`** Docker socket container health monitor (`r/selfhosted`), base image scanning for `CVE-2026-123158` (SSHole), `CVE-2026-76061`/`17113`, & `CVE-2026-17106` (CopyEscape); *(Host baseline `11/27`: Docker Desktop not yet installed)*",
-    "action": "Install Docker Desktop (`winget install Docker.DockerDesktop`) or bridge `DOCKER_HOST` to WSL2 rootless Podman 5.8 / `Kiri`; evaluate `Patchboard` read-only status monitor; execute `Test-DockerEnvironment.ps1 -RunContainerTest`; scan local Alpine/musl images for CVE-2026-123158"
+    "frontier": "Enterprise Container Virtualization on Windows 11 with WSL2 (Acer Predator i9-13900HX), `.wslconfig` Mirrored Mode networking, `virtiofs=true`, `autoMemoryReclaim=gradual`, `sparseVhd=true`, rootless Podman 5.8.x (`94603`/`19730`/Go CVEs) vs **`Kiri-0.2.2`** / `DOCKER_HOST` / **`fzakaria/tabc v1.2.0`** (browser-tab Wasm OCI runtime requiring no Docker daemon), **`Patchboard`** health monitor, scanning for `123158` (SSHole), `76061`/`17113`, `17106` (CopyEscape); *(Host baseline `12/01`: Docker Desktop not yet installed)*",
+    "action": "Install Docker Desktop (`winget install Docker.DockerDesktop`), bridge `DOCKER_HOST` to `Kiri-0.2.2` / WSL2 Podman 5.8, or run `tabc.exe run -it --open alpine sh` for daemonless OCI labs; evaluate `Patchboard`; execute `Test-DockerEnvironment.ps1 -RunContainerTest`"
   },
   "Scripting": {
     "name": "Scripting",
     "category": "Linux / PowerShell Automation",
     "stack": "Bash, RHEL 9.5/10, PowerShell 5.1/7+, Pester 5.5+",
     "status": "Active",
-    "frontier": "Production RHEL 10 & systemd v256+ `run0` privilege management (`--machine=` container debug shells), defensive Bash standards (`set -euo pipefail`, `IFS`), LVM storage monitoring, firewalld rich rules, Modern PowerShell cmdlet architecture (`[CmdletBinding(SupportsShouldProcess)]`, `[PSCustomObject]` streaming), Pester 5.5+ unit testing, `script-coach` AI mentor",
-    "action": "Execute `Test-Runner.ps1` and `test.sh` to validate all 14 labs; link interactive portal (`webpage/index.html`) into `My Custom Gui` quick launcher"
+    "frontier": "Production RHEL 10 & systemd v256+ `run0` privilege management (`--machine=` container debug shells), defensive Bash standards (`set -euo pipefail`, `IFS`), LVM storage monitoring, firewalld rich rules, Modern PowerShell cmdlet architecture (`[CmdletBinding(SupportsShouldProcess)]`, `[PSCustomObject]` streaming), Pester 5.5+ unit testing, `script-coach` AI mentor, paired with new **`command helper` (`ShellDeck`)**",
+    "action": "Execute `Test-Runner.ps1` and `test.sh` to validate all 14 labs; cross-link lab snippets into `command helper` (`ShellDeck`) and `My Custom Gui` quick launcher"
   },
   "aws": {
     "name": "aws",
     "category": "Cloud / DevOps",
     "stack": "Markdown, HTML/JS, Terraform, CDK",
     "status": "Active",
-    "frontier": "**CLF-C02 Exam Prep Suite (Exam Dec 2, 2026 \u2014 Updated `11/25/2026`)**: newly deployed **`clf-c02-exam-simulator.html`**, **`exam-data.js`**, **`full-practice-exam-02.md` & `03.md`**, and interactive **`clf-c02-matching-game.html`** Domain Matching Arena alongside `skillbuilder-exam-prep-study-guide.md` (19 Skill Builder trainings), `cheat-sheets/skillbuilder-50-flashcards.md`, `practice-exams/skillbuilder-matching-quizzes.md`, plus AWS CDK v2 (Python), Terraform, IAM Identity Center (SSO), EventBridge GuardDuty auto-quarantine",
-    "action": "Complete Dec 2 CLF-C02 full practice exams (`clf-c02-exam-simulator.html` + `02`/`03`) and Domain Review sprints (`clf-c02-matching-game.html` + 50 flashcards); supplement Cloud Practitioner domains with reproducible Terraform modules and SCP guardrails"
+    "frontier": "**CLF-C02 Exam Prep Suite (Exam Dec 2, 2026 \u2014 Refreshed `11/30/2026`)**: **`clf-c02-exam-simulator.html`**, **`exam-data.js`**, **`full-practice-exam-02.md` (`11/30 22:30`) & `03.md`**, **`01-domain-1-cloud-concepts.md`**, **`production-architecture.html`**, **`quick-fire-flashcards.md`**, **`clf-c02-matching-game.html`**, `skillbuilder-exam-prep-study-guide.md`, plus AWS CDK v2 (Python), Terraform, IAM Identity Center (SSO), EventBridge GuardDuty auto-quarantine",
+    "action": "Complete Dec 2 CLF-C02 exam sprint (`clf-c02-exam-simulator.html` + `02`/`03`) and Domain Review (`clf-c02-matching-game.html` + flashcards); supplement Cloud Practitioner domains with reproducible Terraform modules and SCP guardrails"
   },
   "google drive organizer": {
     "name": "google drive organizer",
     "category": "Automation",
     "stack": "PowerShell, Google Drive API",
     "status": "Active",
-    "frontier": "PEP 723 inline script metadata, SHA-256 deduplication, automatic OAuth2 token refresh (`2026-11-27 08:00:01` sync verified)",
+    "frontier": "PEP 723 inline script metadata, SHA-256 deduplication, automatic OAuth2 token refresh (**`2026-12-01 08:00`** sync verified)",
     "action": "Implement hash-based pre-upload check to eliminate redundant cloud uploads"
   },
   "email organizer": {
@@ -180,7 +180,7 @@
     "category": "Productivity",
     "stack": "Python 3.12, UV, Batch, VBS, Kokoro-82M, FFmpeg",
     "status": "Active",
-    "frontier": "Passive income sentinel daemon (`sentinel_daemon.py`, `storage_cleaner.py` updated `11/26 11:43`), automated clip cutter & YouTube shorts/longform pipeline (`Invoke-LongformPipeline.ps1` `11/27 14:00`, `send_gaming_upload.ps1`, `longform_editor.py`, `smart_cutter.py`, `convert_to_shorts.py`, `game_intelligence.py`, `sfx_manager.py`, `sound_randomizer.py`, `audio_rotation.json`) routing 32+ authentic soundbytes across **Gears of War: E-Day**, TEKKEN 8, Beast of Reincarnation, and **Sonic Racing: CrossWorlds** (verified active **`2026-11-28 02:36`**: `190` uploaded archive, `112` ready duplicates, `22` raw captures, `18` chesstube uploaded), Kokoro-82M ONNX (`morning_brief.wav`), Stock Watch coiling alerts",
+    "frontier": "Passive income sentinel daemon (`sentinel_daemon.py`, `storage_cleaner.py`), automated clip cutter & YouTube shorts/longform pipeline (`Invoke-LongformPipeline.ps1`, `send_gaming_upload.ps1`, `longform_editor.py`, `smart_cutter.py`, `convert_to_shorts.py`, `game_intelligence.py`, `sfx_manager.py`, `sound_randomizer.py`, `audio_rotation.json`) routing 32+ soundbytes across **Gears of War: E-Day**, TEKKEN 8, Beast of Reincarnation, and **Sonic Racing: CrossWorlds** (verified active **`2026-12-02 02:45:53`**: **`410`** ready files, **`25`** upload receipts, **`114`** music beds, **`126`** soundbites, latest live Short `deXfaH8hkO8`), Kokoro-82M ONNX (`morning_brief.wav`), Stock Watch coiling alerts",
     "action": "Verify sentinel daemon automated clip & longform compilation runs; ensure morning audio briefing synthesizes daily telemetry via Kokoro-82M ONNX; maintain paced YouTube upload schedule"
   },
   "screen reader": {
@@ -212,7 +212,7 @@
     "category": "Gaming / Tuning",
     "stack": "PowerShell 7+, Registry, WMI, UE5 Ini, BatteryHub",
     "status": "Active",
-    "frontier": "**Factory Acer Predator power plan lock** (`$AcerPlanGuid = \"02e54963-3a6d-4756-9cca-a42174041e63\"`, refreshed **`2026-11-28 03:01`**), **`Start-BatteryHubMonitor.ps1`** integrating SHA-256 verified **`BatteryHub v1.1.0`** (~2 MB RAM wireless peripheral monitor), discrete RTX 4080 GPU registry assignment (`GpuPreference=2;`), Steam PBZ continuous watcher, process priority `High`, UE5 `Engine.ini`, DirectStorage 1.2",
+    "frontier": "**Factory Acer Predator power plan lock** (`$AcerPlanGuid = \"02e54963-3a6d-4756-9cca-a42174041e63\"`, refreshed **`2026-12-02 03:01`**), **`Start-BatteryHubMonitor.ps1`** integrating SHA-256 verified **`BatteryHub v1.1.0`** (~2 MB RAM wireless peripheral monitor), discrete RTX 4080 GPU registry assignment (`GpuPreference=2;`), Steam PBZ continuous watcher, process priority `High`, UE5 `Engine.ini`, DirectStorage 1.2",
     "action": "Execute `Invoke-PBZOptimization.ps1` & `Start-BatteryHubMonitor.ps1 -Launch` prior to gaming sessions; confirm `SteamPBZPerformanceWatcher` startup key remains active; verify `Engine.ini` 6GB texture pool across steamapps"
   },
   "zfold6 features": {
@@ -348,8 +348,8 @@
     "category": "Systems / AI Tools",
     "stack": "Node.js, JSON-RPC, Python, JavaScript, FastMCP v4.2",
     "status": "Active",
-    "frontier": "Centralized Model Context Protocol hub (**19 registered servers** in `mcp-registry.json`, including newly deployed **`flow-music-mcp`** [`2026-11-24` / pytest `11/25`]), MCP `2026-07-28` specification standard (stateless core, header routing `Mcp-Method`/`Mcp-Name`, `input_required`, `ttlMs`, `io.modelcontextprotocol/tasks`), **FastMCP `v4.2.7a1` (\"Slashdance\")** (**OAuth 2.1 CIMD + RFC 8414 / RFC 9728 + PKCE**, server-side **`SKILL.md` Agent Skills** SEP-2640 w/ percent-encoded prefixes + **VS Code `1.147+`** native MCP skill loading, `FastMCP.notify_tools_changed()`, **streaming `listen` subscriptions**, **opt-in OpenTelemetry usage middleware**, SEP-1686 `@mcp.tool(task=True)`, `Client(mode=\"auto\")`, `ctx.sample()`), **Google ADK 2.0 + Managed Agents API + A2A + `WebMCP` + Android `AppFunctions`**, **`INK-Q/agy-fast` (`v0.3.2`)**, UE 5.8 Unreal MCP, `ollama-mcp`, `morluto/rea`, `rust-anything`, `fast-anything v0.8.10`, `safe-anything v1.1.0`, `Concat` video MCP pattern, MCP Baseline 2.0 (`Ctrl+M`, `Ctrl+E`), Texas Form 50-132 generator",
-    "action": "Test `flow-music-mcp` & `ollama-mcp` SEP-2640/SEP-1686 tasks, VS Code `1.147+` skill loading, & streaming `listen` subscriptions; enable FastMCP OpenTelemetry usage middleware; enforce OAuth 2.1 PKCE/CIMD + `safe-anything` `.mcp.json` audit; scaffold `refdata-mcp` for `Maps and Wikepedia`; align web apps with `navigator.modelContext.registerTool` WebMCP manifests"
+    "frontier": "Centralized Model Context Protocol hub (**19 registered servers** in `mcp-registry.json`, including **`flow-music-mcp`**), MCP `2026-07-28` spec, **FastMCP `v4.2.7a1` (\"Slashdance\")** (OAuth 2.1 CIMD + PKCE, SEP-2640 `SKILL.md` + **VS Code `1.147+`**, `notify_tools_changed()`, `listen`, OpenTelemetry, SEP-1686 `task=True`, `ctx.sample()`), **Google ADK `v2.10.0+` (`ServiceTier.DEFERRED`) + Gemini Enterprise `citation_mappings` + A2A + `WebMCP` + Android `AppFunctions`**, **`agy-fast v0.3.2`**, `ollama-mcp`, `morluto/rea` (`7.0.0`), `fast-anything v0.9.0`, `safe-anything v1.1.0`, `clara v1.0.0` (19 MCP tools), MCP Baseline 2.0 (`Ctrl+M`, `Ctrl+E`)",
+    "action": "Test `flow-music-mcp` & `ollama-mcp` SEP-2640/SEP-1686 tasks & streaming `listen` subscriptions; enable FastMCP OpenTelemetry middleware; enforce OAuth 2.1 + `safe-anything` `.mcp.json` audit; scaffold `refdata-mcp` for `Maps and Wikepedia`; align web apps with `navigator.modelContext.registerTool` WebMCP manifests"
   },
   "VR creation apps": {
     "name": "VR creation apps",
@@ -380,8 +380,8 @@
     "category": "Game Dev",
     "stack": "C++ UE5.8, Godot 4.4/4.7, Python, ROMs",
     "status": "Active",
-    "frontier": "**`tools/Invoke-InkStudioSplatGenerator.ps1`** (`@shapeshift-labs/ink-studio`), **`danielwh2/sprite-stacking`** skill, + **`chesstube_studio/` (updated `2026-11-28 00:37`, `25` packages)** Chess.com-to-YouTube pipeline (`Gorillux_vs_chammmm00_Checkmate` uploaded `11/28` -> `youtu.be/CgEMi6Npz48` + Short `4SewNWz5iSA`); Engine Forge IDE, UE 5.8 Mesh Terrain / Lumen Probe Occlusion / native Unreal MCP Server; Epic `AnimGenOffline` & Nsight DLSS-vs-native profiling; Godot 4.7 `AreaLight3D`, True HDR, Vulkan RT & `Godot-MCP`; **Google `Three-Live`**; `ShadowBlade_Tekken_Naraka_UE5`, `ShatteredPagoda_Godot`, `ChessClash_Godot`, `TurboTypeRally_Godot`, `Paper_Mario_Expedition33_Pipe100.html`, `Test-StudioQualityGate.ps1`",
-    "action": "Run `Invoke-InkStudioSplatGenerator.ps1 -Operation RenderScene`; run `Invoke-ChessAutoUpload.ps1` across Nov 27\u201328 packages; sync `Google Flow-music` adaptive stems; upgrade `engine_forge.html` to Three.js r187/r188 `WebGPURenderer` & evaluate `Three-Live`"
+    "frontier": "**`tools/Invoke-InkStudioSplatGenerator.ps1`** (`@shapeshift-labs/ink-studio`), **`nexu-io/opengame`**, **`Moh4696/inkworks-skill`**, **`erkamyaman/rea-games v1.2.0`**, **`danielwh2/sprite-stacking`**, + **`chesstube_studio/` (refreshed `2026-12-02 01:07`, `27` packages)** (`ObQUwUPQUKc`, `efxft-6qEJE`, `chammmm00_vs_papy84_Checkmate`, `Gorillux_vs_chammmm00_Checkmate`); Engine Forge IDE, UE 5.8 Mesh Terrain / Lumen Probe Occlusion / native Unreal MCP Server; Godot 4.7 `AreaLight3D`, True HDR, Vulkan RT & `Godot-MCP`; **Google `Three-Live`**; `ShadowBlade_Tekken_Naraka_UE5`, `ShatteredPagoda_Godot`, `ChessClash_Godot`, `TurboTypeRally_Godot`, `Paper_Mario_Expedition33_Pipe100.html`",
+    "action": "Run `Invoke-InkStudioSplatGenerator.ps1 -Operation RenderScene`; run `Invoke-ChessAutoUpload.ps1` across `27`-package catalog; sync `Google Flow-music` adaptive stems; upgrade `engine_forge.html` to Three.js r187/r188 `WebGPURenderer` (`MeshletDrawingPipeline`) & evaluate `rea-games v1.2.0`"
   },
   "chancenvaders": {
     "name": "chancenvaders",
@@ -396,8 +396,8 @@
     "category": "Game Dev",
     "stack": "Python, Three.js, Batch, HTML",
     "status": "Active",
-    "frontier": "**Grand ROM Palace 3D Studio \u2014 `43/43` CDP/Playwright QA Gates Passed (`2026-11-27 23:43`, `0` console/HTTP errors, `41` lazy realms, `41/41` menu icons)**: `rom_studio_3d.html`, `rom_studio_engine.js`, `rom_studio_registry.js`, `rom_studio_radial.js`, `rom_studio_skyboxes.js`, `rom_studio_funko.js`, **TCG Card Shop (`G39`)**, **Chance AAC + Cowboys QB (`G40`)**, **Chandler JumpStart 3D (`G41`)**, **Chance Sago Mini World (`G42`: `rom_studio_sagomini.js`)**, **DBZ Budokai 3 Dojo (`G43`: `rom_studio_dojo.js`)**, Batch 1\u20134, Webcam Mocap (`G21`), Minecraft (`G22`), Horizon Stunt (`G23`), SA1 Pinball & Ice Cap (`G29`/`G30`), Cowboys Stadium (`G31`), Art Studio (`G32`), Funko Vault (`G36`), Profiles/Coins (`G37`), Railroad, IMAX, NASA J2000, Mario Golf, Water Park, Raceway, Hide & Seek/Monster, Drone, & 5 Arcades; **759 retail ROMs across 18 consoles**; tracking Xbox Series X\\",
-    "action": "S wave (`VIctory` 13.7k\u2605, `xcl` 8.7k\u2605, `portwatch-vi`, `leonida`, `Xbox2Windows`, `xbox-emulator`, **`ScarlettPort v0.5.4`**)"
+    "frontier": "**Grand ROM Palace 3D Studio \u2014 Refreshed `2026-12-01 18:48` w/ `tools/Test-StudioHygiene.ps1` (`node --check`, zero astral Unicode, zero `ease-in-out`) + `43/43` QA Gates (`41` lazy realms)**: `rom_studio_3d.html`, `icecap`, `engine`, `minecraft`, `chandlerquest`, **TCG Card Shop (`G39`)**, **Chance AAC + Cowboys QB (`G40`)**, **Chandler JumpStart 3D (`G41`)**, **Chance Sago Mini World (`G42`)**, **DBZ Budokai 3 Dojo (`G43`)**, **759 retail ROMs across 18 consoles**; tracking Dec 1 Xbox Series wave (**`VIctory-NVIDIA v2026.11.30.03`**, **`foxhound v0.8.2`**, **`cool_fox v2026.12.01.01`**, **`ScarlettPort v0.6.0`**, **`vilauncher v2.1.1`**)",
+    "action": "Run `tools/Test-StudioHygiene.ps1` after every module edit; upgrade `rom_studio_3d.html` from Three.js r128 to r187/r188 WebGPURenderer (`MeshletDrawingPipeline`); pipe live OSC `127.0.0.1:9000` pose/dribble telemetry from `Human Motion inputs` & MotionBricks JSON into `rom_studio_motion.js`; wire `emulator and rom hunter`"
   },
   "Record my Gameplay": {
     "name": "Record my Gameplay",
@@ -484,8 +484,8 @@
     "category": "Search / Portals",
     "stack": "Electron (`WebContentsView`), Node.js, JS, CSS, PWA",
     "status": "Active",
-    "frontier": "**Choogle Browser 2.0 (`browser/main.cjs`, `protocol.cjs`, `adblock.cjs`, `Launch-Choogle.ps1`)** using Chromium **`WebContentsView`**, `choogle://` scheme, adblock, & isolated NTFS runtime; `Sync-ChoogleProjects.ps1` synced **`2026-11-27 23:05`** (`77` deduplicated projects in `projects-registry.json`), offline Service Worker, local inverted index",
-    "action": "Track Electron `43.x`/`44.x` Chromium `157` security backports; run `Launch-Choogle.ps1 -SmokeTest`; ensure newly created projects (`foldnav`, `Human Motion inputs`, `foldscape`, `media player`, `Google Flow-music`, `Maps and Wikepedia`, `Google Flow- Movies`, `WorldTear`) resolve cleanly in `projects-registry.json`"
+    "frontier": "**Choogle Browser 2.0 (`browser/main.cjs`, `protocol.cjs`, `adblock.cjs`, `Launch-Choogle.ps1`)** using Chromium **`WebContentsView`**, `choogle://` scheme, adblock, & isolated NTFS runtime; `Sync-ChoogleProjects.ps1` synced **`2026-12-01 23:05:38`** (**`78` deduplicated projects** in `projects-registry.json`), offline Service Worker, local inverted index",
+    "action": "Track **Electron `44.x`** (Chromium 152, Node v24.18.1, W3C Clipboard API, statically linked ANGLE) & Chrome 157/158 security backports; run `Launch-Choogle.ps1 -SmokeTest`; ensure `folddeck`, `command helper`, and `homes compariable` resolve cleanly in `projects-registry.json`"
   },
   "portfolio": {
     "name": "portfolio",
@@ -500,8 +500,8 @@
     "category": "Web / Career Showcase",
     "stack": "HTML5, CSS3, JS, Markdown, PDF Resumes",
     "status": "Active",
-    "frontier": "Chase Hamilton Master Developer & Infrastructure Showcase (`README.md` & `projects.json` refreshed **`2026-11-26 18:05`**), dynamic GitHub REST/GraphQL API integration, **interactive terminal CLI modal (`app.js`)**, Bento grid, live operational health badges synced from `deploy/health_status.json`",
-    "action": "Keep `projects.json` & CLI emulator synced with `deploy/PROJECT_CATALOG.json` and `resume` PDFs"
+    "frontier": "Chase Hamilton Master Developer & Infrastructure Showcase (`README.md` & `projects.json` refreshed **`2026-12-01 18:07`**), dynamic GitHub REST/GraphQL API integration, **interactive terminal CLI modal (`app.js`)**, Bento grid, live operational health badges synced from `deploy/health_status.json`",
+    "action": "Keep `projects.json` & CLI emulator synced with `deploy/PROJECT_CATALOG.json` (`96` projects) and `resume` PDFs"
   },
   "onestop": {
     "name": "onestop",
@@ -532,8 +532,8 @@
     "category": "DevOps / Control",
     "stack": "PowerShell, SQLite, JSON",
     "status": "Active",
-    "frontier": "Automated health audits (`Test-ProjectHealth.ps1`, `routine_scan.ps1`), full portfolio catalog sync (`PROJECT_CATALOG.json` tracking **94 total scanned projects**, **36 deployable**, **6 in progress**, verified **`2026-11-27 23:00:01`**), nightly health scan (verified **`2026-11-27 23:01:14`**: **17/17 Deploy Suite 100% Healthy**, 0 degraded, 0 critical in `3,659.69 ms`)",
-    "action": "Promote `foldnav`, `Human Motion inputs`, `foldscape`, `Popular Github Projects`, `Google Flow- Movies`, `Google Flow-music`, & `Maps and Wikepedia` from `Incomplete`/`Testing` to `Deployable`/`Active` in `PROJECT_CATALOG.json`; trigger `Bookmark-favorites/Run-BookmarkSync.ps1` on new folder detection"
+    "frontier": "Automated health audits (`Test-ProjectHealth.ps1`, `routine_scan.ps1`), full portfolio catalog sync (`PROJECT_CATALOG.json` tracking **96 total scanned projects**, **37 deployable**, **6 in progress**, verified **`2026-12-01 23:00:02`**), nightly health scan (verified **`2026-12-01 23:03:03`**: **17/17 Deploy Suite 100% Healthy**, 0 degraded, 0 critical in `7,878.11 ms`)",
+    "action": "Catalog newly created **`homes compariable`**, promote `folddeck`, `foldnav`, `Human Motion inputs`, `foldscape`, `Popular Github Projects`, `Google Flow- Movies`, `Google Flow-music`, & `Maps and Wikepedia` from `Incomplete`/`Testing` to `Deployable`/`Active`; trigger `Bookmark-favorites/Run-BookmarkSync.ps1` on new folder detection"
   },
   "sandbox": {
     "name": "sandbox",
@@ -548,24 +548,24 @@
     "category": "Quantitative Finance",
     "stack": "Python 3.12, UV, alpaca-py, cuDF",
     "status": "Active",
-    "frontier": "NVIDIA RAPIDS cuDF GPU acceleration (`cudf.pandas.install()`), Volume-Filtered Carter Squeeze (VWAP & 21/50 EMA), Wyckoff Spring smart-money absorption ($>2.0\\times$ volume), Half-Kelly capital sizing, **point-in-time fundamentals & delisted-ticker survivorship hygiene, 2016\u2013Nov 2026 Form 13F institutional benchmark w/ friction, 1-year 16-AI-model live benchmark, non-PnL live-transition anomaly telemetry, regime-dependent ATR slippage, 1x/2x/4x cost-frontier stress testing, limit trade-through fills, walk-forward OOS + permutation/p-value & tick Sharpe validation (`r/algotrading` Nov 2026)**, **`ZhuLinsen/daily_stock_analysis`** local LLM filing/sentiment pattern, Alpaca paper-to-live 1-share canary execution",
-    "action": "Run 1x/2x/4x slippage stress tests, permutation/p-value, survivorship-free & tick-granularity validation against winning 1-min backtests; add non-PnL fill-latency/quote-staleness anomaly checks + offline Ollama SEC-filing/earnings sentiment screen; execute 1-share live canary phase in `alpaca_broker.py`"
+    "frontier": "NVIDIA RAPIDS cuDF GPU acceleration (`cudf.pandas.install()`), Carter Squeeze, Wyckoff Spring, Half-Kelly sizing, **`r/algotrading` Nov\u2013Dec 2026**: LLM backtest trap guards (`df['signal'].shift(1)` look-ahead, pre-split scaling leakage), **`1.2x\u20131.5x` measured slippage multiplier**, ADV sizing, 15%\u201320% multi-leg options friction, `signal_mid`/`nbbo_mid`/`fill` telemetry, permutation/p-value & tick Sharpe validation, **`Wangdev0/ebti v1.0.0`** verifiable market timelines, **`ZhuLinsen/daily_stock_analysis`** local LLM sentiment",
+    "action": "Run `1x/2x/4x` & `1.2x\u20131.5x` canary-calibrated slippage stress tests, permutation/p-value, survivorship-free & tick validation; enforce `shift(1)` & split-hygiene lints; add `signal_mid`/`nbbo_mid`/`fill` logger + `ebti` timeline verification"
   },
   "stock Bot traders": {
     "name": "stock Bot traders",
     "category": "Quantitative Finance / Algotrading",
     "stack": "Python 3.12, alpaca-py, CCXT, Flask",
     "status": "Active",
-    "frontier": "Multi-broker execution architecture (Alpaca equities & CCXT crypto), `alpaca-py` parent `LimitOrderRequest` (zero entry slippage) & stop-limit `StopLossRequest`, rug pull detector & liquidity cliff sentinel (`core/rug_pull_detector.py`), regulatory compliance engine (PDT & wash-sale check), vectorized alpha factors & screeners, real-time Web GUI dashboard (localhost:5000), automated daily upskilling sentinel (verified active **`2026-11-27 17:00:52`**: `CHOP_BEAR` regime, top momentum `AAPL` +13.53% / Sharpe 2.34, 5 `AAPL` shares **`$100,071.79`** equity **`+$70.45` / `+4.08%`** unrealized, `NTDOY` +3.11%, `MSFT` -1.11%, `NVDA` -28.71%, `BTC-USD` -23.53% / `ETH-USD` `Safe=True`, 0/3 PDT, 100% SEC 15c3-5 compliant)",
-    "action": "Ingest coiling volatility squeeze signals from `stock watch` into vector screener; add ATR-scaled slippage stress testing, intrabar tick-state restart parity, unintended short-skew check, & sector-batch cap (`r/algotrading` Nov 2026); maintain daily upskill logs"
+    "frontier": "Multi-broker execution (`alpaca-py` limit bracket orders & `CCXT`), `core/rug_pull_detector.py`, PDT & wash-sale checker, Web GUI (`localhost:5000`), automated daily upskilling sentinel (verified active **`2026-12-01 17:01:06`**: **`$100,039.29`** total equity, `$98,275.54` cash, 5 `AAPL` shares @ `$345.16 -> $352.75` **`+$37.95` / `+2.20%`** unrealized, 0.00% drawdown, `CHOP_BEAR`, 0/3 PDT, 100% SEC 15c3-5 compliant)",
+    "action": "Ingest coiling volatility squeeze signals from `stock watch`; add `1.2x\u20131.5x` live fill slippage calibration, intrabar tick-state restart parity, unintended short-skew check, & sector-batch cap (`r/algotrading` Nov\u2013Dec 2026); maintain daily upskill logs"
   },
   "Track Home Value": {
     "name": "Track Home Value",
     "category": "Finance / Real Estate",
     "stack": "Python, Chart.js, CSV, JSON",
     "status": "Active",
-    "frontier": "Collin CAD scraper, Zestimate/Redfin consensus, Collin County ARB Tax protest CMA generator, official Texas Property Tax Form 50-132 evidence packet (Collin CAD account # 2883011 for 1766 Crestridge Cir Princeton TX generated via `MCP`)",
-    "action": "Integrate automated sales comps calculation ($/sqft variance modeling) directly into annual protest PDF pipeline; sync valuation metrics to `My Custom Gui`"
+    "frontier": "Collin CAD scraper, Zestimate/Redfin consensus, Collin County ARB Tax protest CMA generator, official Texas Property Tax Form 50-132 evidence packet (Collin CAD account # 2883011 for 1766 Crestridge Cir Princeton TX generated via `MCP`), paired with new **`homes compariable`** (`2026-12-01`)",
+    "action": "Integrate `homes compariable` CMA normalization ($/sqft variance modeling) directly into annual protest PDF pipeline; sync valuation metrics to `My Custom Gui`"
   },
   "track most wanted": {
     "name": "track most wanted",
@@ -636,7 +636,7 @@
     "category": "Media / YouTube Automation",
     "stack": "PowerShell, Python, YouTube Data API v3, FFmpeg, Pillow, Three.js, CSS",
     "status": "Active",
-    "frontier": "Your Favorite Character's White Noise & Sleep Ambience Automation Engine, high-AVD 3\u20138h sleep loops, 2-Upload Funnel (12\u201318s discovery Short -> 3\u20138h loop), 4-slot rotating character format, **16-episode catalog (`12` rendered, `4` queued)** (`character_rotation_catalog.json`, `New-WhiteNoisePair.ps1`, & `Invoke-AutoUploadQueue.ps1` refreshed **`2026-11-27 22:29`**), automated publishing queue (`youtube_api_upload.py`), licensed audio manifest & 3D studio (`Build-AudioManifest.ps1` adding **`flow_music`** Google Flow Originals & legacy TTS quarantine, `audio_manifest.json`, `studio-engine.js`, `hallway-scene.js`)",
+    "frontier": "Your Favorite Character's White Noise & Sleep Ambience Automation Engine, high-AVD 3\u20138h sleep loops, 2-Upload Funnel (12\u201318s discovery Short -> 3\u20138h loop), 4-slot rotating character format, **16-episode catalog (`12` rendered, `4` queued)** (`character_rotation_catalog.json`, `New-WhiteNoisePair.ps1`, & `Invoke-AutoUploadQueue.ps1` refreshed **`2026-11-28 06:29`**), automated publishing queue (`youtube_api_upload.py`), licensed audio manifest & 3D studio (`Build-AudioManifest.ps1` adding `flow_music`, `audio_manifest.json`), **`StreamTube-1.0.2-windows-x64.zip`** (`agent-tools/stream-tube/`)",
     "action": "Execute `Invoke-AutoUploadQueue.ps1` across rendered episodes; verify YouTube Data API v3 OAuth2 token refresh; sync `Google Flow-music` `-14 LUFS` monetization-safe beds via `Build-AudioManifest.ps1`"
   },
   "My Social Media": {
@@ -700,15 +700,15 @@
     "category": "AI / Open-Source Radar",
     "stack": "Node.js >=24, SSE, Vercel, PWA, JS",
     "status": "Active",
-    "frontier": "**`Fresh New TeCH (StackPulse)` / `github-trending-radar` v1.0.0 (`README.md`, `server.mjs`, `vercel.json`, `public/`, `dist/`, refreshed `2026-11-27 09:16`)**: Verified **`2026-11-27`** daily report (`reports/2026-11-27.md`) + **23+ `agent-tools/`** spotlighting **`morluto/rea`** (`480.7k`\u2605), **`openclaw` (`v2026.11.10`)**, **`obra/superpowers` (`v7.0.2`)**, **`hermes-agent` (`v0.23.4`)**, **`opencode` (`v2.4.2`)**, **`n8n@2.49.8`**, **`ollama` (`v0.40.18`)**, **`claw-code` (`v0.1.15`)**, **`AutoGPT` (`v0.12.1`)**, **`Marvisak/VIctory` (`13.7k`\u2605)**, **`xcl-dev/xcl` (`8.7k`\u2605)**, **`4lwayz/portwatch-vi` (`6.4k`\u2605)**, **`fast-anything` (`v0.8.10`, `4.4k`\u2605)**, **`xnulinux` (`4.3k`\u2605)**, **`leonida` (`2.6k`\u2605)**, **`Xbox2Windows`**, **`opengame`**, **`Stream-Tube-Desktop` (`v0.7.5-alpha`)**, **`KuroCat` (`v5.1.3`)**, **`deslop-please` (`v0.1.6`)**, **`sprite-stacking`**, **`ScarlettPort` (`v0.5.4`)**, **`songe` (`0.1.0a15`)**, **`papercraft`**, & **`erkamyaman/safe-anything` (`v1.1.0`)** (`safe-anything-v1.1.0-x86_64-pc-windows-msvc.zip`)",
-    "action": "Deploy to Vercel (`vercel.json` ready); reclassify from Incomplete to Deployable in `deploy/PROJECT_CATALOG.json`; run `agent-tools/safe-anything/bin/safe-anything.exe . --offline` across workspace; keep `agy-fast v0.3.2`, `songe`, `sprite-stacking`, `papercraft`, `opengame`, and `fast-anything v0.8.10` synced across `How to train your AI`, `game studio`, & `Google Flow-music`"
+    "frontier": "**`Fresh New TeCH (StackPulse)` / `github-trending-radar` v1.0.0 (`server.mjs`, `vercel.json`, `public/`, refreshed `2026-12-01 09:31`)**: Verified **`2026-12-01`** daily report (`reports/2026-12-01.md`) + **29+ `agent-tools/`** spotlighting **`morluto/rea`** (`rea-agents-7.0.0`, `485.6k`\u2605), **`openclaw` (`v2026.11.13`)**, **`mattpocock/skills` (`v1.3.2`)**, **`ECC` (`v2.2.3`)**, **`hermes-agent` (`v0.23.5`)**, **`opencode` (`v1.19.6`)**, **`n8n@3.4.1`**, **`ollama` (`v0.40.19`)**, **`dify` (`1.20.0`)**, **`cc-switch` (`v4.0.46`)**, **`VIctory-NVIDIA` (`v2026.11.30.03`)**, **`llm.asm`**, **`opengame`**, **`f-ck_data_brokers`**, **`QuixiAI/nvdriver v0.1.0`**, **`foxhound v0.8.2`**, **`ScarlettPort v0.6.0`**, **`Captae v0.4.0`**, **`cool_fox`**, **`ebti v1.0.0`**, **`glsl-studies`**, **`Unlimited-SVG`**, **`gguf-radar v0.1.5`**, **`fast-decomp`**, **`clara v1.0.0`**, **`tabc v1.2.0`**, **`100x-engineer-skill`**, **`fast-anything v0.9.0`**, **`PiBot`**, **`deepseek-harness`**, **`StreamTube 1.0.2`**, & **`safe-anything v1.1.0`**",
+    "action": "Deploy to Vercel (`vercel.json` ready); reclassify from Incomplete to Deployable in `deploy/PROJECT_CATALOG.json`; run `safe-anything.exe . --offline` & `gguf-radar scan` on local weights; keep `fast-anything v0.9.0`, `100x-engineer-skill`, `f-ck_data_brokers`, & `tabc v1.2.0` synced across portfolio"
   },
   "increase my bing score": {
     "name": "increase my bing score",
     "category": "Automation / Productivity",
     "stack": "PowerShell 5.1/7+, Edge, Task Scheduler",
     "status": "Active",
-    "frontier": "**Active daily automation (`2026-11-27 09:00:01`)**: `Invoke-BingRewardsSearch.ps1` (Microsoft Edge signed-in profile automation, `20 topics \u00d7 10 modifiers` randomized pool, `[CmdletBinding(SupportsShouldProcess)]`, `[PSCustomObject]` streaming), `Register-BingRewardsTask.ps1` (`BingRewardsDailySearch`), plus `README.md` & `.gitignore`",
+    "frontier": "**Active daily automation (`2026-12-01 09:00`)**: `Invoke-BingRewardsSearch.ps1` (Microsoft Edge signed-in profile automation, `20 topics \u00d7 10 modifiers` randomized pool, `[CmdletBinding(SupportsShouldProcess)]`, `[PSCustomObject]` streaming), `Register-BingRewardsTask.ps1` (`BingRewardsDailySearch`), plus `README.md` & `.gitignore`",
     "action": "Add `search_history.json` deduplication ledger across consecutive days, Pester 5.5+ unit tests, and status reporting into `deploy/health_status.json` & `Choogle`"
   },
   "Bookmark-favorites": {
@@ -716,8 +716,8 @@
     "category": "Portals / Browser Sync",
     "stack": "Python 3.12, PowerShell 5.1/7+, HTML, JSON",
     "status": "Active",
-    "frontier": "**Active daily sync (`2026-11-27 08:00:01`)**: `generate_bookmarks.py` + `Sync-BrowserBookmarks.ps1` + `Run-BookmarkSync.ps1` generating **`95` project bookmarks** (`53` with HTML entry, `42` folder-only) across 6 domain categories (`antigravity-all-projects-bookmarks.html`, `projects-bookmarks.json`) and backing up + syncing Chrome & Microsoft Edge `Bookmarks` files",
-    "action": "Trigger `Run-BookmarkSync.ps1` automatically from `deploy/routine_scan.ps1` on new project detection; unify JSON export with `Plugins/website-bookmark-manager` and `chrome tab and bar`"
+    "frontier": "**Active daily sync (`2026-12-01 08:00:03`)**: `generate_bookmarks.py` + `Sync-BrowserBookmarks.ps1` + `Run-BookmarkSync.ps1` generating project bookmarks across 6 domain categories (`antigravity-all-projects-bookmarks.html`, `projects-bookmarks.json`) and backing up + syncing Chrome & Microsoft Edge `Bookmarks` files",
+    "action": "Trigger `Run-BookmarkSync.ps1` automatically from `deploy/routine_scan.ps1` to pick up `folddeck`, `command helper`, & `homes compariable`; unify JSON export with `Plugins/website-bookmark-manager` and `chrome tab and bar`"
   },
   "Motion": {
     "name": "Motion",
@@ -740,24 +740,24 @@
     "category": "Media / Generative Audio",
     "stack": "PowerShell, Python, FFmpeg, Web Audio, FastMCP",
     "status": "Active",
-    "frontier": "**Expanded (`2026-11-27 21:13`, 295 files)**: Central Soundtrack, Stem & Cross-Project Integration Hub with **`vault/catalog.json` (`15` tracks)**, **`inbox/sonic-adventure-1-2` `47`-track mix-prep crate** (`26` SA1 + `21` SA2 via `Grab-SonicAdventureCrate.py`), **`sa01-midnight-funk-jazz-fusion`** (`Build-SonicMidnightFunkBlend.py`), **`dashboard/` Audition Console** (`hits_catalog.json` `12` hits @ `-14.38` avg LUFS), **`flow_music_dsp.py`** (`4.39x` overall / `41.01x` phase-lag speedup ready for `fast-anything v0.8.10`), 12 target LUFS syncs, adaptive Godot/Unity/UE5/Web templates, & **`MCP/flow-music-mcp`** (10 FastMCP tools)",
-    "action": "Pair `New-FlowMusicTrack.ps1` brief generation with **Google DeepMind Lyria 3.5 / Lyria Clip** API synthesis; install Rust + `@el4cteo/fast-anything v0.8.10` to port `flow_music_dsp.py` kernels; run `Test-FlowMusicPipeline.ps1`; stream vault tracks into `media player` (SONA) & `Human Motion inputs` Court Hero"
+    "frontier": "**Expanded (`2026-11-27 21:13`, 295 files)**: Central Soundtrack, Stem & Cross-Project Integration Hub with **`vault/catalog.json` (`15` tracks)**, **`inbox/sonic-adventure-1-2` `47`-track mix-prep crate** (`26` SA1 + `21` SA2), **`sa01-midnight-funk-jazz-fusion`**, **`dashboard/` Audition Console** (`12` hits @ `-14.38` avg LUFS), **`flow_music_dsp.py`** (`4.39x`/`41.01x` speedup ready for `fast-anything v0.9.0`), 12 target LUFS syncs, adaptive Godot/Unity/UE5/Web templates, & **`MCP/flow-music-mcp`** (10 FastMCP tools)",
+    "action": "Pair `New-FlowMusicTrack.ps1` brief generation with **Google DeepMind Lyria 3.5 / Lyria Clip** API synthesis; use `fast-anything v0.9.0` (`agent-tools/fast-anything/`) to port `flow_music_dsp.py` kernels; evaluate `Tagwright` FLAC/MP3 tagging; stream vault tracks into `media player` (SONA) & `Human Motion inputs`"
   },
   "media player": {
     "name": "media player",
     "category": "Media / Desktop & PWA",
     "stack": "ES Modules, Web Audio API, Canvas/Shaders, PWA, Electron",
     "status": "Active",
-    "frontier": "**Newly created (`2026-11-25`, 33 files)**: **`SONA \u2014 Studio Media Player`** (`index.html`, `server.mjs`, `Launch-SONA.ps1`, `manifest.webmanifest`, `sw.js`, `electron/main.cjs` w/ `contextIsolation` & `sandbox`), 10-band biquad EQ + 7 presets (`audioEngine.js`), 5 real-time visualizers (`auroraShader`, `harmonicHalo`, `prismBars`, `oscilloscope`, `nebulaWarp`), waveform scrubber, WebVTT/SRT subtitles, metadata parser",
-    "action": "Add **WebCodecs `VideoDecoder` + WebGPU `OffscreenCanvas`** (calling `.close()` on `VideoFrame`), **`AudioWorklet` + `SharedArrayBuffer` Ring Buffer** (via COOP/COEP headers in `server.mjs`), PWA `file_handlers`, Media Session API, Electron `43.x`/`44.x` security patches + `powerSaveBlocker`, & `Google Flow-music` (`15`-track) catalog integration"
+    "frontier": "**Newly created (`2026-11-25`, 33 files)**: **`SONA \u2014 Studio Media Player`** (`index.html`, `server.mjs`, `Launch-SONA.ps1`, `manifest.webmanifest`, `sw.js`, `electron/main.cjs` w/ `contextIsolation` & `sandbox`), 10-band biquad EQ + 7 presets (`audioEngine.js`), 5 real-time visualizers, waveform scrubber, WebVTT/SRT subtitles, metadata parser",
+    "action": "Add **WebCodecs `VideoDecoder` + WebGPU `OffscreenCanvas`** (`.close()` on `VideoFrame`), **`AudioWorklet` + `SharedArrayBuffer`** (COOP/COEP in `server.mjs`), PWA `file_handlers`, Media Session API, **Electron `44.x`** + `powerSaveBlocker`, `StreamTube 1.0.2` / `Captae v0.4.0` / `Tagwright` & `Google Flow-music` integration"
   },
   "foldscape": {
     "name": "foldscape",
     "category": "XR / Mobile / Shaders",
     "stack": "Kotlin, OpenGL ES 3.0, GLSL ES 3.00, Jetpack WindowManager, Compose, Three.js, Vite",
     "status": "Active",
-    "frontier": "**Newly built (`2026-11-25 18:22`, 209 files)**: Universal Foldable Screensaver & Live Wallpaper Suite powered by **10 shared GLSL ES 3.00 shader scenes** (5 procedural + 5 custom optical dioramas incl. Sonic, Shadow, Bruce Lee), Vite/TypeScript/Three.js 3D hardware studio (`studio/`), headless 60fps MP4 exporter (`exporter/export-packs.mjs`), & compiled **`exports/FoldScape-ZFold6.apk`** (`3.67 MB`, `compileSdk 35`, `androidx.window:window:1.3.0`, `FoldScapeWallpaperService`, `FoldScapeDreamService`, `HingeSensorTracker`, `HingeHapticsController`)",
-    "action": "Install `exports/FoldScape-ZFold6.apk` on Galaxy Z Fold 6; adopt **Android 16/17 Live Wallpaper Content APIs** & evaluate Vulkan swapchain reflow; unify posture telemetry with `zfold6 features` (FoldCraft) & `foldnav`; promote from `Incomplete` to `Deployable`/`Active` in `deploy/PROJECT_CATALOG.json`"
+    "frontier": "**Newly built (`2026-11-25 18:22`, 209 files)**: Universal Foldable Screensaver & Live Wallpaper Suite powered by **10 shared GLSL ES 3.00 shader scenes** + **`gokayfem/glsl-studies`** (454 GLSL ES 3.00 reference shaders), Vite/Three.js 3D hardware studio, headless 60fps MP4 exporter, & compiled **`exports/FoldScape-ZFold6.apk`** (`3.67 MB`, `compileSdk 35`, `androidx.window:window:1.3.0`)",
+    "action": "Install `exports/FoldScape-ZFold6.apk` on Galaxy Z Fold 6; adopt **Android 16/17 Live Wallpaper Content APIs** & evaluate Vulkan swapchain reflow; unify posture telemetry with `zfold6 features`, `foldnav`, & `folddeck`; promote from `Incomplete` to `Deployable`/`Active`"
   },
   "Maps and Wikepedia": {
     "name": "Maps and Wikepedia",
@@ -797,7 +797,7 @@
     "stack": "Scaffolding (Empty Dir)",
     "status": "Scaffolding",
     "frontier": "Newly initialized workspace (`11/19/2026`) for Gemini PC desktop automation and browser AI integration",
-    "action": "Scaffold FastMCP v4.2.7a1 + **Google Gemini \"Hydrogen\" (*Tasks in Gemini*)**, **ADK 2.0**, **`WebMCP` (`navigator.modelContext.registerTool`)**, **Android WebView `v159` / `AppFunctions`**, & **`LiteRT.js`** desktop bridge with local `ollama-mcp` fallback and `safe-anything v1.1.0` / `ai defense` path scoping"
+    "action": "Scaffold FastMCP v4.2.7a1 + **Google Gemini \"Hydrogen\" (*Tasks in Gemini*)**, **ADK `v2.10.0+` (`ServiceTier.DEFERRED`)**, **Gemini Enterprise `citation_mappings`**, **`WebMCP` (`navigator.modelContext.registerTool`)**, **Chrome 158 / WebView `v159` / `AppFunctions`**, & **`LiteRT.js`** desktop bridge with local `ollama-mcp` fallback and `safe-anything v1.1.0` / `gguf-radar v0.1.5` path scoping"
   },
   "Neon- orchestrator": {
     "name": "Neon- orchestrator",
@@ -805,7 +805,7 @@
     "stack": "Scaffolding (Empty Dir)",
     "status": "Scaffolding",
     "frontier": "Newly initialized workspace (`11/19/2026`) for multi-agent workflow orchestration and persistent state routing",
-    "action": "Scaffold async Python 3.12 DAG orchestrator backed by SQLite/Neon state, **ADK 2.0 + A2A**, **`ECC` (`v2.2.3`)**, **`claw-code` (`v0.1.15`)**, **`stablyai/orca`**, `hermes-agent` (`v0.23.4`) FTS5 memory, **`safe-anything` (`v1.1.0`)**, **`fast-anything` (`v0.8.10`)**, and `Ctrl+M` MCP Baseline 2.0 HUD"
+    "action": "Scaffold async Python 3.12 DAG orchestrator backed by SQLite/Neon state, **ADK `v2.10.0+` + A2A**, **`ECC` (`v2.2.3`)**, **`claw-code` (`v0.1.15`)**, **`stablyai/orca`**, `hermes-agent` (`v0.23.5`) FTS5 memory, **`openclaw` (`v2026.11.13`)**, **`clara` (`v1.0.0`)**, **`safe-anything` (`v1.1.0`)**, **`fast-anything` (`v0.9.0`)**, and `Ctrl+M` MCP Baseline 2.0 HUD"
   },
   "emulator and rom hunter": {
     "name": "emulator and rom hunter",
@@ -814,5 +814,29 @@
     "status": "Scaffolding",
     "frontier": "Newly initialized workspace (`11/20/2026`) for emulator tracking (Dolphin 2512, ares v148, PCSX2-Qt, RPCS3, DuckStation, ShadPS4, Ryujinx) and ROM verification",
     "action": "Scaffold Python (`uv`) ROM checksum/No-Intro DAT verifier & emulator version updater feeding directly into `game mods/tools/build_grand_rom_catalog.py`"
+  },
+  "folddeck": {
+    "name": "folddeck",
+    "category": "Mobile / Foldable IME",
+    "stack": "Kotlin, Jetpack Compose, WindowManager",
+    "status": "Active",
+    "frontier": "**Newly created (`2026-12-01 13:44`, `23` files + `exports/FoldDeck-ZFold6.apk`)**: System-wide foldable half-screen `InputMethodService` (`FoldDeckImeService.kt`) turning bottom 50% of unfolded Galaxy Z Fold 6 into laptop keyboard + cursor trackpad (`Sensor.TYPE_HINGE_ANGLE`, `onEvaluateFullscreenMode() = false`, `FoldableKeyboardLayout.kt`, `FoldableKeyboardLayoutTest.kt`)",
+    "action": "Install `exports/FoldDeck-ZFold6.apk` on Galaxy Z Fold 6; adopt `androidx.compose.material3.adaptive` + `WindowInsetsCompat` (`imePadding()`); unify hinge telemetry with `zfold6 features`, `foldscape`, & `foldnav`; promote in `deploy/PROJECT_CATALOG.json`"
+  },
+  "command helper": {
+    "name": "command helper",
+    "category": "DevOps / CLI Reference",
+    "stack": "HTML5, CSS3, Vanilla JS, PowerShell",
+    "status": "Deployable",
+    "frontier": "**Newly created (`2026-12-01 18:06`, `6` files)**: **`ShellDeck \u2014 Linux Bash + PowerShell Command Helper`** (`index.html`, `commands.js` 1,212 lines across 8 categories, `app.js`, `styles.css`, `launch.ps1`) with side-by-side Bash/PS5.1/7+ cards, live `{{param}}` substitution, flag explanations, `Ctrl+K` search, & JSON snippet backup",
+    "action": "Add `aws-enterprise-baseline.css` + `MCP` Baseline 2.0 (`Ctrl+M`/`Ctrl+E`), cross-link `Scripting` 14-lab & `RHCSA Exam200`/`docker` Quadlet recipes, and register Playwright smoke test in `deploy/health_status.json`"
+  },
+  "homes compariable": {
+    "name": "homes compariable",
+    "category": "Finance / Real Estate",
+    "stack": "Scaffolding (Empty Dir)",
+    "status": "Scaffolding",
+    "frontier": "Newly initialized workspace (`2026-12-01 23:36`) for neighborhood home comparable sales (CMA) analysis and appraisal equity benchmarking",
+    "action": "Scaffold Python (`uv`) CMA $/sqft variance analyzer & parcel filter feeding into `Track Home Value` and annual Collin CAD Texas Form 50-132 ARB packets; register in `deploy/PROJECT_CATALOG.json`"
   }
 }
