@@ -1,10 +1,10 @@
 # Antigravity Acquired Skills & Projects Ecosystem Digest
 
-Updated: 481 Acquired Skills | 117 Production Projects
+Updated: 482 Acquired Skills | 117 Production Projects
 
 ## 📦 Part 1: Acquired Agent Skills Catalog
 
-### Platform & Customizations (15 skills)
+### Platform & Customizations (16 skills)
 
 #### `agy-customizations`
 Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading priority, discovery mechanisms, and to guide the creation of skills, rules, plugins, hooks, and MCP servers.
@@ -35,6 +35,11 @@ Build, package, and debug MCP Apps for Antigravity: MCP server tools whose resul
 Build MCP servers with Node/TypeScript SDK — tools, resources, prompts, Zod validation, stdio vs Streamable HTTP. Use Context7 or official MCP docs for latest API. Use when building or debugging an MCP server — tools, resources, prompts, validation, or transport choice.
 
 - Source: `C:\Users\chase\.gemini\config\skills\mcp-server-patterns\SKILL.md`
+
+#### `memory`
+Review, understand, update, or delete what the agent remembers across chats.
+
+- Source: `C:\Users\chase\.gemini\antigravity-cli\builtin\skills\memory\SKILL.md`
 
 #### `migrate-agent-settings`
 Migrates the user's MCP servers, skills, slash commands, subagents, and instruction files from other coding agents (Claude Code, Codex, Cursor, Gemini CLI) into one new Antigravity plugin. Use when the user wants to bring over, import, or migrate their setup or config from another agent or tool. Don't use for installing Marketplace plugins or authoring a new plugin from scratch (use the plugin skill).
