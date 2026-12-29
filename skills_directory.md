@@ -1,6 +1,6 @@
 # Antigravity Acquired Skills & Projects Ecosystem Digest
 
-Updated: 482 Acquired Skills | 117 Production Projects
+Updated: 490 Acquired Skills | 122 Production Projects
 
 ## 📦 Part 1: Acquired Agent Skills Catalog
 
@@ -86,7 +86,7 @@ Discover UI plugin panels relevant to the current task and surface a one-click p
 
 - Source: `C:\Users\chase\.gemini\antigravity\builtin\skills\ui-plugin-navigation\SKILL.md`
 
-### Google Cloud & BigQuery Data Engineering (52 skills)
+### Google Cloud & BigQuery Data Engineering (47 skills)
 
 #### `bigquery-ai-ml`
 Leverages BigQuery's built-in machine learning and GenAI capabilities for advanced data analytics. Use when you need to write SQL queries that perform time-series forecasting, predict values, detect outliers or anomalies, find key drivers, perform semantic search or vector search, classify text, calculate similarity, summarize content, translate language, evaluate models, filter by semantic conditions, measure the causal effect of an intervention, compute correlations between columns, generate descriptive statistics and table distribution profiles, detect change points or structural breaks, extract trend or seasonality components, or leverage generative AI capabilities in BigQuery. Do not use for general BigQuery dataset, table, or job management requests.
@@ -102,11 +102,6 @@ Generates Python code using BigQuery DataFrames (BigFrames). Use by default for 
 Discovers and inspects BigQuery Data Transfer Service (DTS) configurations. Use this to identify existing ingestion pipelines and extract datasource or transfer config metadata for data pipelines. Use when a user asks for ingestion scenarios while building or managing data pipelines or when a user asks to "ingest" or "add" data that may already be managed by a DTS transfer.
 
 - Source: `C:\Users\chase\.gemini\config\plugins\data-agent-kit-plugin\skills\bigquery-data-transfer-service\SKILL.md`
-
-#### `bigquery-entity-resolution`
-Guides users end-to-end through in-database Entity Resolution (ER) in BigQuery: deduplicating customer records, building an identity graph / Customer 360, grouping households, and producing Golden Records with stable Canonical Customer IDs. Covers safe profiling and standardization, multi-pass blocking with AI.EMBED + VECTOR_SEARCH, transparent 0-1 match scoring, BigQuery Graph k-hop clustering, survivorship rules, accuracy evaluation, daily incremental matching, (1-epsilon) cluster ID stability, and pointers for scheduling and low-latency serving. Use when the user wants to deduplicate or link records, resolve identities across tables, build unified customer profiles or households, or schedule an ER pipeline. Don''t use for generic graph authoring or querying unrelated to identity resolution, or for non-BigQuery engines.'
-
-- Source: `C:\Users\chase\.gemini\antigravity\cache\marketplaces\antigravity-plugins-official\plugins\data-agent-kit-plugin\1.4.0\skills\bigquery-entity-resolution\SKILL.md`
 
 #### `bigquery-graph-author`
 Provides an end-to-end journey for authoring a BigQuery property graph from your tables or from a model document/diagram (an ER diagram, an ontology, a semantic model): dataset discovery, candidate relationships verified against the data, a readable plan, and `CREATE PROPERTY GRAPH` DDL with schema best practices and semantic measures/dimensions, plus an opt-in verification suite for the landed graph. Use when creating or replacing a property graph, authoring a graph from a dataset or a document, or verifying relationships or suspicious edge counts. Don't use for querying an existing graph, for non-BigQuery graph databases, or for drawing/rendering diagrams.
@@ -148,11 +143,6 @@ Guides users through discovering their database requirements, recommends a Googl
 
 - Source: `C:\Users\chase\.gemini\config\plugins\data-agent-kit-plugin\skills\cloud-databases-onboarding\SKILL.md`
 
-#### `curate-context`
-Creates, imports, pulls, edits, repairs, or publishes a Knowledge Catalog (KC) context set as Open Knowledge Format (OKF v0.3) markdown under `bundle/` with `kcmd`, for BigQuery, Spanner, BigLake, Cloud SQL, AlloyDB, or Hive Metastore. Load FIRST whenever creating, importing, pulling, editing, repairing, or publishing a context set or OKF bundle/folder, or using `kcmd`, before running `kcmd` (never unscoped `kcmd` from pip/npx or unconfirmed `./kcmd`) or editing files: e.g. "build a context set from our sales tables and metric doc", "update churn in our context set and publish". Plans first, validates, and publishes only after user approval at both gates, even when told to work autonomously. Keeps the user's OKF folder/structure. If also asked for OSI-G semantic models, ontology canvases, new glossary terms, access changes, or certification, still use it: builds the context set and declines those parts. Never for read-only catalog search or data questions.
-
-- Source: `C:\Users\chase\.gemini\antigravity\cache\marketplaces\antigravity-plugins-official\plugins\data-agent-kit-plugin\1.4.0\skills\curate-context\SKILL.md`
-
 #### `dak-setup`
 Configures (or reconfigures) the Google Cloud Data Agent Kit (DAK) plugin by checking gcloud and ADC credentials, collecting the GCP project ID, region, and services, and running its bundled `dak-setup` script. Use this proactively and without waiting to be asked whenever a SessionStart hook or any other system/context message reports that the Data Agent Kit plugin is not configured, is missing configuration, or needs to be reconfigured. Also use it whenever the user mentions setting up, configuring, reconfiguring, or changing the project, region, or service integrations for the Data Agent Kit or DAK plugin — even if they phrase it casually, like "dak isn't working" or "I want to enable more GCP service integrations".
 
@@ -172,11 +162,6 @@ Expertise in generating clean, correct, and efficient Dataform pipeline code for
 Expert guidance for creating, modifying, and optimizing dbt pipelines for BigQuery. Use this skill whenever user asks for generating or modifying a dbt model or project. Activate this skill when the user - Creates, modifies, or troubleshoots **dbt models or pipelines** - Needs to **optimize SQL** within a dbt project - Is **setting up a new dbt project** or configuring existing one
 
 - Source: `C:\Users\chase\.gemini\config\plugins\data-agent-kit-plugin\skills\dbt-bigquery\SKILL.md`
-
-#### `discover-assets`
-Finds and inspects data assets across Google Cloud (BigQuery, Spanner, Cloud SQL, AlloyDB, and BigLake/Lakehouse). Load FIRST before listing instances, clusters, databases, datasets, or tables, reading DDL, or querying a database MCP tool, even when the project or database engine is already known, for any natural-language question needing data sources, schemas, metadata, or domain rules. Relevant when: (1) finding, exploring, or inspecting GCP data assets; (2) retrieving schemas, metadata, or governance policies (including a named table); (3) you have a topic (e.g., "sales data") without full schemas; (4) the user asks for enterprise data, metrics, analytics, business terms, financial reports, or industry statistics without full table schemas. Don't use for authoring or publishing context sets (`curate-context`), database provisioning/administration/monitoring, catalog federation, general knowledge unrelated to data, or when explicit table schemas and full SQL/pipeline specs are already provided.
-
-- Source: `C:\Users\chase\.gemini\antigravity\cache\marketplaces\antigravity-plugins-official\plugins\data-agent-kit-plugin\1.4.0\skills\discover-assets\SKILL.md`
 
 #### `discovering-gcp-data-assets`
 Finds and inspects data assets within Google Cloud. Relevant when any of the following conditions are true: 1. The user request involves finding, exploring, or inspecting data assets in Google Cloud, such as: - BigQuery datasets, tables, or views - BigLake catalog or tables - Spanner instances, databases or tables - etc. 2. You need to retrieve the schema, metadata, or governance policies for a GCP data asset. 3. You have a keyword or topic (e.g., "sales data") but lack the specific table or resource ID. 4. You are attempting to find data using `bq ls`, as this skill offers a superior approach. Don't use when: - Assets are outside Google Cloud
@@ -243,11 +228,6 @@ This skill helps the agent generate or update orchestration pipeline definitions
 
 - Source: `C:\Users\chase\.gemini\config\plugins\data-agent-kit-plugin\skills\gcp-pipeline-orchestration\SKILL.md`
 
-#### `gcp-pipeline-provisioning`
-Automates declarative resource creation and provisioning for data pipelines, supporting BigQuery, Dataform, Dataproc, BigQuery Data Transfer Service (DTS), and other resources. It manages environment-specific configurations (dev, staging, prod) through a deployment.yaml file. Use when: - Modifying or creating deployment.yaml for deployment settings. - Resolving environment-specific variables (e.g., Project IDs, Regions) for deployment. - Provisioning supported infrastructure like BigQuery datasets/tables, Dataform resources, or DTS resources via deployment.yaml. Do not use when: - Resources already exist. - Managing resources not supported by `gcloud beta orchestration-pipelines resource-types list`. - Managing general cloud infrastructure (VMs, networks, Kubernetes, IAM policies), which are better suited for Terraform. - Infrastructure spans multiple cloud providers (AWS, Azure, etc.). - Already uses Terraform for the target resources.
-
-- Source: `C:\Users\chase\.gemini\antigravity\cache\marketplaces\antigravity-plugins-official\plugins\data-agent-kit-plugin\1.4.0\skills\gcp-pipeline-provisioning\SKILL.md`
-
 #### `gcp-pipeline-resource-provisioning`
 Automates declarative resource creation and provisioning for data pipelines, supporting BigQuery, Dataform, Dataproc, BigQuery Data Transfer Service (DTS), and other resources. It manages environment-specific configurations (dev, staging, prod) through a deployment.yaml file. Use when: - Modifying or creating deployment.yaml for deployment settings. - Resolving environment-specific variables (e.g., Project IDs, Regions) for deployment. - Provisioning supported infrastructure like BigQuery datasets/tables, Dataform resources, or DTS resources via deployment.yaml. Do not use when: - Resources already exist. - Managing resources not supported by `gcloud beta orchestration-pipelines resource-types list`. - Managing general cloud infrastructure (VMs, networks, Kubernetes, IAM policies), which are better suited for Terraform. - Infrastructure spans multiple cloud providers (AWS, Azure, etc.). - Already uses Terraform for the target resources.
 
@@ -282,6 +262,11 @@ Call the Gemini API from the shell with gemini-api. Use for media generation (im
 Use this skill when writing code that calls the Gemini API for text generation, multi-turn chat, multimodal understanding, image generation, video generation, interactive world simulation (Genie 4), speech generation (TTS), voice design, voice replication, voice remixing, music generation, streaming responses, background research tasks, function calling, structured output, calibrated decisions (yes/no, choice, rubric scoring), or migrating from the old generateContent API. Covers SDK usage and best practices for Gemini models and agents in Python and TypeScript.
 
 - Source: `C:\Users\chase\.gemini\config\plugins\gemini-api\skills\gemini-api-dev\SKILL.md`
+
+#### `gemini-embeddings-rag`
+Use this skill when building retrieval-augmented generation (RAG) with the Gemini API: generating and searching embeddings, choosing a vector database, or using the managed File Search tool. Covers gemini-embedding-2, gemini-embedding-001, chunking, similarity search, File Search stores, metadata filters, and citations in Python and TypeScript.
+
+- Source: `C:\Users\chase\.gemini\antigravity\cache\marketplaces\antigravity-plugins-official\plugins\gemini-api\2.16.0\skills\gemini-embeddings-rag\SKILL.md`
 
 #### `gemini-live-api-dev`
 Use this skill when building real-time, bidirectional streaming applications with the Gemini Live API, or migrating legacy Live models (2.0/2.5/3.1/3.8) to Gemini 4 Live and Gemini 4 Live Translate. Covers WebSocket-based audio/video/text streaming, Proactive Video, mid-session context updates, 2,000+ preset voices, voice activity detection (VAD), background reasoning, asynchronous function calling, session management, ephemeral tokens, live transcription, and live translation. SDKs covered - google-genai (Python), @google/genai (JavaScript/TypeScript).
@@ -322,16 +307,6 @@ Creates Cloud Storage (Google Cloud Storage, or GCS) buckets. Analyzes the workl
 Mounts Cloud Storage buckets as a POSIX file system with Cloud Storage FUSE (gcsfuse). Use when you need to interact with gcsfuse — decide whether FUSE, native gs:// reads, or Filestore/Managed Lustre fits a workload, deploy tuned mounts on GKE, Compute Engine, or Cloud Run, enable and size the file, stat, and list caches, tune mount flags (--implicit-dirs) or config-file settings, apply workload profiles, keep ML checkpointing safe (rename atomicity, hierarchical namespace, close-time finalization, concurrent writers), or diagnose slow training, low throughput, or GCS bill spikes on existing mounts with gcsfuse metrics. Covers mount semantics, the gcsfuse CLI and config file, the GKE gcsfuse CSI driver (Workload Identity principal:// bindings, profile StorageClasses, sidecar sizing), and Cloud Run volume mounts. Don't use for bucket administration or data management without a mount (google-cloud-storage-basics) or for fully POSIX-compliant shared file systems (Filestore, Managed Lustre; use gke-storage).
 
 - Source: `C:\Users\chase\.gemini\config\plugins\data-agent-kit-plugin\skills\google-cloud-storage-fuse\SKILL.md`
-
-#### `managed-mlflow-cli`
-CLI workflow for Google Cloud Managed Service for MLflow REST APIs (since there is no gcloud mlflow command group). Manages Managed MLflow namespaces, model registries, locations, and long-running operations, and inspects or governs experiments, runs, metric history, artifacts, registered models, model versions, tags, and aliases (such as @champion) via the bundled scripts/mlflow_api.py tool. Use when listing, creating, updating, or deleting Managed MLflow namespaces or registries, polling operations, searching experiments/runs/models, or resolving/setting model aliases from the CLI. Do NOT use for setting up local .venv/Jupyter notebooks (use the managed-mlflow-notebook skill), training-loop metric/model logging (use the google-cloud-managed-mlflow Python SDK), or open-source/Databricks MLflow.
-
-- Source: `C:\Users\chase\.gemini\antigravity\cache\marketplaces\antigravity-plugins-official\plugins\data-agent-kit-plugin\1.4.0\skills\managed-mlflow-cli\SKILL.md`
-
-#### `managed-mlflow-notebook`
-Sets up a local Python virtual environment (.venv) and Jupyter kernel for Google Cloud Managed MLflow notebooks. For a fresh folder, constructs Managed MLflow tracking and registry URIs from user-supplied project, location, namespace, and registry values and scaffolds a local Python notebook (basic), a minimal Managed Spark Connect notebook (spark-connect), or an end-to-end Spark XGBoost starter (spark-xgboost-demo) through the google-cloud-managed-mlflow plugin; for a folder that already has an MLflow notebook, sets up the environment for that notebook without generating a new one. Also supports creating a new Managed MLflow namespace or model registry via the REST API when requested. Use when creating, scaffolding, or running a Managed MLflow notebook, creating a Managed MLflow namespace or registry, when setting up or fixing its .venv or kernel, or when %pip fails with "No module named pip". Do NOT use for open-source MLflow servers, Databricks MLflow, or MLflow server-side implementation changes.
-
-- Source: `C:\Users\chase\.gemini\antigravity\cache\marketplaces\antigravity-plugins-official\plugins\data-agent-kit-plugin\1.4.0\skills\managed-mlflow-notebook\SKILL.md`
 
 #### `resolving-mcp-region-configs`
 Mandatory Step 0 pre-flight check for regional Google Cloud MCP servers (e.g. Dataproc) before using MCP tools or falling back to gcloud/bq CLI. Use whenever interacting with Dataproc clusters, Spark batches, jobs, sessions, or regional GCP resources. Fixes regional MCP servers whose endpoint URL still has an unreplaced $GCP_REGION / ${REGION} placeholder across Claude Code, Codex, and Antigravity. Trigger: an expected mcp__*_{service}_* tool is missing entirely (not just failing), or a call to one fails/hangs on a malformed host. Check via ToolSearch/deferred-tools listing before falling back to gcloud/bq CLI. Asks the user for a region, patches the live MCP config file(s), and tells the user how to restart without losing session context.
@@ -1331,7 +1306,7 @@ Looker Developer Onboarding: Step 5. Creates a new Looker project and configures
 
 - Source: `C:\Users\chase\.gemini\config\plugins\looker\skills\setting-up-looker-project\SKILL.md`
 
-### Design, UI/UX & Creative Engineering (69 skills)
+### Design, UI/UX & Creative Engineering (74 skills)
 
 #### `3d-glb-model-pipeline`
 Verified open-source .glb 3D model catalog, PowerShell download and binary header verification script, PMREMGenerator PBR IBL environment lighting, GLTFLoader + AnimationMixer caching/crossfading, and sculpted fallback geometry for Three.js 3D studios. Use whenever sourcing, downloading, loading, lighting, or animating real .glb 3D models in Three.js.
@@ -1357,6 +1332,11 @@ Complete architecture and implementation blueprint for 3D Three.js Stargate port
 Tells your agent what Mobbin can and can't do and how the Mobbin skills work together, so it picks the right one or says when Mobbin isn't the right tool. Read it first, before any other Mobbin skill or tools, when the user asks about Mobbin or its connection, or starts a design task Mobbin could help with, including one that's too big or outside what Mobbin does.
 
 - Source: `C:\Users\chase\.gemini\config\plugins\mobbin\skills\best-practices\SKILL.md`
+
+#### `blender`
+Use Blender via the official Blender Lab MCP server (`blender_blender`), or redirect the user to install and connect Blender when `blender_blender` is missing or unreachable.
+
+- Source: `C:\Users\chase\.gemini\config\plugins\blender\skills\blender\SKILL.md`
 
 #### `canva-agent-guide`
 Start here for any Canva task. Explains how to discover the Canva MCP tools and skills available in the current session, which tool to use for which design job, the shape every multi-step Canva workflow follows, and how to write a new Canva skill. Use whenever the user wants to create, edit, review, resize, brand-check, import, export, or bulk-produce a design, presentation, deck, slides, report, doc, poster, flyer, social post, image, or video, even when they do not name Canva; when it is unclear which Canva tool or skill applies; when no existing skill fits a multi-step Canva workflow; or when asked to build or update a Canva skill. For Canva product questions, use the Help Center or the connected help tool if available.
@@ -1548,6 +1528,11 @@ Work with existing icon systems or create and deliver a custom family. Use for r
 
 - Source: `C:\Users\chase\.gemini\config\skills\kubai-icons\SKILL.md`
 
+#### `meshy`
+Generates 3D models and reference images with Meshy (text to 3D, image to 3D, texturing) with explicit credit-cost confirmation, then downloads GLB, FBX, OBJ or USDZ files. Use when the user asks to create, texture or export a 3D model with Meshy.
+
+- Source: `C:\Users\chase\.gemini\config\plugins\meshy\skills\meshy\SKILL.md`
+
 #### `motion-craftsmanship`
 Eliminates floaty AI motion slop by enforcing tactile physics, spring dynamics, kinetic typography, and drop-in micro-interactions. Synthesizes getlayers.ai, 60fps.design, motion-primitives.com, kinetics.colorion.co, and microkit.co into production-ready prompts and code.
 
@@ -1603,6 +1588,16 @@ Create, customize, and package UI theme plugins (color palettes, syntax highligh
 
 - Source: `C:\Users\chase\.gemini\antigravity\builtin\skills\theme\SKILL.md`
 
+#### `tripo-3d`
+Plans and runs Tripo 3D generation and post-processing (text, image or multiview to 3D, texturing, rigging, animation, retopology, conversion) with explicit cost confirmation. Use when the user asks to create, edit or export 3D models with Tripo.
+
+- Source: `C:\Users\chase\.gemini\config\plugins\tripo-3d\skills\tripo-3d\SKILL.md`
+
+#### `tripo-studio-mcp`
+Use the connected Tripo Studio MCP to create 3D models from text or images, edit geometry and materials, rig or animate models, import or export files, and track or recover Tripo tasks. Use when the user asks for these workflows in Tripo Studio.
+
+- Source: `C:\Users\chase\.gemini\config\plugins\tripo-studio-mcp\skills\tripo-studio-mcp\SKILL.md`
+
 #### `unprompted`
 Core anti-slop rulebook and Delivery Gate for AI coding agents. Stops generic AI-shaped UI, copywriting, accessibility failures, broken mobile reflow, and boilerplate code comments. Always load as the foundation filter.
 
@@ -1632,6 +1627,11 @@ Responsive mobile reflow, breakpoint choreography, touch target sizing, overflow
 Visual composition, surface hierarchy, spatial rhythm, typography calibration, purposeful motion, and Core Web Vitals rules for web interfaces. Load alongside unprompted whenever designing, styling, or refactoring UI components or pages.
 
 - Source: `C:\Users\chase\.gemini\config\skills\unprompted-ui\SKILL.md`
+
+#### `using-unity`
+Index of Unity's full library of skills and guides, with every skill's description and file. Make sure to use this skill for any Unity game development task, from gameplay, graphics and UI to multiplayer, live services, monetization, user acquisition, builds and performance, including advice questions, before writing code or answering.
+
+- Source: `C:\Users\chase\.gemini\config\plugins\unity\skills\using-unity\SKILL.md`
 
 #### `web-3d-asset-craftsmanship`
 Synthesizes jiro.build (curated AI web design & UI layout prompts), fffuel.co (SVG gradients, patterns, organic grain, and fractal noise textures), poly.pizza (free low-poly 3D GLTF/GLB models for Three.js/R3F), fontshare.com (ITF commercial-free display & body typography like Clash Display, Satoshi, Cabinet Grotesk, General Sans), and ambientcg.com (CC0 public-domain PBR materials, normal/roughness/AO maps, and HDRIs) into production-ready code, shaders, and baselines across all frontend and 3D WebGL projects.
@@ -1857,12 +1857,22 @@ Aligns an eye-in-hand physical or simulated robot arm end-effector (SO-101, I2RT
 
 - Source: `C:\Users\chase\.gemini\config\plugins\robotics\skills\visual-servoing\SKILL.md`
 
-### Structural Biology & Molecular Modeling (11 skills)
+### Structural Biology & Molecular Modeling (13 skills)
 
 #### `alphafold-database-fetch-and-analyze`
 Retrieve and analyze AlphaFold predicted structures for a protein. Use when the user provides a specific UniProt Accession ID and wants structural confidence metrics (pLDDT), domain boundary analysis, or disorder assessment. Do not use if the user only has a protein name, gene name, or amino acid sequence — ask for a UniProt ID first.
 
 - Source: `C:\Users\chase\.gemini\config\plugins\structural-biology\skills\alphafold_database_fetch_and_analyze\SKILL.md`
+
+#### `alphafold-kinome`
+Use when finding upstream Ser/Thr kinases for a phosphosite, profiling predicted pSer/pThr sites across a protein, or finding downstream substrates for a Ser/Thr kinase across human, model organisms (mouse, fruit fly, worm, budding yeast, fission yeast), or custom precomputed exports using AlphaFold Kinome probabilities and confidence tiers. Do not use for tyrosine (pTyr) phosphorylation or de novo sequences.
+
+- Source: `C:\Users\chase\.gemini\antigravity\cache\marketplaces\antigravity-plugins-official\plugins\structural-biology\1.3.0\skills\alphafold_kinome\SKILL.md`
+
+#### `alphafold3`
+Folds protein monomers, multimers, nucleic acids, and ligand complexes with AlphaFold 3 on Google Cloud by running full sharded genetic, RNA, and PDB template searches on Cloud Batch followed by open-weights GPU structure prediction on Cloud Run or Cloud Batch, composing with the google-cloud-developer peer plugin. Use when predicting 3D biomolecular structures, generating AlphaFold 3 MSAs and templates from full sequence databases, or evaluating pTM, ipTM, pLDDT, PAE, and clash metrics. Don't use for classical molecular dynamics, small-molecule-only conformers without biopolymers, or sequence-only homology BLAST without 3D folding.
+
+- Source: `C:\Users\chase\.gemini\antigravity\cache\marketplaces\antigravity-plugins-official\plugins\structural-biology\1.3.0\skills\alphafold3\SKILL.md`
 
 #### `biomolecular-structure-viewer`
 Interactive 3D biomolecular structure viewer via Mol*. Renders 3D molecular structures from local workspace files (.cif, .mmcif, .pdb) or conversation artifacts, and manages user 3D annotations and highlighted residues. Use when the user asks to visualise a protein or nucleic acid, display a 3D structure, or asks about 3D biomolecular structure annotations and highlighted residues.
@@ -1914,12 +1924,17 @@ Access protein metadata, function, taxonomy, and sequences across UniProtKB, Uni
 
 - Source: `C:\Users\chase\.gemini\config\plugins\structural-biology\skills\uniprot_database\SKILL.md`
 
-### Genomics & Variant Impact (14 skills)
+### Genomics & Variant Impact (15 skills)
 
 #### `alphagenome-atlas-website-links`
 Constructs deep-links and URLs for the AlphaGenome Atlas website. Supports generating single-variant exploration links (1-based VCF-style coordinates), genomic locus views (1-based closed chr:start-end), candidate summary tables, and AlphaGenome reference vs. alternate predictions. Use when visualizing, exploring, charting, or linking genetic variants and genomic loci on the AlphaGenome Atlas, or when asked to inspect, view, or link predictions for a genomic variant. Don't use for computing raw AlphaGenome variant predictions directly without Atlas URLs (use alphagenome-single-variant-analysis or alphagenome-variant-impact-score).
 
 - Source: `C:\Users\chase\.gemini\config\plugins\genomics\skills\alphagenome_atlas_website_links\SKILL.md`
+
+#### `alphagenome-model`
+Use when running live DNA sequence predictions, variant or interval scoring, track plotting, in silico mutagenesis (ISM), single-cell expression conditioning, input-gradient attribution, or GENCODE/condition lookups in human (GRCh38) or mouse (mm10) with the alphagenome Python SDK (v2 default, v1 legacy). Don't use for ClinVar pathogenicity, empirical GTEx eQTLs, precomputed Atlas AVI / batch VCF scans, or Atlas website deep links.
+
+- Source: `C:\Users\chase\.gemini\antigravity\cache\marketplaces\antigravity-plugins-official\plugins\genomics\1.1.0\skills\alphagenome_model\SKILL.md`
 
 #### `alphagenome-single-variant-analysis`
 Analyzes genetic variant effects on gene expression (RNA-seq), chromatin accessibility (DNASE), histone marks (ChIP), and transcription factors using the AlphaGenome API. Use when the user asks about non-coding variant effects, pathogenicity, clinical significance, disease associations, functional effects, gene expression changes, splicing disruption, or regulatory effects in promoters and enhancers. Also use for resolving biological terms to tissue/cell-type ontologies (UBERON/CL) or analyzing variants in chr:pos:ref>alt format.
@@ -2137,7 +2152,7 @@ Search PubMed for scientific literature, including published clinical trials. Fe
 
 - Source: `C:\Users\chase\.gemini\config\plugins\chemistry\skills\pubmed_database\SKILL.md`
 
-### Developer Workflows & Automation (41 skills)
+### Developer Workflows & Automation (45 skills)
 
 #### `accidental-data-loss-prevention`
 **STOP AND VERIFY**: Before running any command or tool that results in irreversible data loss, you MUST obtain explicit user consent. When in doubt, ask. It is better to wait for confirmation than to accidentally delete production data or critical project assets. Use this for: - SQL: DROP TABLE/VIEW/SCHEMA/DATABASE, TRUNCATE, or broad DELETE (missing WHERE or using 1=1). - Cloud Storage: gsutil rm or gcloud storage rm targeting production data or critical buckets. - Infrastructure: gcloud projects delete, deleting Spanner/BigQuery/Dataproc resources, deleting secrets, or KMS key destruction.
@@ -2344,7 +2359,27 @@ Distills a completed user workflow or interaction into a reusable agent skill. U
 
 - Source: `C:\Users\chase\.gemini\config\plugins\chemistry\skills\workflow_skill_creator\SKILL.md`
 
-### Media & Video Strategy (20 skills)
+#### `zapier-connect`
+Connect or reconnect the Zapier MCP server when no Zapier tools are available or authentication has failed. Use when Zapier is not connected, there are no Zapier tools, the user asks to connect or reconnect Zapier, a Zapier call fails with an authentication or 401 error, or an action does not appear after the user enabled it. Once connected, hands off to zapier-quickstart.
+
+- Source: `C:\Users\chase\.gemini\config\plugins\zapier\skills\zapier-connect\SKILL.md`
+
+#### `zapier-detect-workflows`
+Use when the user repeats a request (even a single read) or describes habits, schedules, reuse, or manual work. Users rarely say "workflow." Suggests a Zap workflow once, with evidence, and routes the choice to build or save. Explicit build or save requests go straight to those skills; one-time reminders use available scheduling tools.
+
+- Source: `C:\Users\chase\.gemini\config\plugins\zapier\skills\zapier-detect-workflows\SKILL.md`
+
+#### `zapier-quickstart`
+Zapier MCP onboarding for new users. Help the user find something they would want handled again. Show it working once, for real. Then offer to keep it running.
+
+- Source: `C:\Users\chase\.gemini\config\plugins\zapier\skills\zapier-quickstart\SKILL.md`
+
+#### `zapier-status`
+Check the health of your Zapier MCP setup. Three modes — health check (dashboard view), audit (find waste and duplicates), diagnose (systematic troubleshooting). Use when asking "is my MCP working?", "check my tools", "audit my setup", "what's broken?", or "zapier status".
+
+- Source: `C:\Users\chase\.gemini\config\plugins\zapier\skills\zapier-status\SKILL.md`
+
+### Media & Video Strategy (21 skills)
 
 #### `audio-mix-reviewer`
 Dedicated Audio Mix Reviewer agent for Chase Hamilton's YouTube pipeline (@chaseham00). Evaluates whether background music (BGM), character soundbytes, and game sound effects blend cleanly without masking, clashing, or clipping, and acts as the final audio sign-off before publishing.
@@ -2406,6 +2441,11 @@ Write Kling AI / 可灵 video prompts and storyboards, prepare video settings in
 
 - Source: `C:\Users\chase\.gemini\config\plugins\kling-ai\skills\kling-ai-generate-video\SKILL.md`
 
+#### `kling-anime-production`
+End-to-end production workflow for creating high-impact AI anime and sakuga fight scenes using Kling 4.5 Preview (via Higgsfield Anime Studio or compatible hosts). Use whenever planning, prompting, generating, troubleshooting, or editing AI anime fights, reference keyframes, IP-safe/filter-safe action prompts, or multi-take 480p-to-1080p video pipelines.
+
+- Source: `C:\Users\chase\.gemini\config\skills\kling-anime-production\SKILL.md`
+
 #### `magnific-to-invideo`
 Use when the person has clips from Magnific and wants a finished video: put the clips in order, add captions and music, export.
 
@@ -2462,22 +2502,22 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 - **Target Action**: Integrate Draco compression, `r188` Mip-Splatting Gaussian Splatting, `loopmap` SfM point clouds, `img2threejs v2.0.1`, Ink Studio SDF & `sprite-stacking` exports, `r188` `GPUTimer`, EON BRDF, and `Three-Live` glTF compilation
 
 ### `3rdparty coding tools` (Maintenance / Staging)
-- **Stack**: `Empty Workspace Dirs (`2026-12-09`)`
+- **Stack**: `Empty Workspace Dirs (`2026-12-09` & `2026-12-24`)`
 - **Status**: `Scaffolding`
-- **Frontier Architecture**: Newly detected empty workspace directories (`Incomplete` in `PROJECT_CATALOG.json`)
-- **Target Action**: Populate `3rdparty coding tools` with audited local CLI toolkits (`fastsh`, `nanolize`, `ratchet`, `safe-anything`, `agy-fast`) or archive/remove empty `New folder` to keep catalog hygiene clean
+- **Frontier Architecture**: Newly detected empty workspace directories (`Incomplete` in `PROJECT_CATALOG.json`, including `New folder (2)` added Dec 24)
+- **Target Action**: Populate `3rdparty coding tools` with audited local CLI toolkits (`fastsh`, `nanolize`, `ratchet`, `safe-anything`, `agy-fast`) or archive/remove empty `New folder` & `New folder (2)` to keep catalog hygiene clean
 
 ### `AAC` (Assistive Tech / Accessibility)
 - **Stack**: `TypeScript, Vite, Kotlin APK, Three.js, Web Speech API, PWA, CSS`
 - **Status**: `Active`
-- **Frontier Architecture**: **Upgraded `2026-12-13 09:27` (`69` files, `2.96 MB`)**: Amina Universal AAC & Systematic Phonics Studio (`Open Board Format .obf/.obz`, Modified Fitzgerald Key, "Amina" voice, decodable micro-phonics, `tiny-voca v0.2.0`, `aria-live="assertive"`), **new Three.js 3D WebGL Food Decision Wheel (`js/food-wheel-3d.js`, `js/food-wheel.js`)**, **`css/aac-antislop-polish.css`**, **recompiled `Amina-AAC-Studio.apk` (`363.9 KB`, `android/build-apk.ps1`)**, **`js/aac-clinical-suite.js`** (Proloquo2Go 4-stage Progressive Language masking, TD Snap QuickFires, SNUG phonetic keyboard, LAMP Motor-Plan Word Finder), **`docs/AAC-WHITE-PAPER-BENCHMARK.md`**, `chance-invaders.html`, `dallas-cowboys-studio.html`
-- **Target Action**: Install & verify `Amina-AAC-Studio.apk` on Galaxy Z Fold 6 (`TextToSpeech` + `Vibrator` bridge); test 3D Food Wheel (`food-wheel-3d.js`), Progressive Language Stages 1–4, QuickFires, SNUG keyboard, `.obf`/`.obz` export, WCAG AAA contrast, & `Google Flow-music` `-18 LUFS` stems; patch Vite to `8.4+` & bind strictly to `127.0.0.1` (`CVE-2026-140097` due Dec 14)
+- **Frontier Architecture**: **Rebuilt (`2026-12-26 15:43`)**: **`Amina-AAC-Studio.apk` (`376,447 B`)** w/ custom `ic_launcher.png` bundled into **`ZFold6-APKs-Download`** + **Nocturne UI**, atop Three.js 3D Food Decision Wheel (`food-wheel-3d.js`), `aac-clinical-suite.js` (Proloquo2Go Stages 1–4, QuickFires, SNUG, LAMP), `Open Board Format .obf/.obz`, `tiny-voca v0.2.0`, & **`Three.js r188`**
+- **Target Action**: Verify rebuilt **`Amina-AAC-Studio.apk` (`376,447 B`)** on Galaxy Z Fold 6 (`TextToSpeech` + `Vibrator` bridge); test 3D Food Wheel (`food-wheel-3d.js`), Progressive Language Stages 1–4, QuickFires, SNUG keyboard, `.obf`/`.obz` export, WCAG AAA contrast, & `Google Flow-music` `-18 LUFS` stems; patch Vite to `8.4+` & bind strictly to `127.0.0.1` (`CVE-2026-140097`)
 
 ### `Bookmark-favorites` (Portals / Browser Sync)
 - **Stack**: `Python 3.12, PowerShell 5.1/7+, HTML, JSON`
 - **Status**: `Active`
-- **Frontier Architecture**: **Active daily sync (`2026-12-23 08:39:07`)**: `generate_bookmarks.py` + `Sync-BrowserBookmarks.ps1` + `Run-BookmarkSync.ps1` generating **`108+` project bookmarks** across 6 domain categories (`antigravity-all-projects-bookmarks.html`, `projects-bookmarks.json`) and backing up + syncing Chrome & Microsoft Edge `Bookmarks` files
-- **Target Action**: Trigger `Run-BookmarkSync.ps1` automatically from `deploy/routine_scan.ps1` on new folder detection (capturing `Rog Ally`, `google fitbit air`, & `Tailscale`); unify JSON export with `Plugins/website-bookmark-manager`, `New desktop GUI/chrome-bookmark-organizer`, and `chrome tab and bar`
+- **Frontier Architecture**: **Active daily sync (`2026-12-26 09:08:10`)**: `generate_bookmarks.py` + `Sync-BrowserBookmarks.ps1` + `Run-BookmarkSync.ps1` generating **`114` project bookmarks** (`62` HTML / `52` folder-only, up from `111` on `12/24` & `112` on `12/25`) across 6 domain categories (`antigravity-all-projects-bookmarks.html`, `projects-bookmarks.json`) and syncing Chrome & Microsoft Edge `Bookmarks` files
+- **Target Action**: Verify new `tv remotes` & `google nest` resolve cleanly in `Run-BookmarkSync.ps1`; keep automated trigger wired from `deploy/routine_scan.ps1` and unify JSON export with `Plugins/website-bookmark-manager`, `New desktop GUI/chrome-bookmark-organizer`, and `chrome tab and bar`
 
 ### `Cert Training Guide` (Education / Certification)
 - **Stack**: `HTML5, CSS3, JS, PowerShell, Web Speech API, YouTube Embed`
@@ -2488,14 +2528,20 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `Choogle` (Search / Portals)
 - **Stack**: `Electron (`WebContentsView`), Node.js, JS, CSS, PWA`
 - **Status**: `Active`
-- **Frontier Architecture**: **Choogle Browser 2.0 (`browser/main.cjs`, `protocol.cjs`, `adblock.cjs`, `Launch-Choogle.ps1`)** using Chromium **`WebContentsView`**, `choogle://` scheme, adblock, & isolated NTFS runtime; `Sync-ChoogleProjects.ps1` synced **`2026-12-24 00:30:31`** (`88` files, `projects-registry.json` + Chrome Dev `162` & EdgeWebView `159.0.4402.78`), offline Service Worker, local inverted index, Chrome 160 early-stable compatibility
-- **Target Action**: Track **Electron `44.x`** & **`v46` beta** (Chromium 160, Node `v26.15.0`) + **Chrome `159.0.8154.112/.113` (`CVE-2026-155242`)** & **Chrome `160` (`chrome://settings/ai`, XSLT v1.0 removal)**; run `Launch-Choogle.ps1 -SmokeTest`; ensure `Rog Ally`, `google fitbit air`, `Tailscale`, `Learning Studio`, `RAM Performance`, & `New desktop GUI` resolve cleanly
+- **Frontier Architecture**: **Choogle Browser 2.0 (`browser/main.cjs`, `protocol.cjs`, `adblock.cjs`, `Launch-Choogle.ps1`)** + **Nocturne Spatial Glass UI** synced (`816E6D012711`); `Sync-ChoogleProjects.ps1` synced **`2026-12-27 23:05:19`** (**`91` deduplicated projects** in `projects-registry.json`); **`Pocket-Caddy`**, **Electron `44.x`/`v46`**, **Chrome `159.0.8154.113` (`CVE-2026-155242`)** & **Chrome `160`**
+- **Target Action**: Track **Electron `44.x`** & **`v46` beta** + **Chrome `159.0.8154.113+` (`155242`)** & **Chrome `160`**; run `Launch-Choogle.ps1 -SmokeTest`; add **`Pocket-Caddy`** reverse-proxy tab preset & verify `metaquest`, `ZFold6-APKs-Download`, `Dashboard modify`, `tv remotes`, `google nest`, `Rog Ally`, `google fitbit air`, & `Tailscale` resolve cleanly
 
 ### `DLm AI Agent` (AI / Enterprise Storage Ops)
 - **Stack**: `Python 3.12, FastAPI, SQLite FTS5, Gemini, Ollama`
 - **Status**: `Active`
 - **Frontier Architecture**: **Upgraded & White-Paper Indexed `2026-12-12 16:54` (`42` files, `github.com/Chammin00/dlm-ai-agent`)**: Deterministic Dell DLm (5.5 `DLm8500`/`DLm2500`, 7.0 `DLm8700`/`DLm2700`, DLMDRD) AI Support Agent with `Dockerfile` + `docker-compose.yml`, **`scripts/ingest_white_papers.py`** (`12/12` indexing 8 official Dell DLm white papers/data sheets/user guides into `dlm_white_papers.json`), `scripts/ingest_custom_docs.py`, `agent/hybrid_search.py` (FTS5 BM25 + TF-IDF RRF $k=60$), `3,526` messages + `7` Cert KBs, obsolete KB `000050140` guard, **`25/25 (100.0%)` · `11.5 ms` avg latency** in `tests/eval_report.json`
 - **Target Action**: Expose **`MCP/dlm-mcp`** via **FastMCP `v4.2.9` / `v3.4.14`** (`FASTMCP_HTTP_ALLOWED_HOSTS` enforced, `@events.source`) + **OpenTelemetry**; benchmark against **`xerj-org/xerj v1.0.0-rc.107`** single-binary Rust BM25+vector MCP pattern; add customer hostname/serial/IP PII redaction middleware; promote from `Incomplete` to `Deployable`/`Active`
+
+### `Dashboard modify` (UI / Design System)
+- **Stack**: `CSS, JavaScript, PowerShell`
+- **Status**: `Deployable`
+- **Frontier Architecture**: **Brand-new (`2026-12-26 11:20`–`11:30`, `4` files)**: **`Nocturne Atelier & Spatial Glass`** fleet design controller (`Install-NocturneTheme.ps1`, `nocturne-spatial-glass.css` master hash **`816E6D012711`**, `nocturne-spatial-glass.js`, `reports/enhancement-scout-2026-12-26.md`) syncing **46 dashboards** across the portfolio with **`0` drifted** & **`0` regressions**
+- **Target Action**: Register `Install-NocturneTheme.ps1 -Check` CSS hash audit (`816E6D012711`) into `deploy/Test-ProjectHealth.ps1`; implement Top-5 enhancements from `reports/enhancement-scout-2026-12-26.md` (`Ctrl+K` global command palette, mobile bottom-nav dock, high-contrast WCAG toggle); promote in `deploy/PROJECT_CATALOG.json`
 
 ### `Game Library` (Portals / Gaming UI)
 - **Stack**: `React, TailwindCSS, Python, Model Context Protocol`
@@ -2506,20 +2552,20 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `Github Portfolio` (Web / Career Showcase)
 - **Stack**: `HTML5, CSS3, JS, Markdown, PDF Resumes`
 - **Status**: `Active`
-- **Frontier Architecture**: Chase Hamilton Master Developer & Infrastructure Showcase (**Updated `2026-12-23 18:05:26`**: `README.md` & `projects.json` refreshed atop `50` showcased projects incl. `ram-performance`, `xbox-dev-mode`, `azure-ai-103-study`, `el10-rhcsa-3d-studio`, `learning-studio`), dynamic GitHub REST/GraphQL API integration, **interactive terminal CLI modal (`app.js`)**, Bento grid, live operational health badges synced from `deploy/health_status.json` (`17/17` in `10,894.03 ms` Dec 24 `00:34`)
-- **Target Action**: Keep `projects.json` & CLI emulator synced with `deploy/PROJECT_CATALOG.json` (`109+` cataloged projects incl. `Rog Ally`, `google fitbit air`, & `Tailscale`), `aws` `SCS-C03`, `DLm AI Agent`, and regenerated `resume` PDFs (incl. `Hardware_Engineering` Dec 22 & AT&T Principal Storage PDF)
+- **Frontier Architecture**: Chase Hamilton Master Developer & Infrastructure Showcase (**Updated `2026-12-25 21:23:44`**: `projects.json` refreshed atop `50` showcased projects incl. `ram-performance`, `xbox-dev-mode`, `azure-ai-103-study`, `el10-rhcsa-3d-studio`, `learning-studio`), dynamic GitHub REST/GraphQL API integration, **interactive terminal CLI modal (`app.js`)**, Bento grid, live operational health badges synced from `deploy/health_status.json` (`17/17` in `11,936.59 ms` Dec 25 `23:06`)
+- **Target Action**: Keep `projects.json` & CLI emulator synced with `deploy/PROJECT_CATALOG.json` (`113` cataloged projects incl. `tv remotes`, `google nest`, `Rog Ally`, `google fitbit air`, & `Tailscale`), `aws` `SCS-C03`, `DLm AI Agent`, and regenerated `resume` PDFs
 
 ### `Google Flow- Movies` (Media / Generative Anime & 3D CGI)
-- **Stack**: `Google Flow, Nano Banana 3, Veo 3.1 Lite, Omni 1.2 Flash, Higgsfield, FFmpeg`
+- **Stack**: `Google Flow, Kling 4.5, Nano Banana 3, Veo 3.1 Lite, Higgsfield, FFmpeg`
 - **Status**: `Active`
-- **Frontier Architecture**: **Three Flagship Productions (`2026-12-20 02:04`)**: (1) **`dead-channel-13` Season 1**: EP01 Full Pilot (`JP_SUB`/`EN_DUB`), EP02 Full Episode, & EP03 Acts 1–2; (2) **`mushroom-gaiden`** (*Dragon of the Shadow Cap*): 60s 1080p24 3D CGI short; (3) **NEW `hells-paradise-toad`** (*Hell's Paradise: Shinobi of the Blooming Cap*): `HELLS_PARADISE_TOAD_JP_SUB.mp4` (`102.2 MB`), `CLEAN.mp4` (`102.5 MB`), `SHORT_9x16.mp4` (`49.8 MB`), `qa_master_grid.png`, `storyboard_sheet.png`, `THUMBNAIL.png`, & `hells_paradise_score.wav`
-- **Target Action**: Publish `hells-paradise-toad` across `youtube channels` / `My Social Media`; render `dead-channel-13/ep03` Act III (`ep3_11`–`ep3_15`) across Google Flow + Higgsfield MCP; adopt Nano Banana 3 (`bunnymarcus/nano-banana-3-api`) & evaluate **`banana3-25d-parallax v1.1.0`**, **`koma-rig`**, **`Vidu-S3`**, **`Concat v0.2.14`**, & **`paperX`**; promote in `deploy/PROJECT_CATALOG.json` & `Choogle`
+- **Frontier Architecture**: **Updated (`2026-12-26 22:44`–`2026-12-27 00:08`)**: **`hells-paradise-toad` V6_FINAL shipped** (`PUBLISH_MANIFEST_V6_FINAL.json`: `17.375s`, `-14.29 LUFS`, 1440p + `1440x2560@60fps`, `CLEAN`/`JP_SUB`/`SHORT`) + **`TRAINING_KLING45_AI_ANIME.md`** codifying Kling 4.5 Preview 480p drafting economics (`33` units/5s), GPT Image 2 starting frames, & Dark Sakuga presets, alongside `dead-channel-13` & `mushroom-gaiden`
+- **Target Action**: Publish `hells-paradise-toad` **V6_FINAL** across `youtube channels` / `My Social Media` + `google nest` notification; enforce **`TRAINING_KLING45_AI_ANIME.md`** 480p preview gating & multi-take splicing on `dead-channel-13/ep03` Act III; adopt Nano Banana 3 & promote in `deploy/PROJECT_CATALOG.json`
 
 ### `Google Flow-music` (Media / Generative Audio)
 - **Stack**: `PowerShell, Python, FFmpeg, Web Audio, FastMCP`
 - **Status**: `Active`
-- **Frontier Architecture**: **Expanded (`2026-11-27 21:13`, 295 files)**: Central Soundtrack, Stem & Cross-Project Integration Hub with **`vault/catalog.json` (`15` tracks)**, **`inbox/sonic-adventure-1-2` `47`-track mix-prep crate**, **`dashboard/` Audition Console** (`12` hits @ `-14.38` avg LUFS), **`flow_music_dsp.py`** (`4.39x`/`41.01x` speedup), 12 target LUFS syncs, adaptive Godot/Unity/UE5/Web templates, & **`MCP/flow-music-mcp`**; **Google DeepMind `Lyria 4`** (targeted track edits & hummed-melody co-production)
-- **Target Action**: Pair `New-FlowMusicTrack.ps1` brief generation with **Google DeepMind `Lyria 4`** & **`ACE-Music/ACE-Music-V1-Flash v0.3.0`** (Dec 16, 2B local faster-than-real-time synthesis); use `fast-anything v0.9.0` to port `flow_music_dsp.py` kernels; evaluate `Tagwright` FLAC/MP3 tagging; stream vault tracks into `media player` (SONA) & `Human Motion inputs`
+- **Frontier Architecture**: **Updated (`2026-12-26 15:50`, `298` files)**: Added **`docs/YOUTUBE_MUSIC_TRAINING_GUIDE.md`** & **Nocturne UI** (`816E6D012711`) atop `vault/catalog.json` (`15` tracks), `sonic-adventure-1-2` 47-track crate, `flow_music_dsp.py`, & `MCP/flow-music-mcp`; **Google DeepMind `Lyria 4`** & **`r/selfhosted` `Music Assistant`** multi-room Cast engine
+- **Target Action**: Pair `New-FlowMusicTrack.ps1` + **`YOUTUBE_MUSIC_TRAINING_GUIDE.md`** with **Lyria 4** & **`ACE-Music-V1-Flash v0.3.0`**; bridge vault tracks & **`Music Assistant`** into `google nest` (`:8787`) multi-room Cast speakers & `media player` (SONA)
 
 ### `Highschool basketball` (Sports / Analytics)
 - **Stack**: `Scaffolding (Empty Dir)`
@@ -2530,8 +2576,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `How to train your AI` (AI / Agents)
 - **Stack**: `Ollama, Python, Modelfiles, Songe`
 - **Status**: `Active`
-- **Frontier Architecture**: NVIDIA Dec 17–24 (**`Bulletin 5916` NVIDIA Dynamo `CVE-2026-67467`/`67470`/`67463` -> `v1.6.2`/`v1.8.0+`**, **Triton `26.12`**, **`Mistral 5 Nano`/`Flash`**, **`Nemotron-Labs Cascade-3-30B-A3B`** 1M ctx, **Nemotron 4 Super**, **Nemotron 3.5 Decision**, **Model Risk Bench**), **OpenShift AI `CVE-2026-11599` (`RHSA-2026:121471`)**, **TensorRT-LLM `47472`/`47473`/`24233`/`24269`**, **ModelOpt `24141`/`67455`**, **Driver `CVE-2026-65152`**, **CUDA `13.5.1` GA** & **TensorRT `11.5.0`**, **Gemini Agent (`Alt+Space` Windows app) & Gemini Live (<0.4s) + Helium**, **Linux `7.4` `io_uring` DMA-BUF GPU-to-NVMe P2P**, **vLLM `0.35.0+` (`Muse-Glimmer-1.5-30B`, `CVE-2026-149677`)**, **SGLang `CVE-2026-15976`**, **`V3sr/chonk.cpp v2.1.0` (staged)**, **`Chotu-TTS v0.3` (staged)**, **`Sudhendra/pretrain-index v0.6.0`**, **`walidboulanouar/freefall v0.3.0`**, **`llx`**, **`anthropics/rattle`**, **`Yetone/magpie v0.1.7217`**, **`openface v0.4.6`**, **`DeepInfer`**, **`tandem.cpp`**, **`Qwen4-35B-A3B-Unbound`**, **PrismML `Ternary-Bonsai-2.5-27B`**, **`MFlashKV`**, **`basinkv v0.1.1`**, **`Invoke-SongeTrainer.ps1`**
-- **Target Action**: Run `Invoke-SongeTrainer.ps1 -RunInit` on RTX 4080; scan GGUFs with `gguf-radar scan`; enforce non-root service accounts, upgrade NVIDIA Dynamo `>=1.6.2`/`1.8.0` (`CVE-2026-67467`/`67470`/`67463`), upgrade Triton `26.12` & OpenShift AI (`CVE-2026-11599`), safe weight deserialization (`weights_only=True` / ModelOpt & TensorRT-LLM `1.4.0` & SGLang vs `CVE-2026-15976`), `vllm >= 0.35.0`, & driver `580.196.11+`/`620.73.04+`; test staged **`chonk.cpp v2.1.0`** (`Mistral 5 Nano` *NemoChonk*), `Cascade-3-30B-A3B`, & `llx`
+- **Frontier Architecture**: **NVIDIA OpenShell `CVE-2026-65093`** (CVSS 9.9 CWE-427 sandbox escape -> **`>= v0.0.34`**), **`NVIDIA/NOCA`**, **`Bulletin 5916` NVIDIA Dynamo `CVE-2026-67467`/`67470`/`67463`** (`v1.6.2`/`v1.8.0+`), **vLLM `CVE-2026-53923`** (GGUF dequantize integer truncation leaking cross-tenant GPU memory -> `v0.34+` / `RHSA-2026:59138`), **Triton `26.12`**, **`Mistral 5 Nano`/`Flash`**, **`Nemotron-Labs Cascade-3-30B-A3B`** 1M ctx, **Nemotron 4 Super**, **OpenShift AI `CVE-2026-11599` (`RHSA-2026:121471`)**, **TensorRT-LLM `47472`/`47473`**, **ModelOpt `24141`/`67455`**, **Driver `CVE-2026-65152`**, **CUDA `13.5.1` GA** & **TensorRT `11.5.0`**, **Linux `7.4` `io_uring` DMA-BUF GPU-to-NVMe P2P**, **SGLang `CVE-2026-15976` (`v0.5.23+`)**, **`chonk.cpp v2.4.2`**, **`Chotu-TTS v0.3`**, **`pretrain-index v0.7.1`**, **`Yetone/magpie v0.1.7652`**
+- **Target Action**: Run `Invoke-SongeTrainer.ps1 -RunInit` on RTX 4080; scan GGUFs with `gguf-radar scan`; enforce non-root service accounts & **upgrade NVIDIA OpenShell `>= v0.0.34` (`CVE-2026-65093`), vLLM `>= 0.35.0` (`CVE-2026-53923`), NVIDIA Dynamo `>= 1.6.2`/`1.8.0`, SGLang `>= 0.5.23`, Triton `26.12`, OpenShift AI (`11599`), & driver `580.196.11+`/`620.73.04+`**; test `chonk.cpp v2.4.2` & `Cascade-3-30B-A3B`
 
 ### `Human Motion inputs` (XR / CV & Input Emulation)
 - **Stack**: `Python 3.12, MediaPipe Tasks v1.x, OpenCV, WebSockets, OSC, vgamepad`
@@ -2560,8 +2606,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `MY Security` (Cybersecurity)
 - **Stack**: `C#, .NET 10 LTS, PowerShell`
 - **Status**: `Active`
-- **Frontier Architecture**: **Deployed inline security headers & same-origin mutation guard in `Program.cs`** on **.NET 10 LTS (`.NET 10.0.16`)**; **Dec 23 KEV** (**Movable Type `125615`/`144980`**, **CatDV `156441`/`156442`**) + **Dec 22 KEV** (**ServiceNow `138442`**, **Apple `145459`** `27.3.1`) + **Tailscale `TS-2026-019` (`>=1.106.3`/`v1.106.7` ML-KEM-768 PQC)** + **NVIDIA Dynamo `67467`/`67470`**; **Microsoft Dec 2026 (`1,329` CVEs, `NemesIIS 142748`, `Narrator 135312`)** & Dec 16–21 KEV (**Cisco ASA/FTD `131524`** + `131525–131529`, **Mitel 8 CVEs**, **Acronis `152070`/`152079`**, **FortiWeb `142383`**, **OpenShift AI `11599` & OLM `141373`**, **Vite `140097`**), **Chrome `159.0.8154.112/.113` (`155242`) & Mar 2027 ECDSA P-256 CA distrust**, **Cisco + OpenAI `Shirudo`**, **NSA/CISA PQC (`PP-26-4956`)**, **`safe-anything v1.1.0`**, **`gguf-radar v0.1.9`**
-- **Target Action**: Run `quantum-safe` PQC inventory + `safe-anything . --offline --json` + `gguf-radar` + **`Shellpanel`** CI sweeps; harden **`Tailscale/command-center/server.mjs`** (`Tailscale-User-Login`/bearer auth + Origin check) & verify Tailscale `>=1.106.7`; verify **Chrome `159.0.8154.113+` (`155242`)**, **iOS/iPadOS `27.3.1`**, **`.NET 10.0.16`**, & Vite `8.4+` on `127.0.0.1`
+- **Frontier Architecture**: **Deployed inline security headers & same-origin mutation guard in `Program.cs`** on **.NET 10 LTS (`.NET 10.0.16`)**; **2026 CISA KEV Record (`385` CVEs)** + **Dec 27 AI Payment Diversion Wave**; **Samba `CVE-2026-126983`**, **Linux `146388` & `143532`**, **OpenShell `65093` (`>=v0.0.34`)**, **vLLM `53923`**, **Podman `121885`**; **Dec 23 KEV** + **Tailscale `TS-2026-019` (`v1.106.7` ML-KEM-768 PQC)** + **Dynamo `67467`/`67470`** + **Cisco `131524`–`131530`** + **Chrome `159.0.8154.113`/`160` (`155242`)** + **`safe-anything v1.1.0`** + **`gguf-radar v0.1.9`**
+- **Target Action**: Run `quantum-safe` PQC inventory + `safe-anything . --offline --json` + `gguf-radar` + **`Shellpanel`** CI sweeps; harden **`Tailscale/command-center/server.mjs`** (`:8085`) & **`Rog Ally/command-center/server.mjs`** (`Tailscale-User-Login`/bearer auth + Origin check) & audit `Duo.exe` service (`12/27`); verify **Chrome `159.0.8154.113+`/`160`**, **iOS `27.3.1`**, **`.NET 10.0.16`**, & Vite `8.4+` on `127.0.0.1`
 
 ### `Maps and Wikepedia` (Data / Offline Reference & GIS)
 - **Stack**: `Python 3.12, SQLite R-Tree/FTS5, Kiwix ZIM, Natural Earth GPKG`
@@ -2602,8 +2648,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `New desktop GUI` (Portals / Desktop & Mobile Shell)
 - **Stack**: `.NET 10 LTS (WPF + WebView2), Kotlin + WebView, React, TypeScript, Vite`
 - **Status**: `Active`
-- **Frontier Architecture**: **Updated `2026-12-23 21:43:23` (`300` files / `153.95 MB`) — `Cham GUI & Strata Desktop` + `Cham Remote`**: Windows 11 reversible shell (`StrataHost.csproj` on `.NET 10.0.16`, `LanBridgeServer.cs`) + `RemoteActivity.kt` + `MobilePagerShell.tsx` + `ChamGUI-ZFold6.apk` (`30.3 MB`) + **NEW `RHEL10-EX200-Study.apk` (`12/23 17:58`), `Sonic2-Zones-Screensaver.apk` (`8.5 MB`, `12/23 21:43`), `SonicChemicalPlant.scr`, & `SonicChemicalPlantWallpaper.exe`** + `chrome-bookmark-organizer/` MV3 extension
-- **Target Action**: Promote from `Incomplete` to `Deployable`/`Active` in `deploy/PROJECT_CATALOG.json`; patch Vite to `8.4+` & bind dev server strictly to `127.0.0.1` (**`CVE-2026-140097`**); allowlist `Start-Strata-Helper.vbs` in `windows event viewer`; add `Rog Ally`, `Tailscale`, `google fitbit air`, & `Learning Studio` cards; add `Build-ChamGUI.ps1 -Check` smoke test; evaluate **ADK Kotlin 2.0**, `vercel-labs/tui v0.4.1`, `TailRemote v1.0.2`, & `WinCompositorGuard v1.1.7`
+- **Frontier Architecture**: **Updated (`2026-12-27 12:04–12:05`) — `Cham GUI & Strata Desktop` + `Build-Study-APKs.ps1` Factory**: Rebuilt **`ChamGUI-ZFold6.apk` (`30.32 MB`)** adding **`Retro2DMotionStage.tsx` SMBZ fight scenes** (`fight-mario`, `fight-axem`, `fight-clash` w/ `smbz-*.gif`), WebView soft-keyboard IME fix (`WindowInsets` + `showSoftInput`), **`mobile-fold-compat.js`/`.css`**, & **12 signed APKs** in **`ZFold6-APKs-Download`**, atop `StrataHost.csproj` (`.NET 10.0.16`), `LanBridgeServer.cs`, & `Nocturne UI`
+- **Target Action**: Promote from `Incomplete` to `Deployable`/`Active` in `deploy/PROJECT_CATALOG.json`; patch Vite to `8.4+` & bind dev server strictly to `127.0.0.1` (**`CVE-2026-140097`**); allowlist `Start-Strata-Helper.vbs` in `windows event viewer`; add `Rog Ally`, `Tailscale`, `Dashboard modify`, `metaquest`, & `ZFold6-APKs-Download` cards; evaluate **ADK Kotlin 2.0**
 
 ### `Plugins/chrome-pulse-task-manager` (Browser Extension)
 - **Stack**: `Manifest V3, JS, Chrome APIs`
@@ -2668,8 +2714,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `Popular Github Projects` (AI / Open-Source Radar)
 - **Stack**: `Node.js >=24, SSE, Vercel, PWA, JS`
 - **Status**: `Active`
-- **Frontier Architecture**: **`Fresh New TeCH (StackPulse)` / `github-trending-radar` v1.0.0**: Verified **`2026-12-23`** report (`reports/2026-12-23.md`) + `public/data/reports.json` + `dist/data/reports.json` + **staged `chonk-cpp/` (`chonk-v2.1.0-windows-x64-cuda.zip`) & `chotu-tts/`** + `agent-tools/` spotlighting **`morluto/rea 7.2.0`** (`508.6k`★), **`openclaw v2026.12.18`** (`396.6k`★), **`hermes-agent v1.0.8`**, **`opencode v2.6.7`**, **`claude-code v2.1.357`**, **`ollama v0.40.25`**, **`stablyai/orca v1.4.321`**, **`claw-code v0.1.256`**, **`cc-switch v4.0.60`**, **`n8n@3.7.5`**, **`scrcpy v5.2`**, **`Strata v0.2.40`**, **`yetone/magpie v0.1.7217`**, **`Ray-lea/Argus v0.9.2`**, **`lexmount/moli v1.1.35`**, **`Bndrwe/bob v1.1.1`**, **`Sudhendra/pretrain-index v0.6.0`**, **`wesbos/freshbos v0.8.25`**, **`V3sr/chonk.cpp v2.1.0`**, **`zhu-j-faceonlive/Chotu-TTS`**, **`thom-heinrich/piratecontextprotocol v0.5.8`**, **`ftooling/fcode v1.0.5`**, **`dodoflump/K2XPC v1.0.9`**, **`Return7-T/hd2d-world-builder v0.3.0`**, **`21ar/open-ui`**, & **`Piwqust/BoltTorrent v2.7.0`**
-- **Target Action**: Deploy to Vercel (`vercel.json` ready); reclassify from Incomplete to Deployable in `deploy/PROJECT_CATALOG.json`; integrate **Dec 23 CISA KEV (`125615`/`144980`/`156441`/`156442`)**, **OpenShift AI `CVE-2026-11599`**, **Tailscale `TS-2026-019`/`v1.106.7`**, **NVIDIA Triton `26.12` & Dynamo `v1.6.2`/`v1.8.0`**, & **staged `chonk.cpp v2.1.0` / `Chotu-TTS v0.3`** across target projects
+- **Frontier Architecture**: **`Fresh New TeCH (StackPulse)` / `github-trending-radar` v1.0.0**: Verified **`2026-12-25`** report (`reports/2026-12-25.md`) + `public/data/reports.json` + `dist/data/reports.json` + `agent-tools/` spotlighting **`yetone/alma`**, **`Pranjal2041/FlashCUA`**, **`V3sr/chonk.cpp v2.4.2`**, **`Symbolia-Assurance/hybrid-cls-v2 v0.5.0`**, **`adaptyteam/paywall-expert`**, **`qybaihe/skyphone v0.3.2`**, **`OnlyTerp/TerpPilot v0.4.22`**, **`morluto/rea 7.2.0`**, **`hermes-agent v1.1.1`**, **`orca v1.4.322`**, **`claw-code v0.1.297`**, **`Gathin23/cleanyourtv v3.8.0`**, **`yetone/magpie v0.1.7652`**, **`wrong-nebula/sculta v0.5.1`**, **`Bndrwe/bob v1.3`**, **`taehnkim/webxtract v0.0.7`**, **`fursonek/smooth v0.4.1`**, **`perfree/deskglaze v0.2.1`**, **`3merillon/mote`**, **`dodoflump/K2XPC v1.1.0`**, & **`garycaogan/gary-hometown-3d v1.1`**
+- **Target Action**: Deploy to Vercel (`vercel.json` ready); reclassify from Incomplete to Deployable in `deploy/PROJECT_CATALOG.json`; integrate **Dec 26 BOD 26-04 KEV deadlines (`Movable Type 125615`/`144980`, `CatDV 156441`/`156442`)**, **`NVIDIA/NOCA` + `OpenShell` (Dec 26 CrowdStrike/SAP/Salesforce)**, **`NVIDIA Bulletin 5864` (UFM Enterprise)**, **`Podman 6.0`/`6.2`**, & **upgrade staged `chonk.cpp` to `v2.4.2`**
 
 ### `RAM Performance` (SysAdmin / Memory Hygiene)
 - **Stack**: `PowerShell 5.1/7+, CIM/WMI`
@@ -2686,8 +2732,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `RHCSA Exam200` (Linux / SysAdmin)
 - **Stack**: `Markdown, Shell, PowerShell, RHEL 9.6/10.3`
 - **Status**: `Active`
-- **Frontier Architecture**: **`lab/` 2-VM VMware EX200 (v10) Lab (`2026-12-05`)** + **`RHCSA_Terminal_Practice.html`**: `lab-control.ps1`, `grade-node1.sh`/`node2.sh`; **RHEL 10.3** (`rhel-10.3-x86_64-dvd.iso` archived `12/17`) & Image Mode (`bootc`) + **NSA/CISA `PP-26-4956` (`ML-KEM`)**; **Linux `7.4` GA (Dec 20 — Rust Binder, `amdgpu` HDMI 2.1, AMD IOMMU `PerfOpt`, `EXT4 buffered_iomap`, `io_uring` GPU-to-NVMe P2P, Tensor G5)**, **kTLS "Dirty Wrap" (`RHSB-2026-024`, `CVE-2026-145930`)** & **`RHSB-2026-016` (`98432`)**; **Dec 16 Red Hat Batch (`RHSA-2026:116551`/`116552` `389-ds-base` `CVE-2026-137554` CVSS 9.8, `116496`, `116728`, `117143`)**, **Linux SMB `143505`/`125709`/`52910`**, **Podman `5.8.8`/`6.1.3` (`RHSA-2026:113942` `116591`)**
-- **Target Action**: Run `.\lab\lab-control.ps1 -Action Reset` for timed 180-minute EX200 v10 drills; pair with **`rhcsa-rhel10-3d-studio`** & **`Learning Studio`** (`scripts/rhcsa_vm_prep.sh` & `handsOnFirst` labs); verify `CVE-2026-145930`, `RHSA-2026:116551`/`116496`/`116728`/`117143`/`113827`, Linux `143505`/`125709`/`52910`, & Podman `RHSA-2026:113942`
+- **Frontier Architecture**: **`lab/` 2-VM VMware EX200 (v10) Lab (`2026-12-05`)** + **`RHCSA_Terminal_Practice.html`** + **`RHEL10-EX200-Study.apk`** (`ZFold6-APKs-Download`): `lab-control.ps1`, `grade-node1.sh`/`node2.sh`; **RHEL 10.3** (`rhel-10.3-x86_64-dvd.iso` archived `12/17`) + **NSA/CISA `PP-26-4956` (`ML-KEM`)**; **Linux `CVE-2026-143532`** (`SO_REUSEPORT`/`inet_bind_conflict` TCP port hijacking -> `RHSA-2026:121392` RHEL 9 / `RHSA-2026:120680` RHEL 10, Dec 22); **Podman `CVE-2026-121885`** (`>= 5.8.10`/`6.2.0` auto-update label DoS) + `RHSA-2026:113942` (`116591`); **Linux `7.4` GA** & **kTLS "Dirty Wrap" (`RHSB-2026-024`, `CVE-2026-145930`)**
+- **Target Action**: Run `.\lab\lab-control.ps1 -Action Reset` for timed 180-minute EX200 v10 drills; pair with **`rhcsa-rhel10-3d-studio`**, **`Learning Studio`**, & **`RHEL10-EX200-Study.apk`**; patch/drill **`CVE-2026-143532` (`RHSA-2026:121392`/`120680`)**, **`Podman 121885` (`>=5.8.10`/`6.2.0`)**, `CVE-2026-145930`, & `RHSA-2026:116551`
 
 ### `Record my Gameplay` (XR / Media / Game Capture)
 - **Stack**: `Python 3.12, OBS Studio 30/31, obsws-python, OpenCV`
@@ -2696,10 +2742,10 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 - **Target Action**: Implement downscaled template matching loop in `vision_monitor.py` for hands-free detection; configure OBS encoder to NVENC AV1 for RTX 4080; route victory clips through `Invoke-NeonClippingPipeline.ps1`
 
 ### `Rog Ally` (Gaming / Handheld Sync)
-- **Stack**: `PowerShell 5.1/7+, OpenSSH, Syncthing, G-Helper, Playnite`
+- **Stack**: `PowerShell 5.1/7+, Node.js, OpenSSH, Syncthing, G-Helper, Playnite`
 - **Status**: `Active`
-- **Frontier Architecture**: **Brand-new (`2026-12-23`–`2026-12-24 01:46`, `20+` files)**: 8-phase ROG Ally (`Chamasus`) ↔ `champc` ↔ `chases-z-fold6` tri-device LAN sync (`01-Bootstrap-RogAlly.ps1`, `02-Customize-RogAlly.ps1`, `03-Setup-HostPC.ps1`, `Sync-AntigravityConfig.ps1`, `Invoke-AllyRemote.ps1`, `05-Apply-HandheldPresets.ps1`, `06-Setup-NetplayAndSunshine.ps1`, `06-Setup-AllyHubAndTouchUX.ps1`, `07-Tune-AllyHardwareAndPower.ps1` + `ally-hardware-config.json` TDP/8-pt SD-safe fan curves/6GB VRAM audit, `08-Debloat-KeepXboxAndSonicTheme.ps1` + `sonic2-wallpaper.html`)
-- **Target Action**: Keep `G-Helper` (`seerge/g-helper`) updated; evaluate **Bazzite `45`** dual-boot option; sync `C:\Sync\Emulation` + Ludusavi saves with `game mods` & `emulator and rom hunter`; expose `Invoke-AllyRemote.ps1` status in `Cham GUI` & `Tailscale/command-center`; promote from `Incomplete` in `deploy/PROJECT_CATALOG.json`
+- **Frontier Architecture**: **Expanded (`2026-12-27 22:18`, `56` files)**: Updated **`Set-HostRemoteStreamMode.ps1`** ("Away Remote Streaming" power plan) & **`Setup-DuoStreamAccounts.ps1`** (`Chandler :38000`, `Chance :38100`, `Cham :38200` + `C:\Sync\Emulation` ACLs; **`Duo.exe` service** installed `12/27 22:28`), plus dedicated **`command-center/`** (`server.mjs`, `public/*`, `start-hidden.vbs`, `12-Install-CommandCenterStartup.ps1`) + **Nocturne UI**; **`Vibepollo`** / **`SolarFlare`** / **`Wolf`**
+- **Target Action**: Add `Tailscale-User-Login`/bearer auth + `Origin` check to `Rog Ally/command-center/server.mjs`, allowlist `start-hidden.vbs` in `windows event viewer`, & triage/clean `Downloads\Duo.exe`; benchmark **Apollo vs. `Vibepollo` / `SolarFlare` / `Wolf`** & **Bazzite `45`**; sync saves w/ `game mods` & expose in `Tailscale/command-center`; promote in `deploy/PROJECT_CATALOG.json`
 
 ### `Scary Water Slides` (XR / 3D Simulation / Media)
 - **Stack**: `Three.js, WebGL, Web Audio, VFX`
@@ -2710,14 +2756,14 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `Scripting` (Linux / PowerShell Automation)
 - **Stack**: `Bash, RHEL 9.5/10, PowerShell 5.1/7+, Pester 5.5+`
 - **Status**: `Active`
-- **Frontier Architecture**: Production RHEL 10 & systemd v256+ `run0` privilege management (`--machine=` container debug shells), defensive Bash standards (`set -euo pipefail`, `IFS`), LVM storage monitoring, firewalld rich rules, Modern PowerShell cmdlet architecture (`[CmdletBinding(SupportsShouldProcess)]`, `[PSCustomObject]` streaming), Pester 5.5+ unit testing, `script-coach` AI mentor, paired with new **`command helper` (`ShellDeck`)**
-- **Target Action**: Execute `Test-Runner.ps1` and `test.sh` to validate all 14 labs; cross-link lab snippets into `command helper` (`ShellDeck`) and `My Custom Gui` quick launcher
+- **Frontier Architecture**: **Updated (`2026-12-26 15:56`)**: Added **`Bash-Zero-to-Hero.apk` (`60,265 B`)** bundled into `ZFold6-APKs-Download` alongside 14 RHEL 10 + systemd v256+ `run0` labs, defensive Bash (`set -euo pipefail`, `IFS`), firewalld rich rules, Modern PowerShell (`[CmdletBinding(SupportsShouldProcess)]`), Pester 5.5+, `script-coach`, & paired **`command helper` (`ShellDeck`)** (`sd.ps1`, `ShellDeck-Command-Helper.apk`)
+- **Target Action**: Sideload/verify **`Bash-Zero-to-Hero.apk`** on Galaxy Z Fold 6; execute `Test-Runner.ps1` and `test.sh` across all 14 labs; cross-link lab snippets into `command helper` (`sd.ps1` / `commands.json`) & `Cham GUI` quick launcher
 
 ### `Tailscale` (Networking / Remote Command Center)
 - **Stack**: `Node.js v24, PowerShell 5.1/7+, Apollo/Sunshine, ViGEmBus, Tailscale`
 - **Status**: `Active`
-- **Frontier Architecture**: **Brand-new (`2026-12-24 02:44–03:01`, `26+` files)**: **CHAMPC Tailnet Command Center (`command-center/server.mjs` `:8080`)** with live CPU/RTX 4080 GPU/RAM telemetry, 1-tap PC actions, Z Fold 6 clipboard/link drops, Local AI & Notes RAG, & YT Studio HTTPS tunnel + `Install-ApolloHost.ps1` (`100.82.93.43`, Z Fold 6 AV1 / Z Fold 3 HEVC), `Enable-SunshineFirewall.ps1`, `Sync-SunshineSteamGames.ps1`, `Test-TailscaleStreaming.ps1`
-- **Target Action**: Verify Tailscale **`>= 1.106.3` / `v1.106.7`** (`TS-2026-019` K8s proxy impersonation fix + `ML-KEM-768` PQC); add `Tailscale-User-Login`/bearer auth + `Origin` validation to `server.mjs` control endpoints; benchmark Apollo vs. mainstream Sunshine (`r/MoonlightStreaming`); add `Tailscale` to `deploy/PROJECT_CATALOG.json` & `Choogle`
+- **Frontier Architecture**: **Expanded (`2026-12-27 22:07`, `807` files)**: Added **`Invoke-AllStreamingUpgrades.ps1`**, **`RUN-ALL-STREAMING-UPGRADES.bat`**, **`Register-CommandCenterStartup.ps1`**, **`Sync-SunshineSteamGames.ps1`** (11 Steam detached auto-launch tiles), & **Automate My Day YouTube Studio job runner** in `server.mjs` (`81.58 KB`, `:8085`) atop `ops.html`/`youtube.html`/`stream-profiles.json`/`test/server.test.mjs`; **`Pocket-Caddy`**, **`TS-2026-019` (`v1.106.7`)**
+- **Target Action**: Verify Tailscale **`>= 1.106.7`** (`TS-2026-019` + `ML-KEM-768` PQC); add `Tailscale-User-Login`/bearer auth + `Origin` check to `server.mjs` (`:8085`); run `node --test test/server.test.mjs` in `deploy/health_status.json`; front `:8085`/`:3780`/`:8787` with **`Pocket-Caddy`**; allowlist `TailnetCommandCenter.vbs`; promote in `deploy/PROJECT_CATALOG.json` & `Choogle`
 
 ### `Track Home Value` (Finance / Real Estate)
 - **Stack**: `Python, Chart.js, CSV, JSON`
@@ -2728,8 +2774,14 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `VR creation apps` (XR / VR / MR)
 - **Stack**: `WebXR, Meta IWSDK 0.3.1, super-three 0.181, HavokPhysics WASM, Three.js r188`
 - **Status**: `Active`
-- **Frontier Architecture**: **Expanded to 7,541 files with `github-repos/WorldTear`**: Meta **Immersive Web SDK (`@iwsdk/core` 0.3.1)** + `super-three@0.181.0` + **HavokPhysics WASM** + `vite-plugin-mkcert` HTTPS Quest 3 passthrough cape (`'camera-access'`) & Verlet fingertip cloth; paired with **Chrome `159` Dawn/ANGLE fixes**, **Vite `CVE-2026-140097`** localhost guard, **Jetpack `androidx.webgpu`**, **Three.js `r188`** (Mip-Splatting `GaussianSplat`, `GPUTimer`, LOD crossfading, `LightProbe` deprecation, `GTSO`), **Google `Three-Live`**, `WebGPURenderer` `multiview: true`, and `XRHandModelFactory`
-- **Target Action**: Launch `WorldTear` (`npm run dev` over mkcert HTTPS) on Quest 3 with Vite `127.0.0.1` binding (`CVE-2026-140097`) to validate `'camera-access'` passthrough cape; verify Chrome `159` WebGPU/Dawn stability & upgrade `word-defender-xr.html` to Three.js `r188` `WebGPURenderer` `multiview: true`, `GPUTimer`, & TSL `RenderPipeline`
+- **Frontier Architecture**: **Expanded to 7,541 files with `github-repos/WorldTear`**: Meta **Immersive Web SDK (`@iwsdk/core` 0.3.1)** + `super-three@0.181.0` + **HavokPhysics WASM** + `vite-plugin-mkcert` HTTPS Quest 3 passthrough cape (`'camera-access'`) & Verlet fingertip cloth; paired with **Chrome `159` Dawn/ANGLE fixes**, **Vite `CVE-2026-140097`** localhost guard, **Jetpack `androidx.webgpu`**, **Three.js `r188`** (Mip-Splatting `GaussianSplat`, `GPUTimer`, LOD crossfading, `LightProbe` deprecation, `GTSO`), **Google `Three-Live`**, `WebGPURenderer` `multiview: true`, and `XRHandModelFactory`; paired with new **`metaquest`** staging dir (`12/27 12:33`)
+- **Target Action**: Launch `WorldTear` (`npm run dev` over mkcert HTTPS) on Quest 3 with Vite `127.0.0.1` binding (`CVE-2026-140097`) to validate `'camera-access'` passthrough cape; coordinate standalone Quest 3 native/APK workflows with **`metaquest`**; verify Chrome `159`/`160` WebGPU/Dawn stability & upgrade `word-defender-xr.html` to Three.js `r188` `WebGPURenderer` `multiview: true`, `GPUTimer`, & TSL `RenderPipeline`
+
+### `ZFold6-APKs-Download` (Mobile / APK Distribution)
+- **Stack**: `Android APK, PowerShell, apksigner`
+- **Status**: `Active`
+- **Frontier Architecture**: **Updated (`2026-12-27 12:05`)**: Unified signed APK staging hub holding **12 APKs (`114.01 MB`)** incl. freshly rebuilt **`ChamGUI-ZFold6.apk` (`30.32 MB` w/ SMBZ fight scenes)**, `TV-Remotes.apk`, `RHEL10-EX200-Study.apk`, `Cert-Training-Guide.apk`, `Cert-3D-Studio.apk`, `CompTIA-SecPlus-Sim.apk`, `AWS-Cloud-Study.apk`, `AirPulse-FitbitAir.apk`, `Bash-Zero-to-Hero.apk`, `Amina-AAC-Studio.apk`, `Learning-Studio-3D.apk`, & `ShellDeck-Command-Helper.apk`
+- **Target Action**: Sync over USB ADB (`adb install -r` via `Deploy-APKs-USB.ps1`) or Tailscale/Syncthing onto Galaxy Z Fold 6; add SHA-256 checksum manifest (`APK_MANIFEST.json`) + **Android 17 QPR2** target verification; promote in `deploy/PROJECT_CATALOG.json` & `Choogle`
 
 ### `agent 365` (AI / Enterprise Productivity)
 - **Stack**: `Python 3.12, FastAPI, Pydantic v2, MSAL`
@@ -2740,8 +2792,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `ai defense` (Cybersecurity / AI Safety)
 - **Stack**: `Python 3.12, HTML5, High-Gloss Lacquer`
 - **Status**: `Active`
-- **Frontier Architecture**: Aegis-AI Defense Matrix: **Cisco + OpenAI `Shirudo`** eBPF shields + 7-vector containment (defending **CISA AOFs**, **ServiceNow `138442`**, **NVIDIA Dynamo `CVE-2026-67467`**, & **Dec 16–18 CVEs**: **Cisco ASA/FTD `131524`** + `131525–131529`, **Dec 17–18 KEV** [`133146`/`151754`/`154269`/Mitel/`152070`], **FortiWeb `142383`**, **SAP `120017`**, **Chrome `155242`**, **SGLang `15976`**, **TensorRT-LLM `47473` / ModelOpt `24141`/`67455`**, **Linux kTLS "Dirty Wrap" (`RHSB-2026-024` `CVE-2026-145930`, `RHSB-2026-016` `98432` MPTCP note, `52910`)**, **OpenShift `CVE-2026-141373` (CVSS 9.9 OLM) & `CVE-2026-154903` (`RHSB-2026-022`)**, **Linux `7.4` Landlock**, **Docker `sbx` & DHI**, **NVIDIA `CVE-2026-65152`**, **`Ray-lea/Argus v0.9.2`**, **`huizhi-ai/AI-IAM v0.2.0`**, **`ollie` GGUF RAT**), **`Plumb v1.0.0`**, **`open-daytona`**, **`ebpfos v0.1.0`**, **`safe-anything v1.1.0`**, **`ratchet v0.1.5`**
-- **Target Action**: Deploy live simulation testbed on port 5050; add drills for **NVIDIA Dynamo `67467`**, **ServiceNow `138442`**, **Cisco `131524`**, **Linux "Dirty Wrap" `145930`**, **Chrome `155242`**, **SGLang `15976`**, **ModelOpt `24141`/`67455`**, **`_sw_rpc` localhost poisoning**, **prompt-telemetry canary traps**, & Vite `140097` alongside `Plumb v1.0.0`, `safe-anything`, & `gguf-radar`
+- **Frontier Architecture**: Aegis-AI Defense Matrix + **Nocturne UI**: **Cisco + OpenAI `Shirudo`** eBPF shields + containment for **NVIDIA OpenShell `CVE-2026-65093`** (`>=v0.0.34`), **`NeMo 47457`**, **vLLM `CVE-2026-53923`**, **Dec 27 AI Payment Diversion Wave**, **NVIDIA Dynamo `67467`**, **Linux `146388` & `143532` (`SO_REUSEPORT`)** + **"Dirty Wrap" `145930`**, **OSP `156546`**, **Podman `121885`**, **ServiceNow `138442`**, **Cisco `131524`–`131530`**, **OpenShift AI `11599` & OLM `141373`**, **SGLang `15976`**, **`Plumb v1.0.0`**, **`safe-anything v1.1.0`**, **`ratchet v0.1.5`**
+- **Target Action**: Deploy live simulation testbed on port 5050; add drills for **OpenShell `65093` CWE-427**, **vLLM `53923` GGUF**, **Dec 27 AI payment diversion webhooks**, **Linux `146388`/`143532`**, **NVIDIA Dynamo `67467`**, **ServiceNow `138442`**, **Cisco `131524`/`131530`**, & Vite `140097` alongside `Plumb v1.0.0`, `safe-anything`, & `gguf-radar`
 
 ### `ai models tools from threads` (AI / Directory & Studio)
 - **Stack**: `HTML5, TailwindCSS, JSON, JS`
@@ -2770,14 +2822,14 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `automate my day` (Productivity)
 - **Stack**: `Python 3.12, UV, Batch, VBS, Kokoro-82M, FFmpeg`
 - **Status**: `Active`
-- **Frontier Architecture**: Passive income sentinel daemon (`sentinel_daemon.py`, `smart_cutter.py`, `storage_cleaner.py`), YouTube pipeline (`send_gaming_upload.ps1`, `chesstube_studio`, **active `2026-12-24 00:25:14`** `1,473` files, `sentinel.log` `4.05 MB`: uploaded **`https://youtube.com/shorts/AynwlD5X0wI`** after Dec 22 `9NM5XHfDKsY`, `held_for_review/` NG4 `5.83 GB` longform, still missing `youtube.readonly` scope, plus ChessTube Dec 23–24 Shorts **`Aq-E-VorXxM`**, **`IHBOcnc1VJo`**, **`yWUH0lHQMHo`**, **`j6eHIxv56ZU`**), **`r/selfhosted` 2026 (`OpenTodo`, `Ntfy`)**, **`saadkamal/opensky v0.9.9`**, **`emberian/swarmholler`**, **`Genymobile/scrcpy v5.2`**, Kokoro-82M ONNX
-- **Target Action**: **Immediate fixes**: (1) guard `sentinel_daemon.py:478` `shutil.move` with `if c_mp4.exists():` (stops `FileNotFoundError` after `send_gaming_upload.ps1` already moves `.mp4`); (2) run `modules/youtube/reauth_youtube.py` once for `youtube.readonly`; ingest `stock Bot traders` (`12/23` EOD `$99,988.94`) & `windows event viewer` (`12/24 01:07`) into morning briefing
+- **Frontier Architecture**: Passive income sentinel daemon (`sentinel_daemon.py`, `smart_cutter.py`, `storage_cleaner.py`) + YouTube pipeline (**active `2026-12-27 11:04–22:03`**: fixed `import re` + `if c_mp4.exists():` in `sentinel_daemon.py`; uploaded Dec 27 Shorts **`C-DxNzHITVo`**, **`dfQvaWQPxeE`**, & **`r33E9xaNLjo`**, `MN_15` rejected by Perfection Audit for black frames, `1.54 GB` `longform_MultiGame_Collab_20261227_141552` staged in `ready_for_upload/`, `youtube.readonly` scope still open; bridged into `Tailscale/command-center/server.mjs`), **`Pocket-Caddy`**, **`Music Assistant`**, Kokoro-82M ONNX
+- **Target Action**: Run `modules/youtube/reauth_youtube.py` once for `youtube.readonly`; clear black-frame splice on `MN_15_DLC_Seere_Speed` & publish staged `1.54 GB` `longform_MultiGame_Collab`; ingest `stock Bot traders` (`12/27`) & `windows event viewer` (`12/28 01:02`/`02:32`) into morning briefing
 
 ### `aws` (Cloud / DevOps)
 - **Stack**: `Markdown, HTML/JS, Terraform, CDK`
 - **Status**: `Deployable`
-- **Frontier Architecture**: **Expanded (`2026-12-14 16:09`) Full `SAA-C03` + `SCS-C03` Security Specialty Suite**: Added **`scs-c03-study-guide.md`** (6 domains incl. GenAI/OWASP LLM Security), **`scs-c03-matching-arena.html`** (72 pairs + Leitner SRS + IAM/IR trees), **`saa-c03-whitepaper-reader.html`** & **`saa-c03-whitepaper-matching.html`** (`12/14`), **`saa-c03-whitepapers.md`** (`12/10`), **`saa-c03-master-cheat-sheet.md`**, **`saa-c03-exam-simulator.html`** + **`saa-exam-data.js`** (`130` clean Qs), **`practice-exams/saa-c03-practice-exam-01.md` & `02.md`**, `ai-102-foundry-mcp-path.md`, `saa-c03-matching-arena.html`, `saa-c03-4-week-study-plan.md`, `multi-cloud-ai-agent-roadmap.md`, `clf-c02-exam-simulator.html`, AWS CDK v2, Terraform, IAM Identity Center
-- **Target Action**: Execute `saa-c03-exam-simulator.html`, `saa-c03-whitepaper-reader.html`/`matching.html`, `scs-c03-study-guide.md`, & `scs-c03-matching-arena.html`; update `ai-102-foundry-mcp-path.md` & `multi-cloud-ai-agent-roadmap.md` from retired `AI-102` to `AI-103` + MAF; sync `scs-c03` into `training and certs` & `Learning Studio`
+- **Frontier Architecture**: **Updated (`2026-12-26 15:48`) — 100% Official Exam-Guide Rubric Closure**: Added **`SAA-C03_Official_Exam_Guide.pdf`** & **`saa-c03-rubric-gap-closure.md`** closing all **41 missing appendix services** & **23 architectural patterns** (IAM Roles Anywhere, Permission Boundaries, Lake Formation, EKS Fargate, SageMaker/Kendra, Transfer Family, Direct Connect Gateway) across **130 in-scope AWS services & 14 Task Statements**, plus **`AWS-Cloud-Study.apk`** in `ZFold6-APKs-Download` atop **`scs-c03-study-guide.md`** & **`saa-exam-data.js`** (`130` Qs)
+- **Target Action**: Drill `saa-c03-rubric-gap-closure.md`, `saa-c03-exam-simulator.html`, **`AWS-Cloud-Study.apk`**, & `scs-c03-matching-arena.html`; update `ai-102-foundry-mcp-path.md` & `multi-cloud-ai-agent-roadmap.md` from retired `AI-102` to `AI-103` + MAF; sync `saa-c03` gap closure into `training and certs` & `Learning Studio`
 
 ### `azure` (Cloud / AI Engineering)
 - **Stack**: `Python, Microsoft Foundry, AI-103, MCP`
@@ -2822,10 +2874,10 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 - **Target Action**: Implement `sidePanel.getLayout()` in `sidepanel.js`; expose tab-grouping tools via `navigator.modelContext.registerTool`; verify **Chrome `159.0.8154.113+`** (`CVE-2026-155242`) baseline, audit extensions for XSLT v1.0 removal in Chrome 160, & bridge `Bookmark-favorites` + `New desktop GUI/chrome-bookmark-organizer`
 
 ### `command helper` (DevOps / CLI Reference)
-- **Stack**: `HTML5, CSS3, Vanilla JS, PowerShell`
+- **Stack**: `HTML5, CSS3, Vanilla JS, PowerShell, Android APK`
 - **Status**: `Deployable`
-- **Frontier Architecture**: **Newly created (`2026-12-01 18:06`, `6` files)**: **`ShellDeck — Linux Bash + PowerShell Command Helper`** (`index.html`, `commands.js` 1,212 lines across 8 categories, `app.js`, `styles.css`, `launch.ps1`) with side-by-side Bash/PS5.1/7+ cards, live `{{param}}` substitution, flag explanations, `Ctrl+K` search, & JSON snippet backup
-- **Target Action**: Add `aws-enterprise-baseline.css` + `MCP` Baseline 2.0 (`Ctrl+M`/`Ctrl+E`), evaluate **`QwinkleTee/fastsh v1.2.0`** local NL-to-shell command synthesis, cross-link `Scripting` 14-lab & `RHCSA Exam200`/`docker` Quadlet recipes, and register Playwright smoke test in `deploy/health_status.json`
+- **Frontier Architecture**: **Updated (`2026-12-26 15:45`, `10` files)**: Added **`sd.ps1`** CLI helper, **`commands.json`**, **`decoder.js`**, & **`ShellDeck-Command-Helper.apk`** (`ZFold6-APKs-Download`) atop `ShellDeck` (`index.html`, `commands.js`, `app.js`)
+- **Target Action**: Sideload/verify **`ShellDeck-Command-Helper.apk`**, document **`sd.ps1`** in `Scripting` 14-lab & `RHCSA Exam200` workflows, evaluate `fastsh v1.2.0`, & keep `decoder.js`/`commands.json` synced with Playwright smoke tests
 
 ### `comptia exam simulator` (Education)
 - **Stack**: `HTML, JS, CSS`
@@ -2842,8 +2894,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `deploy` (DevOps / Control)
 - **Stack**: `PowerShell, SQLite, JSON`
 - **Status**: `Active`
-- **Frontier Architecture**: Automated health audits (`Test-ProjectHealth.ps1`, `routine_scan.ps1`), full portfolio catalog sync (`PROJECT_CATALOG.json` tracking **109 cataloged projects** / **110 disk dirs incl. `deploy` & `Tailscale`**: **40** deployable, **6** development in progress, **5** testing, **58** incomplete, verified **`2026-12-24T00:29:47-06:00`**), nightly health scan (`health_status.json`: **17/17 Deploy Suite 100% Healthy**, 0 degraded, 0 critical in `10,894.03 ms` at `2026-12-24 00:34:21` Post-Cron)
-- **Target Action**: Index **`Tailscale`** (`2026-12-24 02:44`) on next scan; promote **`Rog Ally`**, **`google fitbit air`**, `New desktop GUI` (*Cham GUI*), `DLm AI Agent`, `RAM Performance`, `xbox dev mode`, `game mods`, `Popular Github Projects`, `folddeck`, `foldnav`, `Human Motion inputs`, `foldscape`, `Google Flow- Movies`, `Google Flow-music`, & `Maps and Wikepedia` from `Incomplete`/`Testing` to `Deployable`; trigger `Bookmark-favorites/Run-BookmarkSync.ps1` on new folder detection
+- **Frontier Architecture**: Automated health audits (`Test-ProjectHealth.ps1`, `routine_scan.ps1`), full portfolio catalog sync (`PROJECT_CATALOG.json` tracking **116 cataloged projects** including **`metaquest`**, **`ZFold6-APKs-Download`**, **`Dashboard modify`**, `tv remotes`, & `google nest`: **40** deployable, **6** development in progress, **5** testing, **65** incomplete, verified **`2026-12-27T23:00:03-06:00`**), nightly health scan (`health_status.json`: **17/17 Deploy Suite 100% Healthy**, 0 degraded, 0 critical in `3,372.03 ms` at `2026-12-27 23:01:42` Post-Cron) + **Nocturne UI**
+- **Target Action**: Promote **`ZFold6-APKs-Download`**, **`Dashboard modify`**, **`tv remotes`**, **`google nest`**, **`Tailscale`**, **`Rog Ally`**, **`google fitbit air`**, `New desktop GUI` (*Cham GUI*), `game studio`, `game mods`, & `Google Flow- Movies` from `Incomplete`/`Testing` to `Deployable`; enforce CSS hash parity check (`Dashboard modify`) in `Test-ProjectHealth.ps1`
 
 ### `desktopscreensaver` (Graphics)
 - **Stack**: `HTML5 Canvas, JS`
@@ -2854,14 +2906,14 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `docker` (DevOps / Containers)
 - **Stack**: `PowerShell, Docker Desktop / Podman 5.8+, WSL2, Linux`
 - **Status**: `Active`
-- **Frontier Architecture**: Enterprise Container Virtualization on Windows 11 with WSL2 (Acer Predator i9-13900HX), **Docker "Run on Trust"**: **Docker Sandboxes (`sbx`)** (Hyper-V/KVM microVMs w/ `virtio-fs` allowlists & host-side credential proxies) & **Docker Hardened Images (DHI)** (Apache-2.0 w/ SBOM/OpenVEX/SLSA Level 3), **Linux Kernel `7.4` GA (Dec 20 — Landlock namespace/capability hooks)**, **`.wslconfig` Mirrored Mode**, `virtiofs=true`, rootless **Podman `5.8.8`/`6.1.3`** (**`CVE-2026-116591`**), **`crun` `CVE-2026-115521`**, **`NVIDIA GPU Driver CVE-2026-65152`** (`580.196.11+`/`595.112.13+`/`620.73.04+`), **`open-daytona`**, **`ebpfos`**, **Pangolin**, `tabc v1.2.0`
-- **Target Action**: Test **Docker Sandboxes (`sbx`)** & **DHI** base images alongside Docker Desktop or WSL2 Podman `5.8.8+` (`116591` patched); verify `crun` & NVIDIA driver `580.196.11+`/`620.73.04+` on Linux GPU containers; run `Test-DockerEnvironment.ps1 -RunContainerTest`
+- **Frontier Architecture**: Enterprise Container Virtualization on Windows 11 with WSL2 (Acer Predator i9-13900HX), **Docker "Run on Trust"**: **Docker Sandboxes (`sbx`)** & **Docker Hardened Images (DHI)**, **Podman `CVE-2026-121885`** (`>= 5.8.10` / `6.2.0` auto-update label DoS) + `CVE-2026-116591`, **Linux `CVE-2026-143532`** (`SO_REUSEPORT` port hijacking -> `RHSA-2026:121392`/`120680`), **NVIDIA OpenShell `CVE-2026-65093`** (`>=v0.0.34`), **Linux `7.4` GA (Landlock hooks)**, **`.wslconfig` Mirrored Mode**, `crun 115521`, **NVIDIA Driver `65152`**, **`open-daytona`**, **`ebpfos`**
+- **Target Action**: Test **Docker Sandboxes (`sbx`)** & **DHI** base images; **upgrade Podman `>= 5.8.10` / `6.2.0` (`CVE-2026-121885`)**, Linux `CVE-2026-143532`, `crun`, & NVIDIA driver `580.196.11+`/`620.73.04+`; run `Test-DockerEnvironment.ps1 -RunContainerTest`
 
 ### `email organizer` (Automation)
 - **Stack**: `Python, UV, Gmail API`
 - **Status**: `Active`
-- **Frontier Architecture**: OAuth2 token refresh lifecycle, LangGraph triage agent, IBM Docling attachment parsing (**`2026-12-23-digest.md`**: `100` scanned, **`78` categorized** [55 Newsletters, 10 Promotions, 6 Notifications, 4 Finance, 3 Family-Hamilton], `22` uncategorized incl. `Norwin Technologies` H/W Engineering RTRs, atop `12/18` `87/100`); **Google ADK `ServiceTier.DEFERRED`** (50% off-peak batch summarization); track **Barracuda ESG `CVE-2026-151754`**, **Cisco SEG `131530`**, & **Exchange SE OWA `145693`**
-- **Target Action**: Route invoice/receipt attachments directly to Google Drive structured folders; stream spam senders to `spam block`; track `Norwin Technologies` H/W Engineering RTR replies & Pearson VUE reminders
+- **Frontier Architecture**: OAuth2 token refresh lifecycle, LangGraph triage agent, IBM Docling attachment parsing (**`2026-12-27-digest.md`**: `100` scanned, **`69` categorized** [19 Newsletters, 4 Promotions, 21 Notifications, 18 Finance, 7 Family-Hamilton], `31` uncategorized incl. **Stripe unrecognized device sign-in**, **Netlify 75% credits**, Google Security alerts, Battle.net verification, **Tripo AI / Meshy / InVideo / Zapier**, **Slide hiring confirmation**, & **YouTube Jin #Shorts territory blocks**, atop `12/26` `71/100` & `12/25` `71/100`); **Google ADK `ServiceTier.DEFERRED`** (50% off-peak batch summarization); track **Barracuda ESG `CVE-2026-151754`**, **Cisco SEG `131530`**, & **Exchange SE OWA `145693`**
+- **Target Action**: Audit **Stripe unrecognized device** & **Google Security** alerts + Netlify 75% quota; add categorization rules for Tripo/Meshy/InVideo/Zapier & Slide recruiting; route receipts to Drive; stream spam senders to `spam block` & track Jin Shorts territory blocks
 
 ### `emulator and rom hunter` (Games / ROM Curation)
 - **Stack**: `Scaffolding (Empty Dir)`
@@ -2890,8 +2942,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `game mods` (Game Dev)
 - **Stack**: `Python, Three.js, Blender GLB, Batch, HTML`
 - **Status**: `Active`
-- **Frontier Architecture**: **Grand ROM Palace 3D Studio — Refreshed `2026-12-19 22:25` (`?v=20261219ryu1` updating `rom_studio_3d.html`, `rom_studio_engine.js`, `rom_studio_motion.js`, `studio_characters.js`, & `tools/Test-StudioHygiene.ps1`)** atop `space_invaders_frenzy.html`, `rom_studio_versus.js`, `rom_studio_asset_bridge.js`, `rom_studio_physics_agent.js`, `rom_studio_detail_agent.js`, & `43/43` QA Gates (**759 retail ROMs across 18 consoles**); **`mgs-snakes v1.1.0`** + **Dec 2026 Xbox Developer Overhaul** (**AMD FSR `4.1.2`**, **Mesa ACO**, free PlayFab) & **`vodka v0.7.0`**, **`VIctory-SandBar v0.3.2`**, **`ReVictory-RDNA3 v3.7`**, **`macbox-gdk`**, **`DroidDeck 0.8.0085`**, **`larp v1.2.6-rc.1`**
-- **Target Action**: Run `tools/Test-StudioHygiene.ps1` & `game studio/physics_agent/Test-PhysicsAudit.ps1` after every edit; pair `:8888` with `game studio/gamemaster_monitor` (`:8899`) and **`xbox dev mode`** USB/Moonlight flow; evaluate **`skuza-oss/vodka v0.7.0`**, **`sculta v0.4.6`**, **`ReVictory-RDNA3 v3.7`**, **`macbox-gdk`**, **`DroidDeck 0.8.0085`**, & **`larp v1.2.6-rc.1`**; upgrade `rom_studio_3d.html` from Three.js r128 to r187/r188 WebGPURenderer + `threejs-devtools-mcp`; pipe live OSC `127.0.0.1:9000` pose/dribble telemetry from `Human Motion inputs`
+- **Frontier Architecture**: **Updated (`2026-12-26 16:21`)**: Added **`assets/sprites/sheets/`** (`diddy_2d_sheet.png`, `dixie_2d_sheet.png`, `manifest.json`) & **Nocturne UI** atop Grand ROM Palace 3D Studio (`?v=20261219ryu1`, `43/43` QA Gates, **759 retail ROMs across 18 consoles**); **Three.js `r188`** (`Float16Array` + **`threejs-skills`/`ThreeJSMCP`**), **`mgs-snakes v1.1.0`**, **AMD FSR `4.1.2`**, **`vodka v0.7.0`**, **`ReVictory-RDNA3 v3.7`**
+- **Target Action**: Run `tools/Test-StudioHygiene.ps1` & `game studio/physics_agent/Test-PhysicsAudit.ps1` after every edit; validate `assets/sprites/sheets/manifest.json` (`diddy_2d_sheet.png` & `dixie_2d_sheet.png`) offline bundling; upgrade `rom_studio_3d.html` to Three.js `r188` (`Float16Array`) + **`threejs-skills`/`ThreeJSMCP`**; pair `:8888` with `:8899` & **`xbox dev mode`**
 
 ### `game review` (Media / Script)
 - **Stack**: `Markdown`
@@ -2902,8 +2954,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `game studio` (Game Dev)
 - **Stack**: `C++ UE5.8, Godot 4.8-stable (.NET 10), Python, Blender 5.3.1`
 - **Status**: `Active`
-- **Frontier Architecture**: **`docs/3D_*` pipelines**, `blender_assets/build_studio_glbs.py`, `tekkenbased.naraka.ng`, `chesstube_studio/` (**`2026-12-24 00:25:44`**, uploaded Dec 24 Shorts **`Aq-E-VorXxM`** & **`IHBOcnc1VJo`**, Dec 23 **`yWUH0lHQMHo`** & **`j6eHIxv56ZU`**, Dec 22 **`674BZC8HjuQ`** & **`6w3ubRnwuto`**); **Godot `4.8-stable` (`4.9-dev1` spun up)**, **Three.js `r188`**, **Blender `5.3.1`**, **UE 5.8**, **`ml-flito`**, **`SparkDiffusion`**, **`craft-flow v0.5.8`**, **`opentv v0.1.9`**, **`img2threejs v2.5.0`**, **`TiElixir/blender-anything`**, **`voyager-so/physika v0.3.0`**, **`ndragun92/gamedev-craft`**, **`NoizAI/AuraWorld`**, **`aliumutidiz/frame-rust v2.3.1`**, **`earthtojake/swingverse`**, **`fundotinc/joyride v0.1.27`**, **`Vincentwei1021/video-shotcraft`**, **`azakhary/humanoit`**
-- **Target Action**: Run `Start-3DROMStudio.ps1` + `Start-GameMasterMonitor.ps1` (`:8899`) + `Test-PhysicsAudit.ps1`; maintain `chesstube_studio` daily Shorts & `tekkenbased.naraka.ng` Unity work; upgrade `engine_forge.html` to Three.js `r188` + adopt **Godot `4.8-stable`** & **Blender `5.3.1`** & evaluate `sculta v0.4.7` / `baku v0.6.1`
+- **Frontier Architecture**: **Updated (`2026-12-26–27`)**: Added **`Optimize-StudioAssets.ps1`**, **`Install-FullGameDevSuite.ps1`**, & **`shadow_blade_touch_opt.js`** alongside **`docs/3D_*`**, `tekkenbased.naraka.ng`, & `chesstube_studio/` (Dec 25 **`vW98IyTtnPY`**/`-TN9Rxtbhpg`, Dec 26 **`OZyoImiiB-Q`**/`Dqqn8OswPio`, **Dec 27 `JYAAwkDSxek` & `DPujHfwPT-Q`**); **Godot `4.8-stable` (.NET 10 mandatory, `Trail3D`, undockable tabs, 220x node clear)** + **Godot MCP Pro / Ziva**, **Three.js `r188`** (`Float16Array` + **`threejs-skills`/`ThreeJSMCP`**), **Blender `5.3.1`**, **UE 5.8**, **`sculta v0.5.1`**
+- **Target Action**: Run `Optimize-StudioAssets.ps1`, `Start-3DROMStudio.ps1`, `Start-GameMasterMonitor.ps1` (`:8899`), & `Test-PhysicsAudit.ps1`; wire **`shadow_blade_touch_opt.js`** touch controls for mobile/Fold 6 APK parity; test **Godot MCP Pro / Ziva** & upgrade `engine_forge.html` to Three.js `r188` (`Float16Array` + `threejs-skills`/`ThreeJSMCP`) & **Blender `5.3.1`**
 
 ### `geminipc` (AI / Desktop Agent)
 - **Stack**: `Scaffolding (Empty Dir)`
@@ -2914,14 +2966,20 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `google drive organizer` (Automation)
 - **Stack**: `PowerShell, Google Drive API`
 - **Status**: `Active`
-- **Frontier Architecture**: PEP 723 inline script metadata, SHA-256 deduplication, automatic OAuth2 token refresh (**`2026-12-23 08:39:04`** `organize_all.ps1`; **Google ADK `ServiceTier.DEFERRED`**; **`r/selfhosted` 2026 Survey** (`Immich`, `Vaultwarden`, `OpenTodo`, `Ntfy`), **`KnifeLemon/Filee v2.7.0`**, **`storytold/pdfcraft v0.23.2`**, **`lexmount/moli v1.1.35`**)
+- **Frontier Architecture**: PEP 723 inline script metadata, SHA-256 deduplication, automatic OAuth2 token refresh (**`2026-12-26 09:08:07`** `organize_all.ps1` verified `0` unorganized items atop `12/24`; **Google ADK `ServiceTier.DEFERRED`**; **`r/selfhosted` 2026 Survey** (`Immich`, `Vaultwarden`, `OpenTodo`, `Ntfy`), **`KnifeLemon/Filee v2.8.0`**, **`storytold/pdfcraft v0.23.2`**, **`lexmount/moli v1.1.35`**)
 - **Target Action**: Implement hash-based pre-upload check to eliminate redundant cloud uploads; evaluate `OpenTodo` / `BentoPDF` / `Sweep v1.3.1` & ADK `ServiceTier.DEFERRED`
 
 ### `google fitbit air` (Mobile / Health & AI)
 - **Stack**: `Kotlin, Jetpack Compose, Health Connect, Gemini API, WorkManager`
 - **Status**: `Active`
-- **Frontier Architecture**: **Brand-new (`2026-12-23 19:57`, `562` files, `AirPulse-FitbitAir.apk`)**: Native Android companion (`com.airpulse.fitbit`, `compileSdk 35`, Compose BOM `2024.12.01`, `androidx.health.connect:connect-client:1.1.0-alpha11`, WorkManager `2.9.1`) reading Fitbit Air Health Connect biometrics (`HR`, `RHR`, `HRV`, `SpO2`, `Sleep`, `Steps`, `Calories`, `Exercise`), computing recovery/bio-battery/autonomic Z-score (`ScoringEngine.kt`), 4x2/2x2 AMOLED widgets, & `GeminiCoachClient.kt`
-- **Target Action**: Upgrade `connect-client` from `1.1.0-alpha11` to **Health Connect `1.1.0` stable** (Dec 2026 FHIR/background-read hardening); upgrade `GeminiCoachClient.kt` from `gemini-2.5-flash` to **Gemini 4 / Gemini Helium** + **ADK Kotlin `2.0`** & **`AppFunctions`**; adopt **Google Health `v5.14`** Today filtering; promote from `Incomplete` to `Deployable` in `deploy/PROJECT_CATALOG.json`
+- **Frontier Architecture**: **Updated (`2026-12-26 11:21`, `579` files)**: Added **`web-dashboard/`** + **`launch-mission-control.ps1`** + **Nocturne UI** (`816E6D012711`) + **rebuilt `AirPulse-FitbitAir.apk` (`18.29 MB`)** bundled in **`ZFold6-APKs-Download`**, atop Health Connect `1.1.0-alpha11`, `ScoringEngine.kt`, 4x2/2x2 AMOLED widgets, & `GeminiCoachClient.kt`
+- **Target Action**: Verify `web-dashboard/` & **`AirPulse-FitbitAir.apk`** on Galaxy Z Fold 6; upgrade `connect-client` toward **Health Connect `1.1.0` / `v4beta`**; upgrade `GeminiCoachClient.kt` to **Gemini 4 / Gemini Helium** + **ADK Kotlin `2.0`** & **`AppFunctions`**; verify **Android 17** security baseline; promote in `deploy/PROJECT_CATALOG.json`
+
+### `google nest` (Home Automation / Voice Bridge)
+- **Stack**: `Python, FastAPI, Uvicorn, Cast/TTS, Tailscale Serve`
+- **Status**: `Active`
+- **Frontier Architecture**: Local Nest Cast & TTS bridge (`server/app.py` `:8787`, `/api/speak`, `/api/integrations/ollama`, `/api/integrations/briefing`, `/api/integrations/scene`, `routines/google-home-routines.yaml`, `tailscale serve 8787`); **Google Cast `3.0.0162` & `Ask Home`**, **`Music Assistant`** (`r/selfhosted`), **`yetone/alma`**, **`Chotu-TTS v0.3`**
+- **Target Action**: Replace wildcard `CORSMiddleware(allow_origins=["*"])` in `server/app.py` with localhost/Tailnet allowlist + `Tailscale-User-Login`/bearer token before `tailscale serve 8787`; integrate **`Music Assistant`** w/ `Google Flow-music` Cast playback + Google Home `3.0.0162`/`Ask Home`; wire `automate my day` briefing & `tv remotes`; promote in `deploy/PROJECT_CATALOG.json`
 
 ### `homes compariable` (Finance / Real Estate)
 - **Stack**: `Scaffolding (Empty Dir)`
@@ -2938,7 +2996,7 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `increase my bing score` (Automation / Productivity)
 - **Stack**: `PowerShell 5.1/7+, Edge, Task Scheduler`
 - **Status**: `Active`
-- **Frontier Architecture**: **Active daily automation (`2026-12-23 09:00:02`)**: `Invoke-BingRewardsSearch.ps1` (Microsoft Edge signed-in profile automation, `20 topics × 10 modifiers` randomized pool, `[CmdletBinding(SupportsShouldProcess)]`, `[PSCustomObject]` streaming), `Register-BingRewardsTask.ps1` (`BingRewardsDailySearch`), plus `README.md` & `.gitignore`
+- **Frontier Architecture**: **Active daily automation (`2026-12-26`)**: `Invoke-BingRewardsSearch.ps1` (Microsoft Edge signed-in profile automation, `20 topics × 10 modifiers` randomized pool, `[CmdletBinding(SupportsShouldProcess)]`, `[PSCustomObject]` streaming), `Register-BingRewardsTask.ps1` (`BingRewardsDailySearch`), plus `README.md` & `.gitignore`
 - **Target Action**: Add `search_history.json` deduplication ledger across consecutive days, Pester 5.5+ unit tests, and status reporting into `deploy/health_status.json` & `Choogle`
 
 ### `index folder` (Portals / Workspace Navigation & 3D Museum)
@@ -2965,6 +3023,12 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 - **Frontier Architecture**: **Newly created (`2026-11-25`, 33 files)**: **`SONA — Studio Media Player`** (`index.html`, `server.mjs`, `Launch-SONA.ps1`, `manifest.webmanifest`, `sw.js`, `electron/main.cjs` w/ `contextIsolation` & `sandbox`), 10-band biquad EQ + 7 presets (`audioEngine.js`), 5 real-time visualizers, waveform scrubber, WebVTT/SRT subtitles, metadata parser
 - **Target Action**: Add **WebCodecs `VideoDecoder` + WebGPU `OffscreenCanvas`** (`.close()` on `VideoFrame`), **`AudioWorklet` + `SharedArrayBuffer`** (COOP/COEP in `server.mjs`), PWA `file_handlers`, Media Session API, **Electron `44.x`** + `powerSaveBlocker`, `StreamTube 1.0.2` / `Captae v0.4.0` / `Tagwright` & `Google Flow-music` integration
 
+### `metaquest` (XR / VR / MR)
+- **Stack**: `Scaffolding (Empty Dir `2026-12-27 12:33`)`
+- **Status**: `Scaffolding`
+- **Frontier Architecture**: **Newly created (`2026-12-27 12:33`)**: Cataloged #116 in `deploy/PROJECT_CATALOG.json` (`Incomplete`) as dedicated Meta Quest standalone/APK/Link companion staging dir alongside `VR creation apps` (`WorldTear` IWSDK `0.3.1`)
+- **Target Action**: Scaffold Quest 3 ADB/SideQuest sideloading + WebXR mkcert launcher, **Three.js `r188` `WebGPURenderer` `multiview: true`** / **Godot `4.8` OpenXR Spatial Containers** demos, & wireless PCVR link telemetry into `Tailscale`/`Rog Ally`
+
 ### `mobile game` (Mobile / Game Dev)
 - **Stack**: `React Native 0.88.1, Expo ~58.0.23, React 19.3.0, TypeScript ~6.0.3, Nitro Modules`
 - **Status**: `Active`
@@ -2986,8 +3050,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `ollama` (AI / Knowledge Hub)
 - **Stack**: `Python, Ollama, HTML/JS, FastMCP`
 - **Status**: `Active`
-- **Frontier Architecture**: Automated Antigravity skill ingestion (refreshed **`2026-12-22 09:26`** aligned with **`ollama/ollama` `v0.40.25`** (Meta *Muse Glimmer 1.5* split-half RoPE, Mistral 5 *NemoChonk*, block drafting, `Mistral 5 Nano`, `Cascade-3-30B-A3B`, `DeepSeek V4.1 Flash`, Cloudflare `clef-2`, `OLLAMA_NO_CLOUD=1`; **`481` skills / `114` projects**), **`morluto/rea 7.2.0`**, **`openclaw v2026.12.17`**, **`hermes-agent v1.0.8`**, **`opencode v2.6.7`**, **`claude-code v2.1.355`**, **`stablyai/orca v1.4.319`**, **`claw-code v0.1.233`**, **`cc-switch v4.0.60`**, **`open-webui v0.14.3`**, **`dsh-Go v2.2.0`**, **`Strata v0.2.38`**, **`magpie v0.1.7087`**, **`Sudhendra/pretrain-index v0.5.1`**, **`JoasASantos/artex-arsenal-kit`**, **`chonk.cpp v2.0.2`**, **`freefall v0.3.0`**, `MCP/ollama-mcp` (**FastMCP `v4.2.11`** "Mistaken Identity" + `v3.4.17`), **`gguf-radar v0.1.9`**
-- **Target Action**: Verify `MCP/ollama-mcp` `FASTMCP_HTTP_ALLOWED_HOSTS` & **FastMCP `v4.2.11`** OAuth issuer-binding/4 MiB cap; upgrade/test **`ollama v0.40.25`**, `Strata v0.2.38`, `magpie v0.1.7087`, `openclaw v2026.12.17`, `chonk.cpp v2.0.2`, & `pretrain-index v0.5.1`; enforce `gguf-radar scan` on external GGUFs
+- **Frontier Architecture**: Automated Antigravity skill ingestion (refreshed **`2026-12-27 09:07:17`** aligned with **`ollama/ollama` `v0.40.26`**: **`490` skills / `121` projects** + **Nocturne Spatial Glass UI**, experimental **`ollama run -x`** native coding agent w/ `--auto`/`--yolo`/`Shift+Tab` permissions, Meta *Muse Glimmer 1.5*, Mistral 5 *NemoChonk*, `Cascade-3-30B-A3B`, `OLLAMA_NO_CLOUD=1`), **vLLM `CVE-2026-53923`** (GGUF dequantize GPU memory leak -> `v0.34+`), **`threejs-skills` / `ThreeJSMCP`**, **`morluto/rea 7.2.0`**, **`hermes-agent v1.1.1`**, **`orca v1.4.322`**, **`claw-code v0.1.297`**, **`magpie v0.1.7652`**, **`yetone/alma`**, **`Pranjal2041/FlashCUA`**, **`chonk.cpp v2.4.2`**, `MCP/ollama-mcp` (**FastMCP `v4.2.11`**), **`gguf-radar v0.1.9`**
+- **Target Action**: Verify `MCP/ollama-mcp` `FASTMCP_HTTP_ALLOWED_HOSTS` & **FastMCP `v4.2.11`** OAuth issuer-binding/4 MiB cap; test **`ollama run -x`** sandboxed coding workflows; verify **`vllm >= 0.35.0` (`CVE-2026-53923`)** & **`OpenShell >= v0.0.34` (`CVE-2026-65093`)**; ingest **`threejs-skills`/`ThreeJSMCP`** into `skills_directory.md` (`490` -> `492+`); run `gguf-radar scan` on external GGUFs
 
 ### `onedrive cleanup` (Storage / Lifecycle Automation)
 - **Stack**: `PowerShell 7+, Windows Storage API, FFmpeg`
@@ -3004,8 +3068,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `openshift` (Linux / Platform Engineering)
 - **Stack**: `OpenShift 4.18–4.22 / 5.0.3, Kubernetes 1.31–1.36, oc, Podman 5.8, Helm, Argo CD`
 - **Status**: `Active`
-- **Frontier Architecture**: DO280/EX280 curriculum; **OpenShift AI `CVE-2026-11599` (`RHSA-2026:121471`, Dec 22, CVSS 9.9 `odh-model-controller` token leak)**, **OpenShift `5.0.3`** (K8s 1.36), **OLM `CVE-2026-141373`** (CVSS 9.9 `catalog-operator` `k8s.io/client-go` metadata client `ownerReference` token leak fixed in `4.22.25`/`4.21.45`/`4.20.49`..`5.0`, workaround `ValidatingAdmissionPolicy`), **`CVE-2026-154903`** (CVSS 9.9 `bpfman` Operator OLMv0 role aggregation under **`RHSB-2026-022`**) / Cluster Logging `CVE-2026-154329` / API Server `CVE-2026-140094`, **KMM Operator `CVE-2026-155139`**, **`RHSA-2026:116564`** RHCOS/RHEL, **Compliance `152697`**, **External Secrets `130877`**, **Keycloak `127227`**, **Linux `7.4` GA (Dec 20 — composable Landlock LSM hooks)**, **`RHSB-2026-024` ("Dirty Wrap" `CVE-2026-145930` -> `RHSA-2026:120187`/`121034`)**, **`RHSB-2026-016` (`98432`)**, **`CVE-2026-52910`**, **Podman `RHSA-2026:113942` (`116591`)**, **DRA GA**, **`ClusterImagePolicy`**, **PQC `X25519MLKEM768`**, **`oc rsync` `133516`**, **`crun` `115521`**, **NVIDIA `65152`**
-- **Target Action**: Add OpenShift 4.21/4.22/5.0.3 DRA GPU & `ClusterImagePolicy` labs alongside `X25519MLKEM768` PQC TLS; audit **OpenShift AI `CVE-2026-11599` (`RHSA-2026:121471`)**, **`CVE-2026-141373` (OLM + `ValidatingAdmissionPolicy` mitigation)**, **`CVE-2026-154903` (`RHSB-2026-022`)**, `154329`/`140094`, **`RHSA-2026:116564`**, **KMM `155139`**, `Dirty Wrap 145930` (`RHSA-2026:120187`/`121034`), `Podman 116591`, & `NVIDIA 65152`; run `diagnose-route.ps1`
+- **Frontier Architecture**: DO280/EX280 curriculum + **Nocturne UI**: **OpenShift `RHSA-2026:122893`–`122897`** (Fence Agents Remediation v0.7.2), **OSP `CVE-2026-156546` (CVSS 9.9 OLMv0 RBAC)**, **OpenShift AI `CVE-2026-11599` (`RHSA-2026:121471`, CVSS 9.9)**, **OpenShift `5.0.3`** (K8s 1.36), **vLLM `CVE-2026-53923`**, **Linux `CVE-2026-146388` & `143532`**, **Podman `CVE-2026-121885` (`>=5.8.10`/`6.2.0`)**, **NVIDIA OpenShell `CVE-2026-65093`** (`>=v0.0.34`), **OLM `CVE-2026-141373`**, **`CVE-2026-154903` (`RHSB-2026-022`)**, **`RHSB-2026-024` ("Dirty Wrap" `145930`)**, **DRA GA**, **`ClusterImagePolicy`**, **PQC `X25519MLKEM768`**
+- **Target Action**: Add OpenShift 4.21/4.22/5.0.3 DRA GPU & `ClusterImagePolicy` labs alongside `X25519MLKEM768` PQC TLS; audit **`RHSA-2026:122893`–`122897`**, **OSP `156546`**, **OpenShift AI `11599`**, **vLLM `53923`**, **Linux `146388`/`143532`**, **Podman `121885`**, **OLM `141373`**, **`154903`**, **Dirty Wrap `145930`**, & **`NVIDIA 65152`**; run `diagnose-route.ps1`
 
 ### `opensource` (DevOps / Governance & Supply Chain)
 - **Stack**: `Markdown, Git, GitHub CLI, CycloneDX, SPDX, Python`
@@ -3034,14 +3098,14 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `project refinement` (Strategy / Docs)
 - **Stack**: `Markdown, Schemas`
 - **Status**: `Active`
-- **Frontier Architecture**: 5 Frontier Blueprints + README + Action Matrix synced **`2026-12-24`** w/ Dec 23 `reports/2026-12-23.md`, Dec 23–24 live workspace telemetry, & 3 new projects (`Tailscale`, `Rog Ally`, `google fitbit air`)
+- **Frontier Architecture**: 5 Frontier Blueprints + README + Action Matrix synced **`2026-12-28`** w/ Dec 27–28 workspace telemetry (`116` cataloged projects incl. `metaquest`, `ZFold6-APKs-Download`, & `Dashboard modify`), `ollama` (`490`/`121` + `ollama run -x`), `Choogle` (`91`), `deploy` (`17/17` in `3,372 ms`), & Dec 26–28 CVEs (`RHSA-2026:122893`–`122897`, OSP `156546`, Samba `126983`, Linux `146388`/`143532`, OpenShell `65093`, vLLM `53923`, Podman `121885`, 385-CVE KEV)
 - **Target Action**: Keep master blueprints continuously aligned with 2026 tech breakthroughs across all active projects in the portfolio
 
 ### `resume` (Career / Showcase)
 - **Stack**: `Markdown, HTML5, PDF`
 - **Status**: `Active`
-- **Frontier Architecture**: Dedicated Career & Resume Hub (**Refreshed `2026-12-22 09:29:44`**: added **`Tailored_Resume_Hardware_Engineering.html`** + **`Chase_Hamilton_Hardware_Engineering_Resume.pdf`** `101,481` bytes atop Dec 21 **`Tailored_Resume_Citi_VMware_Migration.html`** + **`Chase_Hamilton_Citi_VMware_Resume.pdf`** `111,465` bytes; **ALERT**: **`Chase_Hamilton_Principal_Storage_Resume.pdf`** remains **`0` bytes** since `2026-12-21 15:38:14` — regenerate PDF urgently! **`Applications_Tracker.md`** tracking **7 live off-shift remote applications** [GitLab, Elastic, Vultr, Huntress, DV Trading, Cleo, ExtraHop] confirmed via `email organizer`, **`build_resumes.py`**, **`OffShift_Job_Hunt_Kit.md`**, **`MASTER_LINKS_AND_ROADMAP.txt`**, `AWS06425728`, `dlm-ai-agent`, `rhcsa-rhel10-3d-studio.vercel.app`)
-- **Target Action**: Regenerate `Chase_Hamilton_Principal_Storage_Resume.pdf` (0-byte Dec 21 export); keep `Applications_Tracker.md` & **`build_resumes.py`** synced with `OffShift_Job_Hunt_Kit.md`, verify ATS extraction via Docling/`pdftotext`, add `SAA-C03`/`SCS-C03`/`AI-103` & `Learning Studio` milestones, and remove 0-byte leftover `RHCSA Exam200/build_resumes.py`
+- **Frontier Architecture**: Career & Resume Hub (**Updated `2026-12-26 13:20`** + **Nocturne UI**): **`Applications_Tracker.md`** expanded to **8 live remote applications** (added **#8 Slide Technical Support Engineer - Overnight** on 12/26 atop GitLab, Elastic, Vultr, Huntress, DV Trading, Cleo, ExtraHop) + **`Chase_Hamilton_Hardware_Engineering_Resume.pdf`** (`101,481 B`) + **`Chase_Hamilton_Citi_VMware_Resume.pdf`** (`111,465 B`); **ALERT**: **`Chase_Hamilton_Principal_Storage_Resume.pdf`** remains **`0` bytes** since `2026-12-21`!
+- **Target Action**: Regenerate `Chase_Hamilton_Principal_Storage_Resume.pdf` (0-byte Dec 21 export); maintain **#8 Slide** + `Applications_Tracker.md` & `build_resumes.py`, verify ATS extraction via Docling/`pdftotext`, add `SAA-C03` 100% gap closure / `SCS-C03` / `ZFold6-APKs-Download` milestones, & clean 0-byte leftover `RHCSA Exam200/build_resumes.py`
 
 ### `reverse engineer applications` (Cybersecurity)
 - **Stack**: `Ghidra 11.3, x64dbg, PE-bear`
@@ -3082,20 +3146,20 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `stock Bot traders` (Quantitative Finance / Algotrading)
 - **Stack**: `Python 3.12, alpaca-py, CCXT, Flask`
 - **Status**: `Active`
-- **Frontier Architecture**: Multi-broker execution (`alpaca-py` limit bracket orders & `CCXT`), `core/rug_pull_detector.py`, PDT & wash-sale checker, Web GUI (`localhost:5000`), automated daily upskilling sentinel (`2026-12-23 17:01:07` EOD **`$99,988.94`**, `$98,275.54` cash, `AAPL` 5 @ `$342.68` `-$12.40`/`-0.72%`, `0.00%` DD, `CHOP_BEAR`, **`NTDOY +8.38%`** / Sharpe **`1.01`**, `0/3` PDT, `100%` SEC 15c3-5)
-- **Target Action**: Enforce **broker-side hard stop orders + server-drop heartbeat failsafes** (`r/algotrading` Dec 2026), `yfinance` missing/delayed bar hygiene, & `VIX`/`MOVE`/credit-spread macro regime filters; add `qtmath-check` metrics, `1.2x–1.5x` live slippage, on-chain MM churn filters, & next-open vs. signal-close calibration; maintain daily upskill logs
+- **Frontier Architecture**: Multi-broker execution (`alpaca-py` limit bracket orders & `CCXT`), `core/rug_pull_detector.py`, PDT & wash-sale checker, Web GUI (`localhost:5000`) upgraded with **Nocturne Spatial Glass UI**, automated daily upskilling sentinel (**`2026-12-27 09:05:40` upskill log**, EOD `$100,003.89`, `AAPL 5 @ $345.67` **`+$2.55`/`+0.15%`**, `0.00%` DD; `CHOP_BEAR`, **`NTDOY +17.21%`** / Sharpe **`1.83`**, `AAPL +1.43%` / Sharpe `0.36`, `0/3` PDT, `100%` SEC 15c3-5 / FINRA 4210); **`r/algotrading`** limit-order adverse selection & **`Dec 27 AI payment diversion wave`** hardening
+- **Target Action**: Enforce **broker-side hard stop orders + server-drop heartbeat failsafes**, **signed HMAC-SHA256 webhook verification (`Dec 27` anti-diversion)**, **year-end / triple-witching `2x` slippage + limit-order adverse-selection guards**, **`Freqtrade`** local/VPS Docker isolation, `yfinance` bar hygiene, & `VIX`/`MOVE` regime filters
 
 ### `stock watch` (Quantitative Finance)
 - **Stack**: `Python 3.12, UV, alpaca-py, cuDF`
 - **Status**: `Active`
-- **Frontier Architecture**: NVIDIA RAPIDS cuDF GPU acceleration (`cudf.pandas.install()`), **NVIDIA `Kumo Engine` (`DiskGraph`)**, Carter Squeeze, Wyckoff Spring, Half-Kelly sizing, **`51bodila/quant-trading-math`** (`qtmath-check`), **`RitOnchain/opentick`**, **`EschatiaLabs/localdive v0.2.5`**, **`lymvista/DeskDive v0.4.2`**, **`felixpy/tailfin`**, **`11charts-app v1.12.60`**, **`r/algotrading` on-chain perp order-flow turnover/half-life market-maker churn filtering, seasonality data-snooping controls vs true alpha & ClickHouse + Temporal / Go decoupled execution**, **20-yr macro regime filters** (`VIX` / `MOVE` / credit spreads), **broker-side hard stops & server-drop heartbeat failsafes**, triple-witching volatility, signal-close vs. next-open fill divergence, `df['signal'].shift(1)`, `1.2x–1.5x` slippage, **`Wangdev0/ebti v1.0.0`**
-- **Target Action**: Add **20-yr macro regime gates (`VIX`/`MOVE`/credit spreads)** & compare strategies vs **SPY/AAPL 10-yr MA baselines**; test `frontier v0.1.0` & `11charts-app v1.12.60`; run `1x/2x/4x` & `1.2x–1.5x` slippage stress tests, `qtmath-check` Deflated Sharpe / VaR audits, & next-open execution ablations; enforce `shift(1)` lints & zero seasonality data-mining
+- **Frontier Architecture**: NVIDIA RAPIDS cuDF GPU acceleration (`cudf.pandas.install()`), **NVIDIA `Kumo Engine` (`DiskGraph`)**, Carter Squeeze, Wyckoff Spring, Half-Kelly sizing, **`51bodila/quant-trading-math`** (`qtmath-check`), **`RitOnchain/opentick`**, **`EschatiaLabs/localdive v0.2.5`**, **`lymvista/DeskDive v0.4.2`**, **`felixpy/tailfin`**, **`11charts-app v1.12.60`**, **`r/algotrading` Dec 24–25** `yfinance` Dec 22–23 missing OHLCV hygiene, on-chain perp fill-to-OI MM churn filtering, momentum selection bias, & ClickHouse + Temporal / Go decoupled execution, **20-yr macro regime filters**, **broker-side hard stops & heartbeat failsafes**, `df['signal'].shift(1)`, `1.2x–1.5x` slippage, **`Wangdev0/ebti v1.0.0`**
+- **Target Action**: Add **20-yr macro regime gates (`VIX`/`MOVE`/credit spreads)** & `yfinance` missing-bar validation; test `frontier v0.1.0` & `11charts-app v1.12.60`; run `1x/2x/4x` & `1.2x–1.5x` slippage stress tests, `qtmath-check` Deflated Sharpe / VaR audits, & next-open execution ablations; enforce `shift(1)` lints & zero seasonality/momentum data-mining
 
 ### `synergize and pay` (Strategy / Business)
 - **Stack**: `Markdown, HTML`
 - **Status**: `Active`
-- **Frontier Architecture**: Digital product packaging, cross-project monetization matrix, **`wesbos/freshbos v0.8.25`** / **`A7s-AI/a7s-builder v1.4.1`** micro-SaaS patterns
-- **Target Action**: Create turnkey commercial distribution packaging for PC Optimizer and Study Simulator
+- **Frontier Architecture**: Digital product packaging, cross-project monetization matrix, **`wesbos/freshbos v0.8.25`**, **`adaptyteam/paywall-expert`**, **`A7s-AI/a7s-builder v1.4.1`** micro-SaaS patterns
+- **Target Action**: Create turnkey commercial distribution packaging for PC Optimizer and Study Simulator; evaluate `adaptyteam/paywall-expert` for mobile monetization
 
 ### `track most wanted` (E-Commerce)
 - **Stack**: `Python, Chart.js, eBay API`
@@ -3109,6 +3173,12 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 - **Frontier Architecture**: Antigravity 3D Certification & Training Studio (`cert_studio_server.py` `:8890`, `index.html`, `cert_studio_catalog.js`) mapping **17 workspace projects** across **7 interactive 3D wings** (`rhcsa`, `security_plus`, `aws_cloud`, `containers`, `scripting`, `cyber_ops`, `training_hq`) w/ `studio_progress.json` XP persistence & `/api/exec-safe` checks
 - **Target Action**: Expose **`Learning Studio`** & **`rhcsa-rhel10-3d-studio`** (`https://rhcsa-rhel10-3d-studio.vercel.app`) in `rhcsa` wing plus `aws/scs-c03-study-guide.md`, `scs-c03-matching-arena.html`, `saa-c03-whitepaper-reader.html`/`matching.html` (`12/14`), `ai-102-foundry-mcp-path.md`, and `azure` `AI-103` / MAF labs in `aws_cloud` & `training_hq`; upgrade Three.js renderer toward `r187`/`r188` WebGPU
 
+### `tv remotes` (Home Automation / Mobile)
+- **Stack**: `Node.js, Kotlin Android APK, WebSocket, ADB (`dadb`), Wake-on-LAN`
+- **Status**: `Active`
+- **Frontier Architecture**: **Updated (`2026-12-26 21:48`)**: Rebuilt **`TV-Remotes.apk` (`909,794 B`)** bundled into **`ZFold6-APKs-Download`**, updated Kotlin/Samsung drivers, & **Nocturne UI** (`816E6D012711`) atop `:3780` controller (`com.cham.tvremotes`, `dadb:1.2.9`, LG webOS/Sony Bravia/Google TV/Roku/Samsung); **Android 17 `ACCESS_LOCAL_NETWORK`**
+- **Target Action**: Declare **Android 17 `ACCESS_LOCAL_NETWORK`** runtime permission flow; enforce bearer/tailnet-header auth & private-RFC1918 host allowlist on `:3780`; bundle Sony Bravia PSK/PIN in `EncryptedSharedPreferences`; evaluate `cleanyourtv v3.8.0`; bridge HDMI switches into `Rog Ally`/`google nest`; promote in `deploy/PROJECT_CATALOG.json`
+
 ### `using ai agents for profit` (AI / Operations Engine)
 - **Stack**: `Python 3.12, FastAPI, SQLite, Three.js WebGL`
 - **Status**: `Active`
@@ -3118,14 +3188,14 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `vulnerability management` (Cybersecurity)
 - **Stack**: `C#, .NET 10 LTS MVC, SQLite`
 - **Status**: `Active`
-- **Frontier Architecture**: **Deployed `SecurityHardeningMiddleware.cs`** on **.NET 10 LTS (`.NET 10.0.16`)**; **Dec 23 CISA KEV (Due Dec 26)**: **Movable Type `CVE-2026-125615`/`144980`** + **Quantum CatDV `CVE-2026-156441`/`156442`**; **Dec 22 KEV**: **ServiceNow `138442`** (due Dec 25) + **Apple `145459`** (`27.3.1`); **Tailscale `TS-2026-019` (`>=1.106.3`/`v1.106.7`)**; **NVIDIA Dynamo `67467`/`67470`/`67463`** (`v1.6.2`/`v1.8.0`); **Dec 16–21 KEV** (**Cisco ASA/FTD `131524`** CVSS 10.0 + `131525–131529`, **FortiWeb `142383`**, **SAP `120017`**, **Mitel 8 CVEs**, **Acronis `152070`/`152079`**); **OpenShift AI `11599` (`RHSA-2026:121471`) & OLM `141373`**; **Linux "Dirty Wrap" (`RHSA-2026:120187`/`121034`, `145930`)**; **Chrome `159.0.8154.112/.113` (`155242`) & PQC Root Store (Mar 2027 ECDSA P-256)**; **NSA/CISA `PP-26-4956`**
-- **Target Action**: Run `quantum-safe/pqc_scan.py`; track Dec 23 KEV (`125615`/`144980` Movable Type, `156441`/`156442` CatDV due Dec 26), Dec 22 KEV (`138442` ServiceNow, `145459` Apple `27.3.1`), **Tailscale `TS-2026-019` (`v1.106.7`)**, **NVIDIA Dynamo `v1.6.2`/`v1.8.0`**, **OpenShift AI `11599`**, **Linux "Dirty Wrap" `RHSA-2026:120187`/`121034`**, **Chrome `159.0.8154.113` (`155242`)**, & **`.NET 10.0.16` LTS**
+- **Frontier Architecture**: **Deployed `SecurityHardeningMiddleware.cs`** + **Nocturne UI**; **2026 CISA KEV Record (`385` CVEs, +57.1% YoY; `59` in Dec)** + **Dec 27 AI Payment Diversion Wave**; **Red Hat `RHSA-2026:122893`–`122897`**, **OSP `CVE-2026-156546` (CVSS 9.9)**, **Samba `CVE-2026-126983` (`RHSA-2026:119884`)**, **Linux `CVE-2026-146388` (`tun_chr_close` UAF) & `CVE-2026-143532` (`RHSA-2026:121392`/`120680`)**; **NVIDIA PSIRT GitHub CSAF feed, `NeMo 47457`, OpenShell `CVE-2026-65093` (`>=v0.0.34`), Dynamo `67467`/`67470`, vLLM `53923`**; **Podman `CVE-2026-121885`**; **Dec 23 KEV (`125615`/`144980`/`156441`/`156442`)**; **Tailscale `TS-2026-019` (`>=1.106.7`)**; **Cisco ASA/FTD `131524`–`131529` & SEG `131530`**
+- **Target Action**: Run `quantum-safe/pqc_scan.py`; ingest **NVIDIA GitHub PSIRT CSAF feed (`product-security`)**, **Red Hat `RHSA-2026:122893`–`122897` / `156546` / `126983`**, **Linux `146388`/`143532`**, **OpenShell `65093`**, **vLLM `53923`**, **Podman `121885`**, **Dec 23 KEV**, **Tailscale `v1.106.7`**, **Dynamo `v1.6.2`/`v1.8.0`**, & **`.NET 10.0.16` LTS**
 
 ### `windows event viewer` (Cybersecurity)
 - **Stack**: `PowerShell, Sysmon 15+, RustText, Batch`
 - **Status**: `Active`
-- **Frontier Architecture**: Sysmon Event IDs (1, 3, 7, 10, 22, 25), MITRE ATT&CK, automated McAfee scanner orchestration (`Invoke-McAfeeScanner.ps1` refreshed **`2026-12-24 02:32:00`**, verified **`2026-12-24 01:07:21`** Daily [`McAfeeScan_Daily_20261224_010002.log`: Engine `1.1.26110.10`, **DAT `1.467.147.0`**, `606` procs, `24` new service events incl. `Sunshine Service`, `Apple Lower Filter Driver`, & McAfee `16.10.0.157`, `404.8s` Quick Scan / `438.86s` total, `0` threats, `Start-Strata-Helper.vbs`, EdgeWebView **`159.0.4402.78`**, `GoogleDriveFS 135.0.1.0`, `GoogleUpdater 160.0.8193.0`] + `02:32` Hourly), **`Bndrwe/bob v1.1.1`**, **`Ray-lea/Argus v0.9.2`**, **`RustText v2.5.0`**
-- **Target Action**: Allowlist `Start-Strata-Helper.vbs` & verify EdgeWebView `159.0.4402.78` / Chrome `159.0.8154.113` / Dec 2026 `1,329`-CVE Microsoft baseline; maintain hourly/daily scans; test `Open-EventLogInRustText.ps1 -Launch` & parse logs into `deploy/health_status.json`
+- **Frontier Architecture**: Sysmon Event IDs (1, 3, 7, 10, 22, 25), MITRE ATT&CK, automated McAfee scanner orchestration (`Invoke-McAfeeScanner.ps1` refreshed `12/28 02:32`; verified **`2026-12-28 01:02:30`** Daily [`McAfeeScan_Daily_20261228_010003.log`: Engine `1.1.26110.12`, **DAT `1.469.1.0`**, `147.65s`, `703` procs, `0` threats, **`Suspicious: 3`** (`Start-Strata-Helper.vbs`, `TailnetCommandCenter.vbs`, + **unsigned `Downloads\Duo.exe`**) & `20` new service events incl. `Duo Service` + `GoogleUpdater 160.0.8193.0`] + **`2026-12-28 02:32:00`** Hourly [`5.56s`, **DAT `1.469.1.0`**, `705` procs, `0` threats, `Suspicious: 2`]), **`Bndrwe/bob v1.3`**, **`Ray-lea/Argus v0.9.2`**, **`RustText v2.5.0`**
+- **Target Action**: Allowlist verified `Start-Strata-Helper.vbs`, `TailnetCommandCenter.vbs`, & `Rog Ally/command-center/start-hidden.vbs`, and triage/clean `Downloads\Duo.exe` installer after verifying `C:\Program Files\Duo\Duo.exe`; track Chrome `160.0.8193+`; maintain hourly/daily scans; test `Open-EventLogInRustText.ps1 -Launch` & parse logs into `deploy/health_status.json`
 
 ### `xbox dev mode` (Gaming / Console UWP Toolkit)
 - **Stack**: `PowerShell 5.1/7+, JSON, Xbox Device Portal, UWP`
