@@ -1,6 +1,6 @@
 # Antigravity Acquired Skills & Projects Ecosystem Digest
 
-Updated: 509 Acquired Skills | 125 Production Projects
+Updated: 509 Acquired Skills | 126 Production Projects
 
 ## 📦 Part 1: Acquired Agent Skills Catalog
 
@@ -2611,8 +2611,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `Bookmark-favorites` (Portals / Browser Sync)
 - **Stack**: `Python 3.12, PowerShell 5.1/7+, HTML, JSON`
 - **Status**: `Active`
-- **Frontier Architecture**: **Active daily sync (`2026-12-30 08:00:02`)**: `generate_bookmarks.py` + `Sync-BrowserBookmarks.ps1` + `Run-BookmarkSync.ps1` generating **`120` project bookmarks** (`64` HTML / `56` folder-only) across 6 domain categories (`antigravity-all-projects-bookmarks.html`, `projects-bookmarks.json`) and syncing Chrome & Microsoft Edge `Bookmarks` files
-- **Target Action**: Verify all `120` projects (incl. `Mod Tekken 8`, `mod games`, `eitc`) resolve cleanly in `Run-BookmarkSync.ps1`; keep automated trigger wired from `deploy/routine_scan.ps1`
+- **Frontier Architecture**: **Active daily sync (`2026-12-31 08:00:05`)**: `generate_bookmarks.py` + `Sync-BrowserBookmarks.ps1` + `Run-BookmarkSync.ps1` generating **`120` project bookmarks** (`64` HTML / `56` folder-only) across 6 domain categories (`antigravity-all-projects-bookmarks.html`, `projects-bookmarks.json`) and syncing Chrome & Microsoft Edge `Bookmarks` files
+- **Target Action**: Verify `ccna bootcamp` (#120 in `PROJECT_CATALOG.json`) & all `120` projects resolve cleanly in `Run-BookmarkSync.ps1`; keep automated trigger wired from `deploy/routine_scan.ps1`
 
 ### `Cert Training Guide` (Education / Certification)
 - **Stack**: `HTML5, CSS3, JS, PowerShell, Web Speech API, YouTube Embed`
@@ -2623,8 +2623,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `Choogle` (Search / Portals)
 - **Stack**: `Electron (`WebContentsView`), Node.js, JS, CSS, PWA`
 - **Status**: `Active`
-- **Frontier Architecture**: **Choogle Browser 2.0 (`browser/main.cjs`, `protocol.cjs`, `adblock.cjs`, `Launch-Choogle.ps1`)** + **Nocturne Spatial Glass UI** synced (`816E6D012711`); `Sync-ChoogleProjects.ps1` synced **`2026-12-30 23:05:37`** (**`93` deduplicated projects** in `projects-registry.json`); **`Pocket-Caddy`**, **Electron `44.x`/`v46`**, **Chrome `160` (final Win10 `<1809` release)**, **ChromeOS Beta `16905.31.0`**, & **Chrome Dev `162`**
-- **Target Action**: Track **Electron `44.x`/`v46` beta** + **Chrome `160`/Dev `162`** + Chromium credential-infostealer hardening; run `Launch-Choogle.ps1 -SmokeTest`; add **`Pocket-Caddy`** preset & verify **`Mod Tekken 8`**, **`mod games`**, **`eitc`**, & `metaquest` resolve cleanly
+- **Frontier Architecture**: **Choogle Browser 2.0 (`browser/main.cjs`, `protocol.cjs`, `adblock.cjs`, `Launch-Choogle.ps1`)** + **Nocturne Spatial Glass UI** synced (`816E6D012711`); `Sync-ChoogleProjects.ps1` synced **`2026-12-31 23:05:26`** (**`94` deduplicated projects** in `projects-registry.json`, `search-data.js`); **`Pocket-Caddy`**, **Electron `44.x`/`v46`**, **Chrome `160` (final Win10 `<1809` release)**, **ChromeOS Beta `16905.31.0`**, & **Chrome Dev `162`**
+- **Target Action**: Track **Electron `44.x`/`v46` beta** + **Chrome `160`/Dev `162`** + Chromium credential-infostealer hardening; run `Launch-Choogle.ps1 -SmokeTest`; add **`Pocket-Caddy`** preset & verify **`ccna bootcamp`**, **`Mod Tekken 8`**, **`mod games`**, **`eitc`**, & `metaquest` resolve cleanly
 
 ### `DLm AI Agent` (AI / Enterprise Storage Ops)
 - **Stack**: `Python 3.12, FastAPI, SQLite FTS5, Gemini, Ollama`
@@ -2647,8 +2647,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `Github Portfolio` (Web / Career Showcase)
 - **Stack**: `HTML5, CSS3, JS, Markdown, PDF Resumes`
 - **Status**: `Active`
-- **Frontier Architecture**: Chase Hamilton Master Developer & Infrastructure Showcase (**Updated `2026-12-30 18:09`**: `projects.json` refreshed to **`58` showcased projects** adding **`mod-games`** atop `mod-tekken-8`), dynamic GitHub REST/GraphQL API integration, **interactive terminal CLI modal (`app.js`)**, Bento grid, live operational health badges synced from `deploy/health_status.json` (`17/17` in `3,723.14 ms` Dec 30 `23:01`)
-- **Target Action**: Keep `projects.json` & CLI emulator synced with `deploy/PROJECT_CATALOG.json` (`119` cataloged projects incl. `Mod Tekken 8`, `mod games`, `eitc`, `metaquest`, `ZFold6-APKs-Download`), `aws` `CLF-C02`/`SCS-C03` + rebuilt APKs, & fix `0`-byte `Chase_Hamilton_Principal_Storage_Resume.pdf`
+- **Frontier Architecture**: Chase Hamilton Master Developer & Infrastructure Showcase (**Updated `2026-12-31 18:04:50`**: `projects.json` refreshed to **`59` showcased projects** adding **`#59 ccna-bootcamp`** atop `mod-games` & `mod-tekken-8`), dynamic GitHub REST/GraphQL API integration, **interactive terminal CLI modal (`app.js`)**, Bento grid, live operational health badges synced from `deploy/health_status.json` (`17/17` in `4,781.2 ms` Dec 31 `23:02`)
+- **Target Action**: Keep `projects.json` & CLI emulator synced with `deploy/PROJECT_CATALOG.json` (`120` cataloged projects incl. `ccna bootcamp`, `Mod Tekken 8`, `mod games`, `eitc`, `metaquest`, `ZFold6-APKs-Download`), `aws` `CLF-C02`/`SCS-C03` + rebuilt APKs, & fix `0`-byte `Chase_Hamilton_Principal_Storage_Resume.pdf`
 
 ### `Google Flow- Movies` (Media / Generative Anime & 3D CGI)
 - **Stack**: `Google Flow, Kling 4.5, Nano Banana 3, Veo 3.1 Lite, Higgsfield, FFmpeg`
@@ -2701,8 +2701,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `MY Security` (Cybersecurity)
 - **Stack**: `C#, .NET 10 LTS, PowerShell`
 - **Status**: `Active`
-- **Frontier Architecture**: **Deployed inline security headers & same-origin mutation guard in `Program.cs`** on **.NET 10 LTS (`.NET 10.0.16`)**; **Dec 29–30 CISA KEV (`Trellix HX`, `PaperCut`, `vCenter 149566`, `149358`, `52728`)** + **`Pasta RAT` (Windows/Steam stealer)** + **Chromium credential infostealers** + **Google Dec 29 Gemini 4 test-env breach**; **Proxmox `158251`**; **Linux `53266` & `157642`**; **Dynamo `67467`**, **OpenShell `65093`**, **Tailscale `TS-2026-019` (`v1.106.7`)**; **`PacketTriage`**, **`ai-pentest v3.4.2`**, **`safe-anything v1.1.0`**
-- **Target Action**: Run `quantum-safe` PQC inventory + `safe-anything . --offline --json` + `gguf-radar` + **`PacketTriage`** + **`ai-pentest v3.4.2`**; rotate any exposed cloud/Stripe/Ansible secrets; monitor **`Pasta RAT`** Steam/firewall indicators; harden **`Tailscale/command-center/server.mjs`** (`:8085`) & **`Rog Ally/command-center/server.mjs`** + audit `BUA-Dive-Setup.exe`; verify **Chrome `160`**, **iOS `27.3.1`**, & **`.NET 10.0.16`**
+- **Frontier Architecture**: **Deployed inline security headers & same-origin mutation guard in `Program.cs`** on **.NET 10 LTS (`.NET 10.0.16`)**; **Dec 31 CISA KEV `Halo2Shell` (`160777`/`160778`)** + **Dec 30 KEV (`Trellix HX`, `PaperCut`, `vCenter`)** + **`Pasta RAT`** + **Linux `ConfusedTCP` (`157840`)** & **`glibc` `136270`**; **Three.js `CVE-2026-160787`**; **Google Gemini Titanium** (cyber); **Tailscale `TS-2026-019` (`v1.106.7`)**
+- **Target Action**: Run `quantum-safe` PQC inventory + `safe-anything . --offline --json` + `gguf-radar` + **`PacketTriage`** + **`ai-pentest v3.4.2`**; monitor **`Pasta RAT`** Steam/firewall indicators & **`Halo2Shell`** IOCs; harden **`Tailscale/command-center/server.mjs`** (`:8085`) & **`Rog Ally/command-center/server.mjs`**; verify **Chrome `160`**, **Three.js `r188`**, & **`.NET 10.0.16`**
 
 ### `Maps and Wikepedia` (Data / Offline Reference & GIS)
 - **Stack**: `Python 3.12, SQLite R-Tree/FTS5, Kiwix ZIM, Natural Earth GPKG`
@@ -2749,8 +2749,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `New desktop GUI` (Portals / Desktop & Mobile Shell)
 - **Stack**: `.NET 10 LTS (WPF + WebView2), Kotlin + WebView, React, TypeScript, Vite`
 - **Status**: `Active`
-- **Frontier Architecture**: **Updated (`2026-12-30 23:43`) — `Cham GUI & Strata Desktop` + `flagship-study-suite`**: Rebuilt **`AWS-Cloud-Study.apk`** (`12.79 MB`) & **`AWS-Cert-Suite-SAA-SCS.apk`** (`4.06 MB`) into **`ZFold6-APKs-Download`** (`15` APKs, **`241.58 MB`**) atop `flagship-study-suite.css/.js`, `saa-tts-polyfill.js`, `sonic-sfx.js`, `ChamGUI-ZFold6.apk`, `StrataHost.csproj` (`.NET 10.0.16`), & `Nocturne UI`
-- **Target Action**: Promote from `Incomplete` to `Deployable`/`Active` in `deploy/PROJECT_CATALOG.json`; patch Vite to `8.4+` & bind dev server strictly to `127.0.0.1` (**`CVE-2026-140097`**); allowlist `Start-Strata-Helper.vbs`; evaluate **`zhinea/tinydroid v0.11.5`** & **`fursonek/smooth v0.7.1`**; add `Mod Tekken 8`, `mod games`, `eitc`, `Rog Ally`, `Tailscale`, `Dashboard modify`, `metaquest`, & `ZFold6-APKs-Download` cards
+- **Frontier Architecture**: **Updated (`2027-01-01 02:56:52`) — `Cham GUI & Strata Desktop` + `flagship-study-suite`**: Synced rebuilt **`AWS-Cloud-Study.apk`** (`12.77 MB`) atop `AWS-Cert-Suite-SAA-SCS.apk` (`4.09 MB`) & **`CCNA-Zero-to-Hero.apk`** (`3.81 MB`) in **`ZFold6-APKs-Download`** (`16` APKs, **`245.4 MB`**), `StrataHost.csproj` (`.NET 10.0.16`), & `Nocturne UI`
+- **Target Action**: Promote from `Incomplete` to `Deployable`/`Active` in `deploy/PROJECT_CATALOG.json`; patch Vite to `8.4+` & bind dev server strictly to `127.0.0.1` (**`CVE-2026-140097`**); allowlist `Start-Strata-Helper.vbs`; evaluate **`zhinea/tinydroid v0.11.5`**, **`Droidmony v0.3.0`**, & **`WinDroid v0.8.1`**; add `ccna bootcamp`, `Mod Tekken 8`, `mod games`, `eitc`, `Rog Ally`, `Tailscale`, `metaquest`, & `ZFold6-APKs-Download` cards
 
 ### `Plugins/chrome-pulse-task-manager` (Browser Extension)
 - **Stack**: `Manifest V3, JS, Chrome APIs`
@@ -2815,8 +2815,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `Popular Github Projects` (AI / Open-Source Radar)
 - **Stack**: `Node.js >=24, SSE, Vercel, PWA, JS`
 - **Status**: `Active`
-- **Frontier Architecture**: **`Fresh New TeCH (StackPulse)` / `github-trending-radar` v1.0.0**: Verified **`2026-12-30`** report (`reports/2026-12-30.md`) + `public/data/reports.json` + **`77` `agent-tools/`** subfolders; tracking **`openclaw v2026.12.23`**, **`opencode v2.7.0`**, **`n8n@3.7.8`**, **`claw-code v0.1.367`**, **`ollama v0.40.26`**, **`smooth v0.7.1`**, **`yetone/alma`**, **`bloodshot v0.1.1`**, **`blood-browser v0.1.13`**, **`PocketNT v0.3.3`**, **`andrew-babo/gflow4ai`**, **`zhinea/tinydroid v0.11.5`**, **`NarYuki/Droidmony v0.2.0`**, **`BUADive v5.0.0`**, **`colibri v2.5.0`**, **`sculta v0.6.0`**, **`Argus v0.10.1`**, **`talktofit-3d-exercises v2.4.1`**, **`kklemon/gpucc`**, **`SandAI-org/MAGI-2`**, **`stem-fission`**, **`mili-tts v0.2.0`**, **`BaaRai/ARTEX v0.7.2`**
-- **Target Action**: Deploy to Vercel (`vercel.json` ready); reclassify from Incomplete to Deployable in `deploy/PROJECT_CATALOG.json`; evaluate **`PocketNT v0.3.3`**, **`smooth v0.7.1`**, **`Argus v0.10.1`**, **`andrew-babo/gflow4ai`**, & **`zhinea/tinydroid v0.11.5`**; track **Dec 30 CISA KEV 8 CVEs**, **Proxmox `158251`**, & **FastMCP `v4.2.12`**
+- **Frontier Architecture**: **`Fresh New TeCH (StackPulse)` / `github-trending-radar` v1.0.0**: Verified **`2026-12-31`** report (`reports/2026-12-31.md`) + `public/data/reports.json` (`17,831` files); tracking **`openclaw v2026.12.25`**, **`superpowers v7.1.0`**, **`n8n@3.7.9`**, **`claw-code v0.1.376`**, **`stablyai/orca v1.4.329`**, **`graphify v0.9.139`**, **`ComfyUI v0.50.0`**, **`gstack v1.116.2.0`**, **`PowerToys v0.103.3622`**, **`ARTEX v0.7.3`**, **`bloodshot v0.1.2`**, **`blood-browser v0.1.14`**, **`PocketNT v0.5.6`**, **`Droidmony v0.3.0`**, **`mili-tts v0.3.1`**, **`WinDroid v0.8.1`**, **`gpucc`**, **`MAGI-2`**, **`easygame v2.2.2`**, **`cancut v0.5.3`**
+- **Target Action**: Deploy to Vercel (`vercel.json` ready); reclassify from Incomplete to Deployable in `deploy/PROJECT_CATALOG.json`; evaluate **`PocketNT v0.5.6`**, **`superpowers v7.1.0`**, **`ComfyUI v0.50.0`**, **`WinDroid v0.8.1`**, **`mili-tts v0.3.1`**, & **`easygame v2.2.2`**; track **Dec 31 CISA KEV `Halo2Shell`**, **Linux `ConfusedTCP` (`157840`)**, **`glibc 136270`**, & **Three.js `CVE-2026-160787`**
 
 ### `RAM Performance` (SysAdmin / Memory Hygiene)
 - **Stack**: `PowerShell 5.1/7+, CIM/WMI, Win32 P/Invoke`
@@ -2833,8 +2833,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `RHCSA Exam200` (Linux / SysAdmin)
 - **Stack**: `Markdown, Shell, PowerShell, RHEL 9.6/10.3`
 - **Status**: `Active`
-- **Frontier Architecture**: **`lab/` 2-VM VMware EX200 (v10) Lab (`2026-12-05`)** + **`RHCSA_Terminal_Practice.html`** + **`RHEL10-EX200-Study.apk`** (`ZFold6-APKs-Download`): `lab-control.ps1`, `grade-node1.sh`/`node2.sh`; **RHEL 10.3** (`rhel-10.3-x86_64-dvd.iso` archived `12/17`) + **NSA/CISA `PP-26-4956` (`ML-KEM`)**; **Linux `BunkerBuster` (`CVE-2026-157642`/`139281` IPv6 `nf_conntrack` bypass)** & **`CVE-2026-143532`** (`RHSA-2026:121392`/`120680`); **Ansible Galaxy (`galaxy.ansible.com`) Dec 28 breach**; **Podman `121885`** (`>= 5.8.10`/`6.2.0`) + **Linux `7.4` GA** & **kTLS `Dirty Wrap` (`145930`)**
-- **Target Action**: Run `.\lab\lab-control.ps1 -Action Reset` for timed 180-minute EX200 v10 drills; audit Ansible collections & pin offline roles after **Dec 28 Ansible Galaxy breach**; patch/drill **`BunkerBuster` (`157642`)**, **`CVE-2026-143532`**, **`Podman 121885`**, `CVE-2026-145930`, & `RHSA-2026:116551`
+- **Frontier Architecture**: **`lab/` 2-VM VMware EX200 (v10) Lab (`2026-12-05`)** + **`RHCSA_Terminal_Practice.html`** + **`RHEL10-EX200-Study.apk`** (`ZFold6-APKs-Download`): `lab-control.ps1`, `grade-node1.sh`/`node2.sh`; **RHEL 10.3** (`rhel-10.3-x86_64-dvd.iso`) + **NSA/CISA `PP-26-4956` (`ML-KEM`)**; **Linux `"ConfusedTCP"` (`CVE-2026-157840`, fixed `7.4`/`7.3.11`/`6.18.71`)**, **`BunkerBuster` (`157642`/`139281`)**, & **`glibc` `CVE-2026-136270` (`2.2–2.44` `OUTPUT_CHARSET` setuid LPE)**; **Podman `121885`**
+- **Target Action**: Run `.\lab\lab-control.ps1 -Action Reset` for timed 180-minute EX200 v10 drills; audit Ansible collections after Dec 28 Ansible Galaxy breach; patch/drill **`ConfusedTCP` (`157840`)**, **`glibc 136270`**, **`BunkerBuster` (`157642`)**, **`CVE-2026-143532`**, **`Podman 121885`**, & `CVE-2026-145930`
 
 ### `Record my Gameplay` (XR / Media / Game Capture)
 - **Stack**: `Python 3.12, OBS Studio 30/31, obsws-python, OpenCV`
@@ -2875,14 +2875,14 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `VR creation apps` (XR / VR / MR)
 - **Stack**: `WebXR, Meta IWSDK 0.3.1, super-three 0.181, HavokPhysics WASM, Three.js r188`
 - **Status**: `Active`
-- **Frontier Architecture**: **Expanded to 7,541 files with `github-repos/WorldTear`**: Meta **Immersive Web SDK (`@iwsdk/core` 0.3.1)** + `super-three@0.181.0` + **HavokPhysics WASM** + `vite-plugin-mkcert` HTTPS Quest 3 passthrough cape (`'camera-access'`) & Verlet fingertip cloth; paired with **Chrome `159` Dawn/ANGLE fixes**, **Vite `CVE-2026-140097`** localhost guard, **Jetpack `androidx.webgpu`**, **Three.js `r188`** (Mip-Splatting `GaussianSplat`, `GPUTimer`, LOD crossfading, `LightProbe` deprecation, `GTSO`), **Google `Three-Live`**, `WebGPURenderer` `multiview: true`, and `XRHandModelFactory`; paired with new **`metaquest`** staging dir (`12/27 12:33`)
-- **Target Action**: Launch `WorldTear` (`npm run dev` over mkcert HTTPS) on Quest 3 with Vite `127.0.0.1` binding (`CVE-2026-140097`) to validate `'camera-access'` passthrough cape; coordinate standalone Quest 3 native/APK workflows with **`metaquest`**; verify Chrome `159`/`160` WebGPU/Dawn stability & upgrade `word-defender-xr.html` to Three.js `r188` `WebGPURenderer` `multiview: true`, `GPUTimer`, & TSL `RenderPipeline`
+- **Frontier Architecture**: **Expanded to 7,541 files with `github-repos/WorldTear`**: Meta **Immersive Web SDK (`@iwsdk/core` 0.3.1)** + `super-three@0.181.0` + **HavokPhysics WASM** + `vite-plugin-mkcert` HTTPS Quest 3 passthrough cape (`'camera-access'`) & Verlet fingertip cloth; paired with **Chrome `159` Dawn/ANGLE**, **Vite `CVE-2026-140097`**, **Jetpack `androidx.webgpu`**, **Three.js `r188` (`0.188.0`) security fix `CVE-2026-160787`** (USD/SVG/Collada/FBX/LWO prototype pollution) + Mip-Splatting/`GPUTimer`/LOD crossfading, & **`metaquest`**
+- **Target Action**: Launch `WorldTear` (`npm run dev` over mkcert HTTPS) on Quest 3 with Vite `127.0.0.1` binding (`CVE-2026-140097`); upgrade Three.js loaders/scenes to **`>= r188` (`0.188.0`)** to patch **`CVE-2026-160787`** & adopt `WebGPURenderer` `multiview: true`, `GPUTimer`, & TSL `RenderPipeline`; coordinate standalone Quest 3 APKs with **`metaquest`**
 
 ### `ZFold6-APKs-Download` (Mobile / APK Distribution)
 - **Stack**: `Android APK, PowerShell, apksigner`
 - **Status**: `Active`
-- **Frontier Architecture**: **Updated (`2026-12-30 23:43`)**: Unified signed APK staging hub holding **15 APKs (`241.58 MB`)** — updated **`AWS-Cloud-Study.apk` (`12.79 MB`)** & **`AWS-Cert-Suite-SAA-SCS.apk` (`4.06 MB`)** alongside all **8 study APKs** (`Bash-Zero-to-Hero.apk`, `ShellDeck-Command-Helper.apk`, `Learning-Studio-3D.apk`, `CompTIA-SecPlus-Sim.apk`, `Cert-3D-Studio.apk`, `Cert-Training-Guide.apk`, `RHEL10-EX200-Study.apk`) w/ `flagship-study-suite` + `saa-tts-polyfill.js`, plus **`ChamGUI-ZFold6.apk`**, **`DroidDeck-0.9.0.apk`**, **`PocketNT-0.2.5.apk`**, `TV-Remotes.apk`, `Amina-AAC-Studio.apk`, & `AirPulse-FitbitAir.apk`
-- **Target Action**: Sync over USB ADB (`adb install -r` via `Deploy-APKs-USB.ps1`) or Tailscale/Syncthing onto Galaxy Z Fold 6; evaluate **`zhinea/tinydroid v0.11.5`** (~50 MB VM-less Android 11 tester) & upgrade `PocketNT` to **`v0.3.3`**; add SHA-256 checksum manifest (`APK_MANIFEST.json`) + verify **Play Services `v26.52` / Store `v54.7`**
+- **Frontier Architecture**: **Updated (`2027-01-01 02:56:52`)**: Unified signed APK staging hub expanded to **16 APKs (`245.4 MB`)** — added **`CCNA-Zero-to-Hero.apk` (`3.81 MB`)** & rebuilt **`AWS-Cloud-Study.apk` (`12.77 MB`)** + **`AWS-Cert-Suite-SAA-SCS.apk` (`4.09 MB`)** alongside `Bash-Zero-to-Hero.apk`, `ShellDeck-Command-Helper.apk`, `Learning-Studio-3D.apk`, `CompTIA-SecPlus-Sim.apk`, `Cert-3D-Studio.apk`, `Cert-Training-Guide.apk`, `RHEL10-EX200-Study.apk`, `ChamGUI-ZFold6.apk`, `DroidDeck-0.9.0.apk`, `PocketNT-0.2.5.apk`, `TV-Remotes.apk`, `Amina-AAC-Studio.apk`, & `AirPulse-FitbitAir.apk`
+- **Target Action**: Sync **`CCNA-Zero-to-Hero.apk`** (`3.81 MB`) + rebuilt AWS APKs over USB ADB (`Deploy-APKs-USB.ps1`) or Tailscale/Syncthing onto Galaxy Z Fold 6; evaluate **`zhinea/tinydroid v0.11.5`**, **`Droidmony v0.3.0`**, & upgrade `PocketNT` to **`v0.5.6`**; add SHA-256 `APK_MANIFEST.json` + verify Play Services `v26.52`
 
 ### `agent 365` (AI / Enterprise Productivity)
 - **Stack**: `Python 3.12, FastAPI, Pydantic v2, MSAL`
@@ -2893,8 +2893,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `ai defense` (Cybersecurity / AI Safety)
 - **Stack**: `Python 3.12, HTML5, High-Gloss Lacquer`
 - **Status**: `Active`
-- **Frontier Architecture**: Aegis-AI Defense Matrix + **Nocturne UI**: **Cisco + OpenAI `Shirudo`** eBPF shields + containment for **Runpod-class multi-tenant IMDS (`169.254.169.254`) / shared FS escapes**, **Proxmox `CVE-2026-158251`**, **FastMCP `v4.2.12` (`Depends()` validation & `GHSA-c2xp-w798-5c6j`)**, **NVIDIA OpenShell `CVE-2026-65093`** (`>=v0.0.34`), **NVIDIA Dynamo `v1.8.0` (`67467`/`47474`)**, **Google Dec 29 Gemini 4 test-env breach**, **Linux `53266`/`157642` & `RHSB-2026-024`**, **vLLM `v0.35.0` (`53923`)**, **Podman `121885`/`78669`**, **Cisco `131524`–`131530`**, **`Plumb v1.0.0`**, **`safe-anything v1.1.0`**, **`ratchet v0.1.5`**
-- **Target Action**: Deploy live simulation testbed on port 5050; add drills for **IMDS `169.254.169.254` / `cloud-init` metadata blocking**, **FastMCP `Depends()` param spoofing**, **test-env credential exfiltration**, **Linux `53266` & `157642`**, **OpenShell `65093`**, **Dynamo `67467`**, **Cisco `131524`/`131530`**, & Vite `140097` alongside `Plumb v1.0.0`, `safe-anything`, & `gguf-radar`
+- **Frontier Architecture**: Aegis-AI Defense Matrix + **Nocturne UI**: **Google Gemini Titanium** (frontier cyber model, Dec 16) + **Cisco + OpenAI `Shirudo`** eBPF shields; **Linux `ConfusedTCP` (`157840`)** & **`glibc` `136270` (`OUTPUT_CHARSET` setuid LPE)**; **Halo2Shell (`160777`/`160778`)**; **Three.js `CVE-2026-160787`**; **Runpod IMDS/MooseFS escape**; **FastMCP `v4.2.12`**; **OpenShell `65093`**; **Google Generative AI Policy (Jan 5, 2027)**
+- **Target Action**: Deploy live simulation testbed on port 5050; add drills for **Gemini Titanium red-team telemetry**, **`glibc 136270` `AT_SECURE` env scrubbing**, **Linux `ConfusedTCP` (`157840`) & `53266`/`157642`**, **IMDS `169.254.169.254` blocking**, **FastMCP `Depends()` spoofing**, & **`Halo2Shell` API bypass** alongside `Plumb v1.0.0`, `safe-anything`, & `gguf-radar`
 
 ### `ai models tools from threads` (AI / Directory & Studio)
 - **Stack**: `HTML5, TailwindCSS, JSON, JS`
@@ -2923,14 +2923,14 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `automate my day` (Productivity)
 - **Stack**: `Python 3.12, UV, Batch, VBS, Kokoro-82M, FFmpeg`
 - **Status**: `Active`
-- **Frontier Architecture**: Passive income sentinel daemon + **`modules/youtube/studio_gui/server.py` (`138 KB`) & `index.html` (`182 KB`)** + `send_gaming_upload.ps1` (`12/30 23:44`); active **`2026-12-31 03:01:33`** (`modules/passive_income/sentinel.log` `1.23 MB`): Audio Mix Reviewer flagged `short_hype_NINJA_GAIDEN_4-2026_12_22-01_chamgotdis1.mp4` (`WARN 72/100 < 75` — `Vocal/Bass -16.9 dB`, moved to Visual Studio Held tab w/ `bgm_vol 0.68 -> 0.52`), staged `Sonic_Racing_CrossWorlds` & `short_chill_NINJA_GAIDEN_4`, `youtube.readonly` open
-- **Target Action**: Run `modules/youtube/reauth_youtube.py` once for `youtube.readonly`; re-mix Held NG4 Short (`bgm_vol -> 0.52` / `highpass=f=90`) & clear black-frame splice on `MN_15`; publish staged `1.54 GB` `longform_MultiGame_Collab`; evaluate **`QwenDive v0.3.1`** & **`BUADive v5.0.0`**; ingest `stock Bot traders` (`12/30`) & `windows event viewer` (`12/31`) into morning briefing
+- **Frontier Architecture**: Passive income sentinel daemon + **`modules/youtube/studio_gui/server.py` (`138 KB`) & `index.html` (`182 KB`)** + `send_gaming_upload.ps1`; active **`2027-01-01 02:59:13`** (`modules/passive_income/sentinel.log`): Audio Mix **`88/100`** on `custom_short_hype_NINJAGAIDEN4_MN_15_DLC_Seere_Speed_chamgotdis1.mp4` (black-frame check still held) & `WARN 72/100 < 75` held `short_hype_NINJA_GAIDEN_4-2026_12_22-01_chamgotdis1.mp4` (`Vocal/Bass -16.7 dB`), `youtube.readonly` open
+- **Target Action**: Run `modules/youtube/reauth_youtube.py` once for `youtube.readonly`; re-mix Held NG4 Short (`bgm_vol -> 0.52` / `highpass=f=90`) & clear black-frame splice on `MN_15`; publish staged `1.54 GB` `longform_MultiGame_Collab`; evaluate **`QwenDive v0.3.1`** & **`BUADive v5.0.0`**; ingest `stock Bot traders` (`$99,960.93` `12/31`) & `windows event viewer` (`01/01`) into morning briefing
 
 ### `aws` (Cloud / DevOps)
 - **Stack**: `Markdown, HTML/JS, Android APK, Terraform, CDK`
 - **Status**: `Deployable`
-- **Frontier Architecture**: **Updated (`2026-12-30 23:42`, `117` files, `70.16 MB`) — Full `CLF-C02` Trainee Suite + Rebuilt Android APKs**: Shipped complete **`CLF-C02` Offline Suite** (`ULTIMATE-CLF-C02-TRAINEE-PASS-GUIDE.md`, `clf-exam-data.js`, `clf-c02-exam-simulator.html`, `clf-c02-study-reader.html`, `clf-c02-car-mode.html`, `clf-c02-keyword-decoder.html`, `clf-c02-matching-game.html`, `AWS-CLF-C02-Trainee-Offline-Suite.zip`, `aws-architecture-birdseye.html`) + rebuilt **`AWS-Cert-Suite-SAA-SCS.apk`** (`4.06 MB`) & **`AWS-Cloud-Study.apk`** (`12.79 MB`) in **`ZFold6-APKs-Download`**, atop `flagship-study-suite.css/.js`, `saa-tts-polyfill.js`, `sonic-sfx.js`, `ULTIMATE-SAA-C03-PASS-GUIDE.md`, & 195-Q `saa-c03-exam-simulator.html`
-- **Target Action**: Drill `CLF-C02` & `ULTIMATE-SAA-C03-PASS-GUIDE.md`, 195-Q `saa-c03-exam-simulator.html`, `aws-architecture-birdseye.html`, & **`AWS-Cert-Suite-SAA-SCS.apk`** (`4.06 MB`) on Galaxy Z Fold 6; update `ai-102-foundry-mcp-path.md` & `multi-cloud-ai-agent-roadmap.md` to `AI-103` + MAF; sync into `training and certs` & `Learning Studio`
+- **Frontier Architecture**: **Updated (`2027-01-01 02:57:07`, `126` files) — `deep-dive-queue.json` + Rebuilt Study APKs**: Added **`deep-dive-queue.json`** (`version: 1`, `2027-01-01T08:57:07Z` Continuous Deep Dive Coaching queue) + refreshed `clf-c02-*`, `saa-c03-*`, `scs-c03-matching-arena.html`, `AWS-CLF-C02-Trainee-Offline-Suite.zip`, & rebuilt **`AWS-Cert-Suite-SAA-SCS.apk`** (`4.09 MB`) + **`AWS-Cloud-Study.apk`** (`12.77 MB`) in **`ZFold6-APKs-Download`** (`16` APKs)
+- **Target Action**: Process checked items in **`deep-dive-queue.json`** w/ speed-recall coaching; drill `CLF-C02` & `ULTIMATE-SAA-C03-PASS-GUIDE.md`, `scs-c03-matching-arena.html`, & rebuilt **`AWS-Cert-Suite-SAA-SCS.apk`** (`4.09 MB`) / **`AWS-Cloud-Study.apk`** (`12.77 MB`) on Z Fold 6; update `ai-102-foundry-mcp-path.md` to `AI-103` + MAF; sync w/ `ccna bootcamp` & `Learning Studio`
 
 ### `azure` (Cloud / AI Engineering)
 - **Stack**: `Python, Microsoft Foundry, AI-103, MCP`
@@ -2955,6 +2955,12 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 - **Status**: `Active`
 - **Frontier Architecture**: TLS fingerprinting (JA4), Heuristic IP reputation, Token buckets, rate-limiting middleware
 - **Target Action**: Add JA4 fingerprint inspection and rate-limiting middleware to FastAPI server
+
+### `ccna bootcamp` (Networking / Certification)
+- **Stack**: `HTML5, JS, CSS, Python, Android APK, Cisco IOS CLI`
+- **Status**: `Deployable`
+- **Frontier Architecture**: **NEW Catalog #120 (`2026-12-31 11:20–18:03`, `Deployable`, `27` files, `4.58 MB`)**: Offline **CCNA 200-301 v1.1 Zero-to-Hero** suite mapped to Jeremy's IT Lab (`126` videos / `58h 26m`), **`24` stateful IOS CLI labs** + VLSM/Wildcard/IPv6 blitz, `240` v1.1 questions, `ccna-topology-birdseye.html`, `ccna-car-mode.html`, **`CCNA-Zero-to-Hero.apk`** (`3.81 MB` in `ZFold6-APKs-Download`), & **#59 (`ccna-bootcamp`) in `Github Portfolio`**
+- **Target Action**: Sideload **`CCNA-Zero-to-Hero.apk`** (`3.81 MB`) onto Galaxy Z Fold 6; drill **CCNA 200-301 v1.1** Generative/Predictive AI NetOps, Ansible/Terraform IaC, Python/JSON/YAML/RESTCONF/NETCONF, & IOS XE stateful labs; bridge into `Learning Studio`, `training and certs`, & `Choogle`
 
 ### `chancenvaders` (Games / Retro Arcade)
 - **Stack**: `HTML5 Canvas, Procedural Web Audio API, JS`
@@ -2995,8 +3001,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `deploy` (DevOps / Control)
 - **Stack**: `PowerShell, SQLite, JSON`
 - **Status**: `Active`
-- **Frontier Architecture**: Automated health audits (`Test-ProjectHealth.ps1`, `routine_scan.ps1`), full portfolio catalog sync (`PROJECT_CATALOG.json` tracking **119 cataloged projects**: **40** deployable, **6** development in progress, **5** testing, **68** incomplete, **`22`** changes verified **`2026-12-30T23:00:03-06:00`**), nightly health scan (`health_status.json`: **17/17 Deploy Suite 100% Healthy**, 0 degraded, 0 critical in **`3,723.14 ms`** at `2026-12-30 23:01:48` Post-Cron) + **Nocturne UI**
-- **Target Action**: Promote **`Mod Tekken 8`**, **`mod games`**, **`ZFold6-APKs-Download`**, **`Dashboard modify`**, **`tv remotes`**, **`google nest`**, **`Tailscale`**, **`Rog Ally`**, **`google fitbit air`**, `New desktop GUI`, `game studio`, `game mods`, & `Google Flow- Movies` from `Incomplete`/`Testing` to `Deployable`; enforce CSS hash parity check (`816E6D012711`) in `Test-ProjectHealth.ps1`
+- **Frontier Architecture**: Automated health audits (`Test-ProjectHealth.ps1`, `routine_scan.ps1`), full portfolio catalog sync (`PROJECT_CATALOG.json` tracking **120 cataloged projects**: **41** deployable [added **`ccna bootcamp`**], **6** development in progress, **5** testing, **68** incomplete, **`17`** changes verified **`2026-12-31T23:00:03-06:00`**), nightly health scan (`health_status.json`: **17/17 Deploy Suite 100% Healthy**, 0 degraded, 0 critical in **`4,781.2 ms`** at `2026-12-31 23:02:07` Post-Cron) + **Nocturne UI**
+- **Target Action**: Promote **`Mod Tekken 8`**, **`mod games`**, **`ZFold6-APKs-Download`**, **`Dashboard modify`**, **`tv remotes`**, **`google nest`**, **`Tailscale`**, **`Rog Ally`**, **`google fitbit air`**, `New desktop GUI`, `game studio`, `game mods`, & `Google Flow- Movies` from `Incomplete`/`Testing` to `Deployable`; add **`ccna bootcamp`** into Deployable health check pool & enforce CSS hash parity (`816E6D012711`)
 
 ### `desktopscreensaver` (Graphics)
 - **Stack**: `HTML5 Canvas, JS`
@@ -3007,8 +3013,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `docker` (DevOps / Containers)
 - **Stack**: `PowerShell, Docker Desktop / Podman 5.8+, WSL2, Linux`
 - **Status**: `Active`
-- **Frontier Architecture**: Enterprise Container Virtualization on Windows 11 with WSL2 (Acer Predator i9-13900HX), **Docker "Run on Trust"**: **Docker Sandboxes (`sbx`)** & **Docker Hardened Images (DHI)**, **Podman `CVE-2026-121885`** (`>= 5.8.10` / `6.2.0`), **Runpod multi-tenant IMDS/shared-FS container isolation**, **Linux `CVE-2026-53266`, `BunkerBuster` (`157642`) & `CVE-2026-143532`**, **NVIDIA OpenShell `65093`** (`>=v0.0.34`), **Linux `7.4` GA**, **`.wslconfig` Mirrored Mode**, `crun 115521`, **NVIDIA Driver `65152`**
-- **Target Action**: Test **Docker Sandboxes (`sbx`)** & **DHI** base images; enforce IMDSv2/metadata firewalling (`169.254.169.254`) on container hosts; **upgrade Podman `>= 5.8.10` / `6.2.0` (`CVE-2026-121885`)**, Linux `53266`/`157642`/`143532`, `crun`, & NVIDIA driver `580.196.11+`/`620.73.04+`; run `Test-DockerEnvironment.ps1 -RunContainerTest`
+- **Frontier Architecture**: Enterprise Container Virtualization on Windows 11 with WSL2 (Acer Predator i9-13900HX), **Docker Sandboxes (`sbx`)** & **DHI**, **Podman `121885`** (`>= 5.8.10`/`6.2.0`), **Linux `"ConfusedTCP"` (`157840`, fixed `7.4`/`7.3.11`/`6.18.71`)**, **`glibc` `136270` (`2.2–2.44` setuid LPE)**, **Runpod IMDS/shared-FS container isolation**, **Linux `53266`/`157642`/`143532`**, **OpenShell `65093`**
+- **Target Action**: Test **Docker Sandboxes (`sbx`)** & **DHI** base images; enforce IMDSv2/metadata firewalling (`169.254.169.254`) on container hosts; **patch `glibc` (`CVE-2026-136270`) & Linux (`ConfusedTCP 157840`, `53266`/`157642`)**, **Podman `>= 5.8.10`/`6.2.0` (`121885`)**, & NVIDIA driver `580.196.11+`/`620.73.04+`; run `Test-DockerEnvironment.ps1 -RunContainerTest`
 
 ### `eitc` (Finance / Tax Modeling)
 - **Stack**: `Scaffolding (Empty Dir `2026-12-29 22:53`)`
@@ -3073,7 +3079,7 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `google drive organizer` (Automation)
 - **Stack**: `PowerShell, Google Drive API`
 - **Status**: `Active`
-- **Frontier Architecture**: PEP 723 inline script metadata, SHA-256 deduplication, OAuth2 token refresh (**`2026-12-30 08:00:03`** `organize_all.ps1` sweep moved **`4` receipts** [`bestbuy receipt.pdf` + 3 `Order Details amazon*.pdf -> Documents & Work`]); **`Koimsurai/Arke v0.15.2`**, **Google ADK `ServiceTier.DEFERRED`**, `KnifeLemon/Filee v2.8.0`, `storytold/pdfcraft v0.23.2`
+- **Frontier Architecture**: PEP 723 inline script metadata, SHA-256 deduplication, OAuth2 token refresh (**`2026-12-31 08:00:02`** `organize_all.ps1` clean `0`-item sweep after `12/30` 4-receipt move); **`Koimsurai/Arke v0.15.2`**, **Google ADK `ServiceTier.DEFERRED`**, `KnifeLemon/Filee v2.8.0`, `storytold/pdfcraft v0.23.2`
 - **Target Action**: Implement hash-based pre-upload check to eliminate redundant cloud uploads; test **`Arke v0.15.2`** Rust/GPUI Explorer alongside `organize_all.ps1`; evaluate `OpenTodo` / `BentoPDF` & ADK `ServiceTier.DEFERRED`
 
 ### `google fitbit air` (Mobile / Health & AI)
@@ -3103,7 +3109,7 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `increase my bing score` (Automation / Productivity)
 - **Stack**: `PowerShell 5.1/7+, Edge, Task Scheduler`
 - **Status**: `Active`
-- **Frontier Architecture**: **Active daily automation (`2026-12-30`)**: `Invoke-BingRewardsSearch.ps1` (Microsoft Edge signed-in profile automation, `20 topics × 10 modifiers` randomized pool, `[CmdletBinding(SupportsShouldProcess)]`, `[PSCustomObject]` streaming), `Register-BingRewardsTask.ps1` (`BingRewardsDailySearch`), plus `README.md` & `.gitignore`
+- **Frontier Architecture**: **Active daily automation (`2026-12-31 09:00:02`)**: `Invoke-BingRewardsSearch.ps1` (Microsoft Edge signed-in profile automation, `20 topics × 10 modifiers` randomized pool, `[CmdletBinding(SupportsShouldProcess)]`, `[PSCustomObject]` streaming), `Register-BingRewardsTask.ps1` (`BingRewardsDailySearch`), plus `README.md` & `.gitignore`
 - **Target Action**: Add `search_history.json` deduplication ledger across consecutive days, Pester 5.5+ unit tests, and status reporting into `deploy/health_status.json` & `Choogle`
 
 ### `index folder` (Portals / Workspace Navigation & 3D Museum)
@@ -3145,8 +3151,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `mod games` (Game Modding / Multi-Engine)
 - **Stack**: `BepInEx (Unity 2D), Supergiant `.pkg`/Lua, UE4SS, .NET 10, Mesen HD, PowerShell`
 - **Status**: `Active`
-- **Frontier Architecture**: **Expanded (`2026-12-30 22:07`, `1,389` files, `318.74 MB`)**: **9-module** authentic character replacement suite adding **`Hades2CharacterPack`** (`.pkg` + SJSON + Lua `bosses.lua`) + `11`-pack **`SpriteCharacters`** (`diddy_hayabusa_redhat`, `previewer.html`) alongside `SilksongDixieKong`, `SilksongCharacterPack`, `RageboundCharacterPack`, `SquirrelWithAGunKirby`, `NinjaGaiden2BlackDiddy`, `NinjaGaidenNESDiddy`, & `NinjaGaidenSigmaDiddy`; **#58 (`mod-games`) in `Github Portfolio`**
-- **Target Action**: Enforce authentic local sprite sheets (zero fabricated SVGs), normalize `canonicalBodyHeightPx` to measured opaque idle height & canonical `defaultScaleBias` (`DK 1.12x`, `Diddy 0.76x`, `Dixie 0.70x`, `Kirby 0.52x` + host-mesh anchor on tiny protagonists) with `[ ]`/`F10` live tuning; promote in `deploy/PROJECT_CATALOG.json`
+- **Frontier Architecture**: **Expanded (`2026-12-31 19:59:33`, `1,409` files)**: **9-module** authentic character suite upgrading **`SquirrelWithAGunKirby`** (`bosses.lua`, `main.lua`, `Install-KirbyMod.ps1`, `README.md`) w/ **Sonic, Tails, & Knuckles (Switch HD)** Story Bosses (`BP_Ratatoskr -> Sonic`, `BP_Daddy/Tank -> Knuckles`, `BP_Mommy/Helo -> Tails`) + `F4–F7` Sandbox Boss Spawner alongside `Hades2CharacterPack`, `SpriteCharacters` (`11` packs), `SilksongDixieKong`, `SilksongCharacterPack`, `RageboundCharacterPack`, `NinjaGaiden2BlackDiddy`, `NinjaGaidenNESDiddy`, & `NinjaGaidenSigmaDiddy`; **#58 (`mod-games`) in `Github Portfolio`**
+- **Target Action**: Enforce authentic local sprite sheets, normalize `canonicalBodyHeightPx` to measured opaque idle height & canonical `defaultScaleBias` (`DK 1.12x`, `Diddy 0.76x`, `Dixie 0.70x`, `Kirby 0.52x` + host-mesh anchor on tiny protagonists) with `[ ]`/`F10` live tuning; promote in `deploy/PROJECT_CATALOG.json`
 
 ### `monopoly` (Games)
 - **Stack**: `HTML5 Canvas, JS, Python`
@@ -3163,8 +3169,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `ollama` (AI / Knowledge Hub)
 - **Stack**: `Python, Ollama, HTML/JS, FastMCP`
 - **Status**: `Active`
-- **Frontier Architecture**: Automated Antigravity skill ingestion (refreshed **`2026-12-30 04:02`** aligned with **`ollama/ollama` `v0.40.26`**: **`503` skills / `125` projects** + **Nocturne Spatial Glass UI**, `ollama run -x` coding agent, *Muse Glimmer 1.5*, Mistral 5 *NemoChonk*, `Cascade-3-30B-A3B`), **FastMCP `v4.2.12` / `v3.4.18` & `GHSA-c2xp-w798-5c6j`**, **`openclaw v2026.12.23`**, **`opencode v2.7.0`**, **`claw-code v0.1.367`**, **`colibri v2.5.0`**, **`BUADive v5.0.0`**, **`PocketNT v0.3.3`**, **`gflow4ai`**, **`tinydroid v0.11.5`**
-- **Target Action**: Upgrade `MCP/ollama-mcp` to **FastMCP `v4.2.12`** (replace bare FastAPI `Depends()` + enforce `FASTMCP_HTTP_ALLOWED_HOSTS` & clear old OAuth tokens); test **`ollama run -x`** + **`colibri v2.5.0`** & **`tinydroid v0.11.5`**; verify **`vllm >= 0.35.0`**, **`Dynamo >= 1.8.0`**, & **`OpenShell >= v0.0.34`**; ingest **`threejs-skills`/`ThreeJSMCP`** into `skills_directory.md`; run `gguf-radar scan` on external GGUFs
+- **Frontier Architecture**: Automated Antigravity skill ingestion (refreshed **`2026-12-31 04:02:43`** aligned with **`ollama/ollama` `v0.40.26`**: **`509` skills / `125` projects** + **Nocturne Spatial Glass UI**, `ollama run -x` coding agent, *Muse Glimmer 1.5*, Mistral 5 *NemoChonk*, `Cascade-3-30B-A3B`), **Google Gemini Titanium** (Dec 16 cyber frontier) & **Gemini Helium** (Dec 18, >40% fewer output tokens; Flash promo -> Jan 1, 2027 standard), **FastMCP `v4.2.12` / `v3.4.18` & `GHSA-c2xp-w798-5c6j`**, **`openclaw v2026.12.25`**, **`superpowers v7.1.0`**, **`claw-code v0.1.376`**, **`stablyai/orca v1.4.329`**, **`graphify v0.9.139`**, **`PocketNT v0.5.6`**, **`mili-tts v0.3.1`**
+- **Target Action**: Upgrade `MCP/ollama-mcp` to **FastMCP `v4.2.12`** (replace bare FastAPI `Depends()` + enforce `FASTMCP_HTTP_ALLOWED_HOSTS` & clear old OAuth tokens); test **`ollama run -x`**, **`Gemini Helium`**, & **`PocketNT v0.5.6`**; verify **`vllm >= 0.35.0`**, **`Dynamo >= 1.8.0`**, & **`OpenShell >= v0.0.34`**; ingest **`threejs-skills`/`ThreeJSMCP`** into `skills_directory.md`; run `gguf-radar scan` on external GGUFs
 
 ### `onedrive cleanup` (Storage / Lifecycle Automation)
 - **Stack**: `PowerShell 7+, Windows Storage API, FFmpeg`
@@ -3181,8 +3187,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `openshift` (Linux / Platform Engineering)
 - **Stack**: `OpenShift 4.18–4.22 / 5.0.3, Kubernetes 1.31–1.36, oc, Podman 5.8, Helm, Argo CD`
 - **Status**: `Active`
-- **Frontier Architecture**: DO280/EX280 curriculum + **Nocturne UI**: **OpenShift `RHSA-2026:122893`–`122897`**, **OSP `CVE-2026-156546`**, **OpenShift AI `CVE-2026-11599`**, **OpenShift `5.0.3`** (K8s 1.36), **Linux `CVE-2026-53266` (`ebtables` KEV), `143424`, `BunkerBuster` (`157642`), `146388` & `143532`**, **Ansible Galaxy Dec 28 breach**, **vLLM `v0.35.0` (`53923`)**, **Podman `121885`**, **NVIDIA OpenShell `65093`**, **OLM `141373`**, **`154903`**, **`Dirty Wrap` `145930`**, **DRA GA**, **`ClusterImagePolicy`**, **PQC `X25519MLKEM768`**
-- **Target Action**: Add OpenShift 4.21/4.22/5.0.3 DRA GPU & `ClusterImagePolicy` labs alongside `X25519MLKEM768` PQC TLS; audit **`RHSA-2026:122893`–`122897`**, **OSP `156546`**, **OpenShift AI `11599`**, **Linux `53266`/`157642`/`146388`/`143532`**, **Ansible operator collections**, **Podman `121885`**, **OLM `141373`**, **`154903`**, & **`NVIDIA 65152`**; run `diagnose-route.ps1`
+- **Frontier Architecture**: DO280/EX280 curriculum + **Nocturne UI**: **OpenShift `RHSA-2026:122893`–`122897`**, **OSP `156546`**, **OpenShift AI `11599`**, **OpenShift `5.0.3`** (K8s 1.36); **Linux `"ConfusedTCP"` (`CVE-2026-157840`, dual-stack IPv6 `slab-oob`)**, **`CVE-2026-53266`**, **`BunkerBuster` (`157642`)**, **`glibc` `136270`**; **Podman `121885`**, **OpenShell `65093`**, **DRA GA**, **`ClusterImagePolicy`**, **PQC `X25519MLKEM768`**
+- **Target Action**: Add OpenShift 4.21/4.22/5.0.3 DRA GPU & `ClusterImagePolicy` labs alongside `X25519MLKEM768` PQC TLS; audit **`ConfusedTCP` (`157840`)**, **`glibc 136270`**, **`RHSA-2026:122893`–`122897`**, **OSP `156546`**, **OpenShift AI `11599`**, **Linux `53266`/`157642`/`146388`/`143532`**, **Podman `121885`**, & **`NVIDIA 65152`**; run `diagnose-route.ps1`
 
 ### `opensource` (DevOps / Governance & Supply Chain)
 - **Stack**: `Markdown, Git, GitHub CLI, CycloneDX, SPDX, Python`
@@ -3211,8 +3217,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `project refinement` (Strategy / Docs)
 - **Stack**: `Markdown, Schemas`
 - **Status**: `Active`
-- **Frontier Architecture**: 5 Frontier Blueprints + README + Action Matrix synced **`2026-12-31`** w/ Dec 30–31 workspace telemetry (`119` cataloged projects; `deploy` `17/17` in `3,723.14 ms`; `aws` `CLF-C02` Trainee Suite + `AWS-Cert-Suite-SAA-SCS.apk` `4.06 MB`; `ZFold6-APKs-Download` `15` APKs `241.58 MB`; `mod games` `1,389` files / `Hades2CharacterPack`; `Github Portfolio` `58`; `resume` `13` apps; `game studio` Dec 30 Shorts + `longform_Chess_Checkmates`; `ollama` `503`/`125`; `Bookmark-favorites` `120`; `windows event viewer` Dec 31 `DAT 1.469.52.0`) & Dec 30–31 CVEs/releases (Dec 30 CISA KEV 8 CVEs, Proxmox `158251`, Runpod escape, `Pasta RAT`, Linux `53266`/`143424`, FastMCP `v4.2.12`/`v3.4.18`, Expo SDK 59 Beta / RN `0.89`)
-- **Target Action**: Keep master blueprints continuously aligned with 2026 tech breakthroughs across all active projects in the portfolio
+- **Frontier Architecture**: 5 Frontier Blueprints + README + Action Matrix synced **`2027-01-01`** w/ Dec 31–Jan 1 workspace telemetry (`120` cataloged projects; `deploy` `17/17` in `4,781.2 ms`; NEW #120 **`ccna bootcamp`** `CCNA-Zero-to-Hero.apk` `3.81 MB`; `aws` `deep-dive-queue.json` + rebuilt `AWS-Cert-Suite-SAA-SCS.apk` `4.09 MB` & `AWS-Cloud-Study.apk` `12.77 MB`; `ZFold6-APKs-Download` `16` APKs `245.4 MB`; `mod games` `1,409` files / `SquirrelWithAGunKirby` bosses; `Github Portfolio` `59`; `Choogle` `94`; `ollama` `509`/`125`; `stock Bot traders` `$99,960.93`; `windows event viewer` `DAT 1.469.66.0`) & frontier CVEs/releases (Dec 31 CISA KEV `Halo2Shell`, Linux `ConfusedTCP` `157840`, GNU `glibc 136270`, Three.js `< r188` `160787`, **Google Gemini Titanium/Helium**, Cisco CCNA v1.1 AI/IaC)
+- **Target Action**: Keep master blueprints continuously aligned with 2027 tech breakthroughs across all active projects in the portfolio
 
 ### `resume` (Career / Showcase)
 - **Stack**: `Markdown, HTML5, PDF`
@@ -3259,8 +3265,8 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `stock Bot traders` (Quantitative Finance / Algotrading)
 - **Stack**: `Python 3.12, alpaca-py, CCXT, Flask`
 - **Status**: `Active`
-- **Frontier Architecture**: Multi-broker execution (`alpaca-py` limit bracket orders & `CCXT`), `core/rug_pull_detector.py`, PDT & wash-sale checker, Web GUI (`localhost:5000`) upgraded with **Nocturne Spatial Glass UI**, automated daily upskilling sentinel (**`2026-12-30 17:00:58` EOD equity `$99,975.16`**, cash `$98,275.54`, `AAPL 5 @ $345.16 -> $339.92` **`-$26.18`/`-1.52%`**, `0.00%` DD, `0/3` PDT, `0.0/100` Risk Score, `100%` SEC 15c3-5; `CHOP_BEAR`, **`NTDOY +16.44%`** / Sharpe `1.76`); **`r/algotrading` (`Dec 27–30`)** LLM alt-data & macro-news slippage
-- **Target Action**: Enforce **broker-side hard stop orders + server-drop heartbeat failsafes**, **signed HMAC-SHA256 webhook verification & scoped exchange/broker API keys**, **macro-news `2x` slippage + forward-vs-paper divergence guards**, **`blood-browser v0.1.13`/`bloodshot v0.1.1`** + **`Freqtrade`** Docker isolation, & `VIX`/`MOVE` regime filters
+- **Frontier Architecture**: Multi-broker execution (`alpaca-py` limit bracket orders & `CCXT`), `core/rug_pull_detector.py`, PDT & wash-sale checker, Web GUI (`localhost:5000`) upgraded with **Nocturne Spatial Glass UI**, automated daily upskilling sentinel (**`2026-12-31 17:00:56` Year-End EOD equity `$99,960.93`**, cash `$98,275.54`, `AAPL 5 @ $345.16 -> $337.08` **`-$40.41`/`-2.34%`**, `0.00%` DD, `0/3` PDT, `0.0/100` Risk Score; `CHOP_BEAR`, **`NTDOY +18.04%`** / Sharpe `1.89`); **`r/algotrading` (`Dec 27–31`)** LLM alt-data & macro-news slippage
+- **Target Action**: Enforce **broker-side hard stop orders + server-drop heartbeat failsafes**, **signed HMAC-SHA256 webhook verification & scoped exchange/broker API keys**, **macro-news `2x` slippage + forward-vs-paper divergence guards**, **`blood-browser v0.1.14`/`bloodshot v0.1.2`** + **`Freqtrade`** Docker isolation, & `VIX`/`MOVE` regime filters
 
 ### `stock watch` (Quantitative Finance)
 - **Stack**: `Python 3.12, UV, alpaca-py, cuDF`
@@ -3301,14 +3307,14 @@ Top 0.1% YouTube packaging strategist, retention engineer, and algorithm optimiz
 ### `vulnerability management` (Cybersecurity)
 - **Stack**: `C#, .NET 10 LTS MVC, SQLite`
 - **Status**: `Active`
-- **Frontier Architecture**: **Deployed `SecurityHardeningMiddleware.cs`** + **Nocturne UI**; **Dec 30 CISA KEV 8-CVE Wave (`Trellix HX` `13403`/`107101`/`107105`, `PaperCut NG/MF` `94182`/`160616`/`160618`/`160619`, `VMware vCenter` `149566`)** + **Dec 29 KEV (`149358`/`52728`/`15175`/`161211`)** + **385+ 2026 KEV CVEs**; **Proxmox VE `CVE-2026-158251`**; **Runpod IMDS/MooseFS escape**; **Linux `CVE-2026-53266` (`ebtables` KEV), `143424`, `BunkerBuster` (`157642`), & `RHSB-2026-024`**; **NVIDIA Dynamo `v1.8.0`**, **OpenShell `65093`**, **FastMCP `v4.2.12`**, **Podman `121885`/`78669`**; **`PacketTriage` & `ai-pentest v3.4.2`**
-- **Target Action**: Run `quantum-safe/pqc_scan.py`, **`PacketTriage`**, & **`ai-pentest v3.4.2`**; ingest **Dec 30 KEV (`Trellix 13403`/`107101`/`107105`, `PaperCut 94182`/`160616`/`160618`/`160619`, `vCenter 149566`)**, **Dec 29 KEV (`149358`/`52728`/`161211`)**, **Proxmox `158251`**, **Linux `53266` & `157642`**, **NVIDIA GitHub PSIRT CSAF**, **Red Hat `RHSA-2026:122893`–`122897` / `156546`**, **Podman `121885`/`78669`**, & **`.NET 10.0.16` LTS**
+- **Frontier Architecture**: **Deployed `SecurityHardeningMiddleware.cs`** + **Nocturne UI**; **Dec 31 CISA KEV HaloPSA `CVE-2026-160777`/`160778` (*"Halo2Shell"*, CVSS 9.3/9.8, BOD 26-04 due Jan 3, 2027)** + **Dec 30 8-CVE Wave (`Trellix HX`, `PaperCut NG/MF`, `vCenter 149566`)**; **Linux `"ConfusedTCP"` (`CVE-2026-157840`, fixed `7.4`/`7.3.11`/`6.18.71`)** + **GNU `glibc` `CVE-2026-136270` (`2.2–2.44` `OUTPUT_CHARSET` setuid LPE)**; **Three.js `< 0.188.0` `CVE-2026-160787` loader prototype pollution**; **Proxmox `158251`**; **Google Gemini Titanium** (cyber frontier)
+- **Target Action**: Run `quantum-safe/pqc_scan.py`, **`PacketTriage`**, & **`ai-pentest v3.4.2`**; ingest **Dec 31 KEV (`Halo2Shell` `160777`/`160778`)**, **Dec 30 KEV (`Trellix`, `PaperCut`, `vCenter 149566`)**, **Linux `ConfusedTCP` (`157840`) & `53266`/`157642`**, **`glibc 136270`**, **Three.js `CVE-2026-160787` (`< r188`)**, **NVIDIA GitHub PSIRT CSAF**, & **`.NET 10.0.16` LTS**
 
 ### `windows event viewer` (Cybersecurity)
 - **Stack**: `PowerShell, Sysmon 15+, RustText, Batch`
 - **Status**: `Active`
-- **Frontier Architecture**: Sysmon Event IDs (1, 3, 7, 10, 22, 25), MITRE ATT&CK, automated McAfee scanner orchestration (verified **`2026-12-31 01:02:15`** Daily [`McAfeeScan_Daily_20261231_010005.log`: Engine `1.1.26110.12`, **DAT `1.469.51.0`**, `661` procs, `0` threats, **`Suspicious: 3`** (`Start-Strata-Helper.vbs`, `TailnetCommandCenter.vbs`, unsigned `buadive\BUA-Dive-Setup.exe` `SHA256: 11B45D63523F36F2...`) & `9` service events] + **`2026-12-31 02:32:11`** Hourly [`12.28s`, **DAT `1.469.52.0`**, `653` procs, `0` threats, `Suspicious: 2`]), **`Bndrwe/bob v1.3`**, **`Ray-lea/Argus v0.10.1`**, **`RustText v2.5.0`**, **`Pasta RAT` detection**
-- **Target Action**: Allowlist verified `Start-Strata-Helper.vbs`, `TailnetCommandCenter.vbs`, & `Rog Ally/command-center/start-hidden.vbs`; verify SHA-256 / code-sign triage for `buadive\BUA-Dive-Setup.exe` & `Installers\Duo.exe`; monitor **`Pasta RAT`** Steam/firewall rules & Chromium infostealers; maintain hourly/daily scans; test `Open-EventLogInRustText.ps1 -Launch` & parse logs into `deploy/health_status.json`
+- **Frontier Architecture**: Sysmon Event IDs (1, 3, 7, 10, 22, 25), MITRE ATT&CK, automated McAfee scanner orchestration (verified **`2027-01-01 01:02:10`** Daily [`McAfeeScan_Daily_20270101_010002.log`: `128.06s`, Engine `1.1.26110.12`, **DAT `1.469.66.0`**, `647` procs, `25` persistence checks, `7` service events, `0` threats, **`Suspicious: 2`** (`Start-Strata-Helper.vbs`, `TailnetCommandCenter.vbs` — `BUA-Dive-Setup.exe` cleared)] + **`2027-01-01 02:32:08`** Hourly [`9.25s`, DAT `1.469.66.0`, `644` procs, `0` threats, `Suspicious: 2`]), **`Bndrwe/bob v1.3`**, **`Ray-lea/Argus v0.10.1`**, **`Pasta RAT`**
+- **Target Action**: Allowlist verified `Start-Strata-Helper.vbs`, `TailnetCommandCenter.vbs`, & `Rog Ally/command-center/start-hidden.vbs`; verify SHA-256 / code-sign for `Installers\Duo.exe`; monitor **`Pasta RAT`** Steam/firewall rules & Chromium infostealers; maintain hourly/daily scans; test `Open-EventLogInRustText.ps1 -Launch` & parse logs into `deploy/health_status.json`
 
 ### `xbox dev mode` (Gaming / Console UWP Toolkit)
 - **Stack**: `PowerShell 5.1/7+, JSON, Xbox Device Portal, UWP`
